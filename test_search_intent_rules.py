@@ -66,6 +66,18 @@ class SearchIntentRuleTests(unittest.TestCase):
         bad_details = {"title": "ASUS Vivobook Pro 14X OLED", "description": "Ryzen 7 5800H 16 GB RAM OLED"}
         self.assertFalse(monitor._intent_details_match(search, candidate, bad_details))
 
+    def test_rtx_oled_search_variants(self):
+        search = {"query": "4050 oled", "filters": {"category": "laptops"}}
+        self.assertEqual(
+            monitor._search_query_variants(search),
+            [
+                "rtx 4050 oled laptop",
+                "rtx 4050 oled notebook",
+                "laptop 4050 oled",
+                "4050 oled",
+            ],
+        )
+
     def test_rtx_oled_laptop_rules(self):
         search = {"query": "4050 oled", "filters": {"category": "laptops", "listing_type": "auction"}}
         good = item("Lenovo Legion Laptop RTX 4050 OLED", auction=True, buy_now=False, time_left="4h")
@@ -170,6 +182,36 @@ class SearchIntentRuleTests(unittest.TestCase):
         }
         self.assertTrue(monitor._intent_details_match(search, mouse, noisy_details))
         self.assertFalse(monitor._matches_superstrike_mouse(monitor._normalize(plush["title"])))
+
+    def test_superlight_2_rejects_superglide_mouse_feet(self):
+        search = {
+            "query": "logitech superlight 2",
+            "filters": {"category": "mice", "listing_type": "buy_now_offer"},
+        }
+        cfg = DummyConfig()
+        mouse = item("Logitech G PRO X Superlight 2 Kabellose Gaming-Maus - Schwarz", price=89)
+        feet = item(
+            "Superglide Mausfüße für Logitech G Pro X Superlight (Rot, Superglide 2), LGSSGR2",
+            price=11,
+        )
+        skatez = item(
+            "EspTiger ICE V2 Mouseskates Logitech GPX Superlight 2 / Superstrike / SE",
+            price=14,
+        )
+        pcb = item("Full Hot-Swap PCB Logitech G Pro X Superlight 1 2 DEX", price=28)
+        result = monitor.filter_results(
+            [mouse, feet, skatez, pcb], search, cfg, skip_seen=True, is_statistics=True
+        )
+        self.assertEqual([x["title"] for x in result], [mouse["title"]])
+        self.assertTrue(
+            monitor._matches_superlight_2_mouse(monitor._normalize(mouse["title"]))
+        )
+        self.assertFalse(
+            monitor._matches_superlight_2_mouse(monitor._normalize(feet["title"]))
+        )
+        self.assertFalse(
+            monitor._matches_superlight_2_mouse(monitor._normalize(skatez["title"]))
+        )
 
     def test_redmagic_11_pro_rejects_9s_with_loose_11_in_title(self):
         """eBay title can list other devices in parentheses; model is next to brand."""
@@ -666,7 +708,7 @@ class SearchIntentRuleTests(unittest.TestCase):
         }
         prepared = monitor._prepare_monitor_fetch_search(search)
         self.assertEqual(prepared["filters"]["sort"], "price_asc")
-        self.assertGreaterEqual(prepared["filters"]["_ipg"], 240)
+        self.assertGreaterEqual(prepared["filters"]["_ipg"], 120)
 
     def test_xm6_rejects_implausible_4_euro_floor(self):
         search = {

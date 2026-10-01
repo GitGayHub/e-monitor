@@ -271,7 +271,9 @@ PHONE_HARD_ACCESSORY_WORDS = (
 # No override possible. A title with "motherboard" or "digitizer" is never a phone for sale.
 PHONE_HARD_PART_WORDS = (
     "display", "bildschirm", "screen", "oled",
-    "lcd", "digitizer", "touch screen", "screen replacement",
+    "lcd", "digitizer", "touch screen", "touchscreen", "displayeinheit",
+    "reparatur", "reparaturservice", "serviceware", "pulled",
+    "screen replacement",
     "screen assembly", "display assembly", "charging port", "back glass",
     "back cover", "housing", "spare part", "spare parts",
     "motherboard", "mainboard", "logic board", "flex cable", "flexkabel",
@@ -758,14 +760,14 @@ def _search_intent(search_or_query):
     if re.search(r"\b4080\b", ident) and _has_term(ident, "pc"):
         return {
             "kind": "gpu_pc",
-            "query": "4080 (pc, rechner, computer, desktop, gaming pc)",
+            "query": "4080 pc",
             "gpu": "4080",
             "category": "computers",
         }
     if re.search(r"\b5070\s*ti\b|\b5070ti\b", ident) and _has_term(ident, "pc"):
         return {
             "kind": "gpu_pc",
-            "query": "5070 ti (pc, rechner, computer, desktop, gaming pc)",
+            "query": "5070 ti pc",
             "gpu": "5070ti",
             "category": "computers",
         }
@@ -808,11 +810,16 @@ def _matches_lg_ultragear_oled_480(text_norm):
 
 
 def _matches_superlight_2_mouse(title_norm, require_dex=False):
-    """Logitech G Pro X Superlight 2 (+ optional DEX). Not parts/dongle-only."""
+    """Logitech G Pro X Superlight 2 (+ optional DEX). Not parts/dongle-only.
+
+    Require the phrase Superlight 2 / Superlight II — not «Superlight» plus a
+    later «Superglide 2» in the same title (mouse feet listings).
+    """
     t = title_norm or ""
-    if not re.search(r"\bsuperlight\b", t):
-        return False
-    if not re.search(r"\b2\b|\bii\b", t):
+    if not (
+        re.search(r"superlight\s*(?:2|ii)\b", t)
+        or re.search(r"\bgpx\s*2\b", t)
+    ):
         return False
     has_dex = re.search(r"\bdex\b", t) is not None
     if require_dex and not has_dex:
@@ -821,9 +828,18 @@ def _matches_superlight_2_mouse(title_norm, require_dex=False):
         # Plain Superlight 2 search must not pick DEX as "cheapest"
         return False
     # Block obvious parts already in category hard words; extra dongle/pcb noise
+    part_terms = (
+        "dongle", "receiver", "empfaenger", "pcb", "ersatzteil",
+        "skate", "skates", "skatez", "mouseskates",
+        "mausfuss", "mausfuesse", "mausfusse", "mausfuse",
+        "feet", "foot", "glide", "glides", "superglide",
+        "shell", "hot-swap", "hot swap", "hotswap",
+        "mausgleiter", "gleiter",
+    )
+    if any(_has_accessory_term(t, w) for w in part_terms):
+        return False
     if re.search(
-        r"\b(?:dongle|receiver|empfaenger|empfänger|pcb|ersatzteil|skate|mausfuss|"
-        r"mausfuß|shell|hot-swap|hot swap)\b",
+        r"\b(?:fuer|fur|for|compatibel|kompatibel)\b.*\b(?:superlight|logitech|g pro|gpx)\b",
         t,
     ):
         return False
@@ -900,6 +916,14 @@ def _search_query_variants(search):
         return [
             "sony ult wear WH-ULT900N",
             "WH-ULT900N",
+        ]
+    if kind == "rtx_oled_laptop":
+        gpu = intent.get("gpu") or "4050"
+        return [
+            f"rtx {gpu} oled laptop",
+            f"rtx {gpu} oled notebook",
+            f"laptop {gpu} oled",
+            f"{gpu} oled",
         ]
     return [_intent_query(search)]
 
@@ -1125,6 +1149,11 @@ def _query_matches_title(title_norm, query):
 def _has_query_word(title_norm, word):
     if word == "redmagic":
         return _has_term(title_norm, "redmagic") or "red magic" in title_norm
+    # DualSense Gamepad is the pad, not a miss for query «dualsense controller».
+    if word == "controller" and _has_term(title_norm, "gamepad"):
+        return True
+    if word == "gamepad" and _has_term(title_norm, "controller"):
+        return True
     if word in ("ti", "super", "xt"):
         # GPU titles are often written as "5070ti"/"4070super"/"7900xt".
         if re.search(rf"\b\d{{3,4}}\s*{re.escape(word)}\b", title_norm):
@@ -1205,6 +1234,54 @@ def _has_term(title_norm, term):
     if " " in term_norm or not re.fullmatch(r"[a-z0-9]+", term_norm):
         return term_norm in title_norm
     return re.search(rf"\b{re.escape(term_norm)}\b", title_norm) is not None
+
+
+def _is_hall_or_tmr_stick_upgrade(title_norm):
+    """Hall Effect / TMR sticks on a complete DualSense are an upgrade, not spare sticks."""
+    t = title_norm or ""
+    pad = re.search(
+        r"\b(?:dualsense|dual\s*sense|dualshock|dual\s*shock|gamepad|controller)\b",
+        t,
+    )
+    hall = re.search(
+        r"\b(?:hall\s*-?\s*effect|hall\s*-?\s*effekt|halleffekt|tmr)\b",
+        t,
+    )
+    return bool(pad and hall)
+
+
+def _is_dock_exclude_word(word):
+    compact = _normalize(word or "").replace(" ", "").replace("-", "")
+    return compact in {
+        "ladestation",
+        "doppelladestation",
+        "chargingstation",
+        "chargingdock",
+        "ladedock",
+        "ladegeraet",
+    }
+
+
+def _exclude_word_hits(title_norm, word):
+    """exclude_words match, but stickdrift-family respects ohne/kein negation."""
+    w = _normalize(word or "")
+    if not w:
+        return False
+    if w in (
+        "stickdrift",
+        "stick drift",
+        "stick-drift",
+        "stick_drift",
+        "drift",
+    ) or "stickdrift" in w.replace(" ", "").replace("-", ""):
+        return _has_stickdrift_problem(title_norm) and _has_term(title_norm, word)
+    if _is_dock_exclude_word(w) and _controller_bundle_keeps_pad(title_norm):
+        return False
+    if w in (
+        "stick", "sticks", "hall", "hallpi", "halleffekt", "effect", "effekt", "tmr"
+    ) and _is_hall_or_tmr_stick_upgrade(title_norm):
+        return False
+    return _has_term(title_norm, word)
 
 
 def _is_phone_device_title(title_norm):
@@ -1474,6 +1551,101 @@ def _is_phone_search_query(query_norm):
     if any(term in query_norm for term in phone_terms):
         return True
     return re.search(r"\b(?:samsung\s+)?s\d{2}\s+ultra\b", query_norm) is not None
+
+
+def _is_controller_pad_query(query_norm):
+    q = query_norm or ""
+    return bool(re.search(r"\bdual\s*sense\b|\bdualsense\b|\bdual\s*shock\b|\bdualshock\b", q))
+
+
+def _controller_accessory_label(title_norm):
+    t = title_norm or ""
+    pairs = (
+        ("doppelladestation", "зарядка"),
+        ("ladestation", "зарядка"),
+        ("lade station", "зарядка"),
+        ("charging station", "зарядка"),
+        ("charging dock", "зарядка"),
+        ("ladedock", "зарядка"),
+        ("lade-dock", "зарядка"),
+        ("lade dock", "зарядка"),
+        ("ladegeraet", "зарядка"),
+        ("charger", "зарядка"),
+        ("tragetasche", "чехол"),
+        ("schutztasche", "чехол"),
+        ("aufbewahrungstasche", "чехол"),
+        ("tasche", "чехол"),
+        ("schutzhuelle", "чехол"),
+        ("silikonhuelle", "чехол"),
+        ("huelle", "чехол"),
+        ("hulle", "чехол"),
+        ("skin", "скин"),
+        ("aufkleber", "наклейка"),
+    )
+    hit = None
+    for word, label in pairs:
+        if _has_accessory_term(t, word) or word in t:
+            hit = label
+            break
+    if not hit:
+        return None
+    if _controller_bundle_keeps_pad(t):
+        return None
+    return hit
+
+
+def _controller_bundle_keeps_pad(title_norm):
+    if not re.search(r"\b(?:dualsense|dual\s*sense|dualshock|dual\s*shock|gamepad)\b", title_norm):
+        return False
+    if not re.search(r"\b(?:inkl|mit|with|bundle)\b|(?<=\s)\+(?=\s)", title_norm):
+        return False
+    acc = re.search(r"ladestation|charging station|ladedock|charging dock|tasche|hulle|huelle", title_norm)
+    pad = re.search(r"dualsense|dualshock|gamepad|controller", title_norm)
+    return bool(pad and acc and pad.start() < acc.start())
+
+
+def _wrong_controller_generation(title_norm, query_norm):
+    t = title_norm or ""
+    q = query_norm or ""
+    q_ds = bool(re.search(r"\bdual\s*sense\b|\bdualsense\b", q))
+    q_ds4 = bool(re.search(r"\bdual\s*shock\b|\bdualshock\b", q))
+    t_ps4 = bool(re.search(r"\bps4\b|playstation\s*4|dualshock\s*4|dual\s*shock\s*4", t))
+    t_ps5 = bool(re.search(r"\bps5\b|playstation\s*5", t))
+    t_ds = bool(re.search(r"\bdualsense\b|dual\s*sense", t))
+    t_ds4 = bool(re.search(r"\bdualshock\b|dual\s*shock", t))
+    if q_ds and not q_ds4:
+        if t_ps4 and not t_ps5:
+            return "PS4"
+        if t_ds4 and not t_ds:
+            return "DualShock"
+    if q_ds4 and not q_ds:
+        if t_ds and not t_ds4:
+            return "DualSense"
+        if t_ps5 and not t_ps4:
+            return "PS5"
+    return None
+
+
+def _controller_console_bundle_label(title_norm):
+    """PS5 Konsole + DualSense is not a DualSense listing. Pad SKU is CFI-ZCT*."""
+    t = title_norm or ""
+    if re.search(r"\bcfi[- ]?zct", t):
+        return None
+    console_sku = bool(re.search(r"\bcfi[- ]?(?:1|12)\d|\bcuh[- ]?\d", t))
+    console_word = any(
+        w in t
+        for w in (
+            "konsole", "spielekonsole", "spielkonsole", "heimkonsole",
+            "disc edition", "disk edition", "digital edition", "blu-ray", "blu ray",
+        )
+    ) or bool(re.search(r"\bconsole\b", t))
+    if not console_sku and not console_word:
+        return None
+    pad = re.search(r"dualsense|dual\s*sense|dualshock|dual\s*shock|gamepad|controller", t)
+    fuer = re.search(r"\b(?:fuer|fur|for)\b", t)
+    if pad and fuer and pad.start() < fuer.start():
+        return None
+    return "приставка"
 
 
 def _is_console_search_query(query_norm):
@@ -2030,7 +2202,11 @@ def _build_url_with_host(host, search, sub="www"):
     query_norm = _normalize(_intent_query(search))
     eff_category = _effective_category(category, query_norm)
     
-    if category and category != "all":
+    intent = _search_intent(search)
+    # GPU-PCs sit in Desktops / Komponenten / Sonstiges. `_sacat=179`
+    # drops the auctions and ~1450€ towers the site-wide SERP finds.
+    pin_sacat = not (intent and intent.get("kind") == "gpu_pc")
+    if pin_sacat and category and category != "all":
         device_cat_id = EBAY_DEVICE_CATEGORY_IDS.get(eff_category)
         if device_cat_id:
             params["_sacat"] = device_cat_id
@@ -2242,6 +2418,40 @@ def _parse_time_left_to_minutes(time_left_str):
             return 1
         return None
     return days * 1440 + hours * 60 + minutes
+
+
+def _format_minutes_short(minutes):
+    if minutes is None or minutes <= 0:
+        return None
+    d, rem = divmod(int(minutes), 1440)
+    h, m = divmod(rem, 60)
+    parts = []
+    if d:
+        parts.append(f"{d}д")
+    if h:
+        parts.append(f"{h}ч")
+    if not d and not h:
+        parts.append(f"{m}м")
+    return " ".join(parts) or None
+
+
+def _auction_meta(item):
+    minutes = _parse_time_left_to_minutes(item.get("time_left") or "")
+    clock = _format_minutes_short(minutes) or (item.get("time_left") or "").strip() or None
+    bids = item.get("bids_count")
+    bid_str = None
+    if bids is not None:
+        try:
+            n = int(bids)
+            if n == 1:
+                bid_str = "1 ставка"
+            elif 2 <= n <= 4:
+                bid_str = f"{n} ставки"
+            else:
+                bid_str = f"{n} ставок"
+        except (TypeError, ValueError):
+            bid_str = None
+    return " · ".join(p for p in (clock, bid_str) if p)
 
 
 def _passes_notification_price_and_auction_rules(item, search):
@@ -2503,6 +2713,8 @@ def _min_plausible_device_price(search):
         return 50.0
     if category == "phones" or _is_phone_search_query(query_norm):
         return 40.0
+    if _is_controller_pad_query(query_norm):
+        return 0.0
     if category == "consoles":
         return 80.0
     if category == "monitors":
@@ -2828,6 +3040,16 @@ def _is_nested_in_card(el, card_el):
     return False
 
 
+def _parse_feedback_count(num, suffix=""):
+    """German `(1.744)` is 1744, not 1.744. `1,2k` / `1.2k` stay 1200."""
+    suffix = (suffix or "").lower()
+    if suffix in ("k", "m"):
+        val = float(str(num).replace(",", "."))
+        return int(val * (1000 if suffix == "k" else 1_000_000))
+    digits = re.sub(r"[.,\s]", "", str(num))
+    return int(digits) if digits else 0
+
+
 def parse_ebay_results(html):
     soup = BeautifulSoup(html, "html.parser")
     items = []
@@ -3000,6 +3222,19 @@ def parse_ebay_results(html):
             seller_name = ""
             rating_count = 0
             rating_percent = 0.0
+            for a in card.select("a[href*='/usr/'], a[href*='/str/'], a[href*='_ssn=']"):
+                href = a.get("href") or ""
+                m_usr = re.search(r"/(?:usr|str)/([^/?#&]+)", href, flags=re.I)
+                m_ssn = re.search(r"[?&]_ssn=([^&]+)", href, flags=re.I)
+                cand = m_usr.group(1) if m_usr else (m_ssn.group(1) if m_ssn else "")
+                if cand:
+                    try:
+                        cand = urllib.parse.unquote(cand)
+                    except Exception:
+                        pass
+                    if cand and "%" not in cand and len(cand) < 80:
+                        seller_name = cand
+                        break
             for idx, s in enumerate(all_spans):
                 cls = " ".join(s.get("class", []))
                 txt = s.get_text(strip=True)
@@ -3007,18 +3242,21 @@ def parse_ebay_results(html):
                     if txt and not txt.startswith(("EUR", "USD", "$", "€")) and len(txt) < 50:
                         if not re.match(r"^\d", txt) and "%" not in txt:
                             seller_name = txt
-                if "positiv" in txt or "positive" in txt.lower():
-                    m = re.search(r"([\d.,]+)%\s*(?:positiv|positive).*?\(([\d.,]+)\s*([kKmM]?)\)", txt)
+                rating_hit = re.search(
+                    r"positiv|positive|положитель|позитивн|feedback|bewertung",
+                    txt,
+                    flags=re.I,
+                )
+                if rating_hit:
+                    m = re.search(
+                        r"([\d.,]+)%\s*(?:positiv|positive|положитель\w*|позитивн\w*|feedback|bewertung).*?\(([\d.,]+)\s*([kKmM]?)\)",
+                        txt,
+                        flags=re.I,
+                    )
                     if m:
                         try:
                             rating_percent = float(m.group(1).replace(",", "."))
-                            count = float(m.group(2).replace(",", "."))
-                            suffix = m.group(3).lower()
-                            if suffix == "k":
-                                count *= 1000
-                            elif suffix == "m":
-                                count *= 1000000
-                            rating_count = int(count)
+                            rating_count = _parse_feedback_count(m.group(2), m.group(3))
                         except ValueError:
                             pass
                     if not seller_name and idx > 0:
@@ -3896,6 +4134,13 @@ def _fetch_item_details_html(item_id):
         if desc_div:
             desc_html = str(desc_div)
 
+    # Buyer reviews (Produktbewertungen) are never seller description.
+    if desc_html:
+        desc_html = _strip_review_sections(desc_html)
+    specs_html = _item_specifics_html(soup)
+    if specs_html:
+        desc_html = ((desc_html or "") + "\n" + specs_html).strip()
+
     location_text = ""
     page_lines = [line.strip() for line in soup.get_text("\n", strip=True).splitlines() if line.strip()]
     shipping_cost = _parse_labeled_money(page_lines, (r"^versand\b", r"^shipping\b"))
@@ -3948,6 +4193,9 @@ def _fetch_item_details(item_id):
     html_details = None
     try:
         html_details = _fetch_item_details_html(item_id)
+        if html_details is None:
+            time.sleep(0.7)
+            html_details = _fetch_item_details_html(item_id)
         if html_details is not None and html_details.get("price") and html_details.get("itemEndDate"):
             logger.info("Successfully fetched item %s details via HTML scraping", item_id)
             return html_details
@@ -3993,6 +4241,121 @@ def _fetch_item_details(item_id):
     except Exception as e:
         logger.warning("_fetch_item_details: eBay API network error for item %s: %s", item_id, e)
         return html_details
+
+
+_REVIEW_NODE_SELECTORS = (
+    "#rwid",
+    "#reviews",
+    "#review-section",
+    "#rwid-tab",
+    "[data-testid=x-reviews]",
+    "[data-testid*=x-review]",
+    ".reviews",
+    ".x-reviews",
+    ".reviews--section",
+)
+_REVIEW_HEADING_RE = re.compile(
+    r"produktbewertung|kundenrezension|artikelbewertung|"
+    r"ratings\s*(?:and|&)\s*reviews|item reviews|product reviews|"
+    r"\brezensionen\b",
+    re.IGNORECASE,
+)
+_REVIEW_HEADING_LINE_RE = re.compile(
+    r"(?im)^[ \t]*(?:produktbewertungen|kundenrezensionen|artikelbewertungen|"
+    r"ratings\s*(?:and|&)\s*reviews|item reviews|product reviews|"
+    r"rezensionen)\b"
+)
+
+
+def _strip_review_sections(html_or_text):
+    """Drop buyer reviews. Defects / Stickdrift come from seller text only."""
+    if not html_or_text:
+        return html_or_text
+    raw = html_or_text
+    looks_html = "<" in raw and ">" in raw and re.search(r"</?\w+", raw)
+    if looks_html:
+        soup = BeautifulSoup(raw, "html.parser")
+        for sel in _REVIEW_NODE_SELECTORS:
+            for el in soup.select(sel):
+                el.decompose()
+        for h in soup.find_all(["h1", "h2", "h3", "h4"]):
+            title = h.get_text(" ", strip=True) or ""
+            if _REVIEW_HEADING_RE.search(title):
+                parent = h.find_parent(["section", "article"]) or h.parent
+                if parent is not None:
+                    parent.decompose()
+                else:
+                    h.decompose()
+        return str(soup)
+    m = _REVIEW_HEADING_LINE_RE.search(raw)
+    if m:
+        return raw[: m.start()].rstrip()
+    return raw
+
+
+def _item_specifics_html(soup):
+    """Item specifics / Merkmale — seller-authored, not reviews."""
+    if soup is None:
+        return ""
+    chunks = []
+    seen = set()
+    for sel in (
+        ".ux-labels-values",
+        ".x-about-this-item",
+        "[data-testid=x-about-this-item]",
+        ".itemAttr",
+        "#viTabs_0_is",
+        ".ux-layout-section--features",
+    ):
+        for el in soup.select(sel):
+            text = el.get_text(" ", strip=True)
+            if not text or len(text) < 10:
+                continue
+            key = text[:180]
+            if key in seen:
+                continue
+            seen.add(key)
+            chunks.append(str(el))
+            if len(chunks) >= 8:
+                return "\n".join(chunks)
+    return "\n".join(chunks)
+
+
+def _has_stickdrift_problem(title_norm):
+    """True when title/description admits stick drift / abgenutzte Sticks (DE/EN).
+
+    Does NOT match 'ohne Stickdrift' / 'kein Stick Drift' (seller claims no drift).
+    Covers seller prose like «Der linke Stick hat einen leichten Stickdrift».
+    """
+    t = title_norm or ""
+    if re.search(
+        r"\b(?:ohne|kein|keine|keinen|nicht|no|without)\s+"
+        r"(?:stick\s*-?\s*drift|stickdrift|stick\s*drift)\b",
+        t,
+    ):
+        return False
+    if re.search(r"\b(?:stick\s*-?\s*drift|stickdrift)\b", t):
+        return True
+    if re.search(
+        r"\b(?:hat|mit|wegen|durch)\b.{0,40}\b(?:stick\s*-?\s*drift|stickdrift)\b",
+        t,
+    ):
+        return True
+    if re.search(
+        r"\b(?:linker|rechter|linke[rn]?|rechte[rn]?)?\s*sticks?\s+"
+        r"(?:abgenutzt|abgenutz|verschlissen|defekt|hakt|klemmt)\b",
+        t,
+    ):
+        return True
+    if re.search(r"\bsticks?\b.{0,24}\b(?:hakt|klemmt)\b", t):
+        return True
+    if re.search(
+        r"\b(?:abgenutzte[rn]?|verschlissene[rn]?)\s+"
+        r"(?:linker|rechter)?\s*sticks?\b",
+        t,
+    ):
+        return True
+    return False
 
 
 def _clean_description(html_text):
@@ -4081,11 +4444,17 @@ def _is_description_blocked(desc_html, category):
     """Checks the description for bad condition keywords or lifting screen/backcover patterns."""
     if not desc_html:
         return False
+    desc_html = _strip_review_sections(desc_html)
     clean_desc = _clean_description(desc_html)
     desc_norm = _normalize(clean_desc)
 
     if _has_damage_in_description(desc_norm):
         logger.info("Description blocked due to damage check (part + defect words)")
+        return True
+
+    # Stickdrift only from seller text — reviews already stripped above.
+    if _has_stickdrift_problem(desc_norm):
+        logger.info("Description blocked due to Stickdrift / abgenutzte Sticks")
         return True
 
     if _is_display_replacement_description(desc_norm):
@@ -4549,6 +4918,13 @@ def filter_results(items, search, config_obj, skip_seen=False, is_statistics=Fal
             continue
         if _is_category_blocked_title(title_norm, effective_category, query_norm):
             continue
+        if _is_controller_pad_query(query_norm):
+            if _controller_accessory_label(title_norm):
+                continue
+            if _controller_console_bundle_label(title_norm):
+                continue
+            if _wrong_controller_generation(title_norm, query_norm):
+                continue
         if effective_category == "phones":
             if "pixel" not in query_norm and item.get("buy_now") and item.get("total_price", 0) < 50:
                 continue
@@ -4561,7 +4937,7 @@ def filter_results(items, search, config_obj, skip_seen=False, is_statistics=Fal
         if effective_category == "consoles":
             if not _matches_console_query_model(title_norm, query_norm):
                 continue
-        if any(_has_term(title_norm, w) for w in exclude_words):
+        if any(_exclude_word_hits(title_norm, w) for w in exclude_words):
             continue
         if include_words and not any(w in title_norm for w in include_words):
             continue
@@ -6833,8 +7209,12 @@ async def process_searches(bot, once=False):
                         auc_item["import_charges"] = item.get("auc_import_charges") or item.get("import_charges")
                         if not item.get("best_offer"):
                             auc_no_bo.append(auc_item)
-                        elif item.get("bids_count") in (0, None):
-                            auc_bo.append(auc_item)
+                        else:
+                            if item.get("bids_count") in (0, None):
+                                auc_bo.append(auc_item)
+                            minutes = _parse_time_left_to_minutes(item.get("time_left") or "")
+                            if minutes is not None and minutes <= 1440:
+                                auc_no_bo.append(auc_item)
 
                 # After filter: if a side still has raw items but filter wiped them,
                 # empty buckets are real empty — clear transport errors for that side.
@@ -6891,20 +7271,30 @@ async def process_searches(bot, once=False):
                     sorted(auc_bo, key=total_price_key), stats_search_cfg, stats_soft_fallback=True
                 )
 
-                def get_verdict_for_item(item):
-                    """🟢 = default mode would alert; 🟡 = price ok but wait 24h; 🟣 = over limit."""
+                def get_verdict_for_item(item, bucket=None):
+                    """🟢 = default mode would alert; 🟡 = wait / uncertain Auktion+; 🟣 = over limit."""
                     if not item:
                         return "❌ Не найдено"
                     if _is_implausibly_cheap_device(item, search):
-                        return "❌ Фейк/часть"
+                        return "❌ дешевле пола"
                     eligible, reason = _notify_eligibility(item, search)
+                    clock = _auction_meta(item)
+                    tail = f" · {clock}" if clock else ""
+                    bucket_s = (bucket or "").strip()
+                    offer_only = item.get("auction") and item.get("best_offer") and not item.get("buy_now")
                     if reason == "too_cheap":
-                        return "❌ Фейк/часть"
+                        return "❌ дешевле пола"
                     if reason == "over_limit":
                         return "🟣 Дорого"
+                    if bucket_s.startswith("Auktion") and not bucket_s.startswith("Auktion+") and offer_only:
+                        return f"🟡 Auktion+{tail}"
                     if reason == "wait_24h":
-                        return "🟡 Ждёт 24ч"
+                        return f"🟡{tail}" if tail else "🟡 аукцион"
                     if eligible:
+                        if offer_only:
+                            return f"🟢 Auktion+{tail}"
+                        if item.get("auction") and tail:
+                            return f"🟢 Подходит{tail}"
                         return "🟢 Подходит"
                     return "🟣 Дорого"
 
@@ -7040,16 +7430,16 @@ async def process_searches(bot, once=False):
                     row_lines = []
                     if item:
                         url = get_short_url(item["item_id"])
-                        raw_verdict = get_verdict_for_item(item)
+                        raw_verdict = get_verdict_for_item(item, bucket=label)
 
                         if raw_verdict.startswith("🟢"):
-                            v_emoji, v_text = "🟢", "Подходит"
+                            v_emoji, v_text = "🟢", raw_verdict[2:].strip() or "Подходит"
                         elif raw_verdict.startswith("🟡"):
-                            v_emoji, v_text = "🟡", "Ждёт 24ч"
+                            v_emoji, v_text = "🟡", raw_verdict[2:].strip() or "аукцион"
                         elif raw_verdict.startswith("🟣"):
                             v_emoji, v_text = "🟣", "Дорого"
                         elif raw_verdict.startswith("❌"):
-                            v_emoji, v_text = "❌", "Фейк/часть"
+                            v_emoji, v_text = "❌", raw_verdict[2:].strip() or "отсев"
                         else:
                             v_emoji, v_text = "🟣", "Дорого"
 

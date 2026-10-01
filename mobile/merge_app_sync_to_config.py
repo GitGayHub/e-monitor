@@ -37,9 +37,14 @@ def app_search_to_config(search):
     filters = {
         "min_price": as_number(search.get("minPrice")),
         "limit_price": as_number(search.get("maxPrice")),
-        "max_price": 2500,
+        "max_price": as_number(search.get("hardMaxPrice")) or 2500,
         "condition": search.get("condition") or "any",
         "listing_type": search.get("listingType") or "all",
+        # Отдельный флаг, а не тип лота: даёт LH_BO=1 поверх LH_BIN/LH_Auction.
+        # Телефон присылает его как bestOffer, здесь он становится best_offer —
+        # без этой строки «Sofort +торг» и «Аукцион +торг» с телефона молча
+        # превращались бы в обычные Sofort и аукцион.
+        "best_offer": as_bool(search.get("bestOffer"), False),
         "seller_type": search.get("sellerType") or "any",
         "location": search.get("location") or "de",
         "category": search.get("category") or "all",

@@ -24,8 +24,12 @@ def convert_search(search):
         "query": search.get("query") or "",
         "minPrice": filters.get("min_price"),
         "maxPrice": filters.get("limit_price") or filters.get("max_price"),
+        "hardMaxPrice": filters.get("max_price") if filters.get("max_price") is not None else 2500,
         "condition": filters.get("condition") or "any",
         "listingType": filters.get("listing_type") or "all",
+        # Флаг «только с предложением цены». Без него телефон, забрав манифест,
+        # каждый раз терял бы «+торг» у поисков, заведённых на стороне бота.
+        "bestOffer": bool(filters.get("best_offer")),
         "sellerType": filters.get("seller_type") or "any",
         "location": filters.get("location") or "de",
         "category": filters.get("category") or "all",
