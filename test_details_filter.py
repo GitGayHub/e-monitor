@@ -1,9 +1,165 @@
 import unittest
+import copy
+import json
+from pathlib import Path
 
 import monitor
 
 
 class DetailsFilterTest(unittest.TestCase):
+    def test_browse_detail_failures_try_full_html_and_keep_contract_filters(self):
+        from unittest.mock import patch
+        import urllib.error
+        fixtures=json.loads((Path(__file__).parent/'qa/fixtures/html_item_details.json').read_text(encoding='utf8'))
+        failures=[urllib.error.HTTPError('https://api.ebay.com/item',code,'qa',{},None) for code in (401,403,404,503)] + [TimeoutError('qa timeout')]
+        for failure in failures:
+            for case in fixtures:
+                details=monitor._parse_item_details_html(case['html'],description=case['description'])
+                with self.subTest(failure=type(failure).__name__,id=case['id']), \
+                     patch.object(monitor,'_item_details_cache',{}),patch.object(monitor,'_ebay_api_configured',return_value=True), \
+                     patch.object(monitor,'EBAY_SOURCE','auto'),patch.object(monitor.browse_access,'is_paused',return_value=False), \
+                     patch.object(monitor.browse_access,'acquire',return_value=True),patch.object(monitor,'_get_ebay_api_token',return_value=('qa',None)), \
+                     patch.object(monitor.urllib.request,'urlopen',side_effect=failure),patch.object(monitor,'_fetch_item_details_html',return_value=details) as html:
+                    fetched=monitor._fetch_item_details(case['id'])
+                    html.assert_called_once_with(case['id'])
+                    self.assertIsNotNone(fetched)
+                    search={'query':case['query'],'filters':{'category':'phones'}}
+                    self.assertEqual(case['expected'],monitor._details_match_contract({'title':case['query']},search,fetched))
+
+    def test_token_failure_can_use_html_but_empty_description_stays_unverified(self):
+        from unittest.mock import patch
+        with patch.object(monitor,'_item_details_cache',{}),patch.object(monitor,'_ebay_api_configured',return_value=True), \
+             patch.object(monitor,'EBAY_SOURCE','auto'),patch.object(monitor.browse_access,'is_paused',return_value=False), \
+             patch.object(monitor,'_get_ebay_api_token',return_value=(None,'auth unavailable')), \
+             patch.object(monitor.urllib.request,'urlopen') as api,patch.object(monitor,'_fetch_item_details_html',return_value={'title':'Nubia Z70 Ultra','description':'  '}) as html:
+            self.assertIsNone(monitor._fetch_item_details('127849510926'))
+            api.assert_not_called();html.assert_called_once()
+
+    def test_failed_browse_and_html_transport_stay_unavailable(self):
+        from unittest.mock import patch
+        with patch.object(monitor,'_item_details_cache',{}),patch.object(monitor,'_ebay_api_configured',return_value=True), \
+             patch.object(monitor,'EBAY_SOURCE','auto'),patch.object(monitor.browse_access,'is_paused',return_value=False), \
+             patch.object(monitor.browse_access,'acquire',return_value=True),patch.object(monitor,'_get_ebay_api_token',return_value=('qa',None)), \
+             patch.object(monitor.urllib.request,'urlopen',side_effect=TimeoutError('qa')),patch.object(monitor,'_fetch_item_details_html',return_value=None) as html:
+            self.assertIsNone(monitor._fetch_item_details('999999999999'))
+            html.assert_called_once()
+
+    def test_optional_trade_is_not_a_fault_and_trade_only_stays_blocked(self):
+        fixture=json.loads((Path(__file__).parent/'qa/fixtures/optional_trade_oct12.json').read_text(encoding='utf8'))
+        for case in fixture['cases']:
+            for category in ('phones','mice','laptops','headphones','all'):
+                self.assertEqual(case['blocked'],monitor._is_description_blocked(case['description'],category),(case['name'],category))
+    def test_separate_merchant_legal_tabs_not_device_fault(self):
+        fixture=json.loads((Path(__file__).parent/'qa/fixtures/legal_tabs_oct12.json').read_text(encoding='utf8'))
+        for case in fixture['cases']:
+            for category in ('phones','mice','laptops','headphones','all'):
+                self.assertEqual(case['blocked'],monitor._is_description_blocked(case['html'],category),(case['name'],category))
+    def test_dex_se_is_a_distinct_edition_in_query_title_and_description(self):
+        fixture=json.loads((Path(__file__).parent/'qa/fixtures/dex_se_oct12.json').read_text(encoding='utf8'))
+        for case in fixture['cases']:
+            details={'title':case['title'],'description':case.get('description',case['title']+' Voll funktionsfaehig.')}
+            search={'query':case['query'],'filters':{'category':'mice'}}
+            self.assertEqual(case['accepted'],monitor._details_match_contract({'title':case['title']},search,details),case)
+    def test_merchant_grade_legend_is_not_actual_fault_but_selected_fault_remains(self):
+        import json
+        from pathlib import Path
+        fixture=json.loads((Path(__file__).parent/'qa/fixtures/merchant_condition_scale_oct12.json').read_text(encoding='utf8'))
+        for case in fixture['cases']:
+            for category in ('phones','mice','laptops','headphones','all'):
+                self.assertEqual(case['blocked'],monitor._is_description_blocked(case['html'],category),(case['name'],category))
+    def test_independent_denied_cosmetic_damage_list_keeps_following_real_faults(self):
+        import json
+        from pathlib import Path
+        fixture=json.loads((Path(__file__).parent/'qa/fixtures/denied_damage_oct12.json').read_text(encoding='utf8'))
+        for case in fixture['cases']:
+            for category in ('phones','laptops','monitors','headphones','all'):
+                self.assertEqual(case['blocked'],monitor._is_description_blocked(case['description'],category),(case['name'],category))
+    def test_actual_auction_count_refresh_and_html_scope(self):
+        fixture = json.loads((Path(__file__).parent/'qa/fixtures/auction_count_refresh_oct11.json').read_text(encoding='utf8'))
+        for case in fixture['cases']:
+            with self.subTest(case=case['name']):
+                row={'price':810,'shipping_cost':10.49,'auction':True,'buy_now':False,'bids_count':case['before']}
+                actual=monitor._calculate_total(row,{'warn_non_eu':False},case['details'])
+                self.assertEqual(case['expected'],actual.get('bids_count'))
+        for case in fixture['htmlCases']:
+            with self.subTest(case=case['name']):
+                details=monitor._parse_item_details_html(case['html'],description='Whole PS5 Pro console.')
+                self.assertEqual(case['expected'],details.get('bidCount'))
+
+    def test_phone_chip_declaration_belongs_to_the_requested_generation(self):
+        for generation, correct in (('15','17'),('16','18'),('17','19')):
+            query = f'iPhone {generation} Pro Max'
+            with self.subTest(generation=generation):
+                self.assertTrue(monitor._phone_specifications_match(query+' 256GB',f'Apple A{correct} Pro Chipsatz.',query))
+                self.assertFalse(monitor._phone_specifications_match(query+' 256GB',f'Apple A{int(correct)-1} Pro Chipsatz.',query))
+                self.assertTrue(monitor._phone_specifications_match(query+' 256GB',f'Apple A{correct} Pro Chip schneller als Apple A{int(correct)-1} Pro Chip.',query))
+                self.assertFalse(monitor._phone_chipset_matches(f'Apple A{int(correct)-1} Pro',query))
+                self.assertTrue(monitor._phone_specifications_match(query+' 256GB','iOS17. Bildschirm17cm. 6-Core GPU.',query))
+
+    def test_separate_phone_model_number_cannot_conflict_with_title(self):
+        search={'query':'iPhone 16 Pro Max','filters':{'category':'phones'}}
+        for code, accepted in (('A3296',True),('A2221 (CDMA + GSM)',False)):
+            detail={'title':'Apple iPhone 16 Pro Max 256GB','description':'Voll funktionsfaehig.',
+                    'localizedAspects':[{'name':'Modellnummer','value':code}]}
+            self.assertEqual(accepted,monitor._details_match_contract({'title':detail['title']},search,detail))
+        self.assertTrue(monitor._phone_model_number_matches('S25','Samsung Galaxy S25 Edge'))
+        self.assertFalse(monitor._phone_model_number_matches('S24','Samsung Galaxy S25 Edge'))
+        self.assertFalse(monitor._phone_model_number_matches('S25 Ultra','Samsung Galaxy S25 Edge'))
+
+    def test_recurring_sim_errors_reject_the_phone_without_rejecting_explicit_denials(self):
+        for description, expected in (
+            ('Manchmal auftauchende Fehlermeldung "SIM-Fehler". Neue SIM-Karte ausprobiert, Fehler bleibt.',True),
+            ('Intermittent SIM error. Phone needs SIM PIN again.',True),
+            ('Keine SIM-Fehler. Frei fuer alle Netze.',False),
+            ('No SIM errors, all functions work.',False),
+            ('Keine SIM-Fehler. Aber dann SIM error beim Telefonieren.',True)):
+            with self.subTest(description=description):
+                self.assertEqual(expected,monitor._is_description_blocked(description,'phones'))
+
+    def test_battery_health_titles_do_not_turn_whole_phones_into_parts(self):
+        for title, accessory in (
+            ('Apple iPhone 16 Pro Max - Geprueft - 89% Batterie - Guter Zustand',False),
+            ('iPhone 16 Pro Max 256GB Titan Schwarz /battrietustand 89%',False),
+            ('Apple iPhone 16 Pro Max 256GB Batteriezustand 89%',False),
+            ('Batterie 100% iPhone 16 Pro Max 256GB',True),
+            ('iPhone 16 Pro Max 89% Batterie nur OVP',True),
+            ('Handystand fuer iPhone 16 Pro Max',True)):
+            with self.subTest(title=title):
+                self.assertEqual(accessory,monitor._is_phone_accessory_title(monitor._normalize(title)))
+
+    def test_html_purchase_actions_ignore_mentions_of_other_formats(self):
+        from bs4 import BeautifulSoup
+        for actions, expected in ((['Bieten'], ['AUCTION']),
+                                  (['Sofort-Kaufen','Preisvorschlag senden'], ['FIXED_PRICE','BEST_OFFER']),
+                                  (['Bieten','Sofort-Kaufen'], ['FIXED_PRICE','AUCTION']),
+                                  ([], [])):
+            with self.subTest(actions=actions):
+                html = '<div>Andere Artikel Sofort-Kaufen, Bieten, Preisvorschlag senden</div>' + ''.join(
+                    f'<a class="ux-call-to-action" role="button"><span>{label}</span></a>' for label in actions)
+                self.assertEqual(expected, monitor._html_buying_options(BeautifulSoup(html, 'html.parser')))
+
+    def test_shared_format_transitions_use_current_buying_options(self):
+        cases = json.loads((Path(__file__).parent/'qa/fixtures/hybrid_refresh_cases.json').read_text(encoding='utf8'))['cases']
+        for case in cases:
+            with self.subTest(case=case['name']):
+                refreshed = monitor._calculate_total(copy.deepcopy(case['item']), {'warn_non_eu': False}, case['details'])
+                for field, value in case['expected'].items():
+                    self.assertEqual(value, refreshed[field], field)
+                if refreshed['buy_now']:
+                    self.assertAlmostEqual(refreshed['price']+6.19, refreshed['bin_total_price'])
+
+    def test_disappeared_purchase_is_rejected_before_notification(self):
+        from test_search_intent_rules import DummyConfig, item
+        row = item('Apple iPhone 16 Pro Max 256GB', price=510, shipping_cost=6.19,
+                   bin_price=510, _was_hybrid=True, time_left='2 Tage')
+        monitor._refresh_candidate_details(row, {'buyingOptions':['AUCTION'],
+            'price':{'value':'351','currency':'EUR'},'currentBidPrice':{'value':'351','currency':'EUR'}}, {})
+        buy_search = {'query':'iPhone 16 Pro Max','filters':{'category':'phones','listing_type':'buy_now','limit_price':610}}
+        self.assertEqual([], monitor.filter_results([row], buy_search, DummyConfig(), skip_seen=True, is_statistics=True))
+        # The remaining auction must wait for its normal ending-time rule.
+        auc_search = {'query':'iPhone 16 Pro Max','filters':{'category':'phones','listing_type':'auction','limit_price':610}}
+        self.assertEqual([], monitor.filter_results([row], auc_search, DummyConfig(), skip_seen=True))
+
     def test_description_noise_does_not_block_valid_phone_metadata(self):
         search = {"query": "iPhone 15 Pro Max", "filters": {"category": "phones"}}
         details = {
@@ -185,6 +341,68 @@ class DetailsFilterTest(unittest.TestCase):
         desc = "Das Backcover ist nicht gebrochen, keine Risse."
         self.assertFalse(monitor._is_description_blocked(desc, "phones"))
 
+    def test_review_stickdrift_does_not_block(self):
+        html = """
+        <div class="x-item-description-child">DualSense wie neu. Keine Mängel.</div>
+        <section id="rwid">
+          <h2>Produktbewertungen</h2>
+          <p>18. Feb. 2025</p>
+          <p>Stickdrift musste es selber aufschrauben</p>
+        </section>
+        """
+        self.assertFalse(monitor._is_description_blocked(html, "consoles"))
+
+    def test_seller_stickdrift_still_blocks(self):
+        desc = "Der linke Stick hat einen leichten Stickdrift"
+        self.assertTrue(monitor._is_description_blocked(desc, "consoles"))
+
+    def test_dualsense_gamepad_matches_controller_query(self):
+        title = monitor._normalize("Sony DualSense Wireless Gamepad - Weiß")
+        self.assertTrue(monitor._has_query_word(title, "controller"))
+        self.assertTrue(monitor._query_matches_title(title, "dualsense controller"))
+
+    def test_iphone_display_parts_are_accessories(self):
+        titles = [
+            "iPhone 15 14 13 13pro 12 11 Pro Pro Max Display Touch LCD Glas ReparaturService",
+            "Original iPhone 15 Pro Max Refurbed Display Bildschirm Touchscreen",
+            "Apple iPhone 15 Pro Max Super Retina Pro OLED LCD Display Pulled",
+            "Original Genuine Display für iPhone 15 Pro Max Bildschirm von Apple geliefert",
+            "Ori Displayeinheit für Apple iPhone 15 Pro Max Serviceware",
+        ]
+        for raw in titles:
+            self.assertTrue(
+                monitor._is_phone_accessory_title(monitor._normalize(raw)),
+                raw,
+            )
+        phone = monitor._normalize("Apple iPhone 15 Pro Max 256GB Titan Natur")
+        self.assertFalse(monitor._is_phone_accessory_title(phone))
+
+    def test_dualsense_plus_dock_and_hall_sticks_ignore_stop_words(self):
+        pad_dock = monitor._normalize(
+            "Sony PlayStation 5 DualSense Wireless-Controller Camouflage + ISY Ladestation"
+        )
+        hall = monitor._normalize(
+            "Sony DualSense Wireless Ps5 Controller Galactic Purple (Hall Effect Sticks)"
+        )
+        dock_only = monitor._normalize("PS5 DualSense Ladestation Charging Station")
+        stick_parts = monitor._normalize("PS5 DualSense Analog Sticks Ersatzteile")
+        self.assertFalse(monitor._exclude_word_hits(pad_dock, "ladestation"))
+        self.assertTrue(monitor._exclude_word_hits(dock_only, "ladestation"))
+        self.assertFalse(monitor._exclude_word_hits(hall, "sticks"))
+        self.assertFalse(monitor._exclude_word_hits(hall, "hall"))
+        self.assertTrue(monitor._exclude_word_hits(stick_parts, "sticks"))
+
+    def test_plain_text_reviews_heading_is_stripped(self):
+        text = (
+            "DualSense Midnight Black, alles ok.\n"
+            "Produktbewertungen\n"
+            "18. Feb. 2025\n"
+            "Stickdrift musste es selber aufschrauben"
+        )
+        cleaned = monitor._strip_review_sections(text)
+        self.assertIn("alles ok", cleaned)
+        self.assertNotIn("Stickdrift", cleaned)
+
     def test_hybrid_listing_prices_and_grouping(self):
         # 1. HTML search result parsing of a hybrid listing
         html = """
@@ -195,6 +413,7 @@ class DetailsFilterTest(unittest.TestCase):
             <span class="s-item__price">EUR 2.720,00</span>
             <span class="s-item__price">oder Sofort-Kaufen: EUR 3.808,00</span>
             <span>0 Gebote</span>
+            <span class="s-item__time-left">Endet in 1 Std</span>
             <span>+ EUR 24,00 Lieferung</span>
           </li>
         </ul>

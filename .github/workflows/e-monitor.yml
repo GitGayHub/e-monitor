@@ -10,33 +10,49 @@ on:
       - "price_history.db"
       - "run_log.json"
       - "mobile/app_sync.json"
+      - "mobile/feed.json"
+      - "mobile/feed_pending.json"
+      - "mobile/median_delivery.json"
+      - "mobile/runtime_status.json"
       - "details_test_output.json"
       - "monitor_debug_tail.txt"
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
+  # App Sync shares our queue to protect production state. Its queued run can
+  # replace a pending push-triggered monitor; always resume after it succeeds.
+  workflow_run:
+    workflows: ["Android App Sync"]
+    branches: [main]
+    types: [completed]
 
 concurrency:
   # Exactly ONE e-monitor at a time (push/schedule/manual share the group).
   # Parallel runners (old unique-per-dispatch groups) hammer eBay and turn
   # half of statistics into soft-blocks. Do NOT cancel-in-progress:
   # statistics needs ~15–40 min; a 5‑min cron must wait, not kill mid-run.
-  group: e-monitor-v2
+  # A cancelled/failed App Sync completion is skipped below, but workflow-level
+  # concurrency is evaluated before that job condition. Keep skipped events out
+  # of the production queue so they cannot replace a pending real monitor run.
+  group: ${{ (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success') && 'e-monitor-v2' || format('e-monitor-skipped-{0}', github.run_id) }}
   cancel-in-progress: false
 
 jobs:
   check_e:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     # Statistics (4 buckets × every product + live details) exceeds 20 min.
     timeout-minutes: 45
     permissions:
       contents: write
+      actions: write
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 20
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -45,11 +61,24 @@ jobs:
           cache: pip
 
       - name: Install dependencies
+        timeout-minutes: 4
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          pip install playwright
-          python -m playwright install --with-deps chromium
+          python -m pip install --disable-pip-version-check --timeout 20 --retries 2 -r requirements.txt
+
+      # Browser downloads/system packages are optional retrieval support, not
+      # a reason to leave every search stopped for the whole45-minute job.
+      # HTML requests remain primary; Browse API remains the bounded reserve.
+      - name: Prepare optional HTML browser
+        id: html_browser
+        timeout-minutes: 4
+        continue-on-error: true
+        run: |
+          python -m pip install --disable-pip-version-check --timeout 20 --retries 1 playwright
+          python qa/prepare_html_browser.py
+
+      - name: Report browser fallback
+        if: steps.html_browser.outcome != 'success'
+        run: echo "::warning::HTML browser preparation failed or timed out. Continue with HTML requests and the quota-limited API fallback; access errors remain errors."
 
       - name: Decrypt config
         env:
@@ -67,17 +96,25 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          EBAY_CLIENT_ID_2: ${{ secrets.EBAY_CLIENT_ID_2 }}
+          EBAY_CLIENT_SECRET_2: ${{ secrets.EBAY_CLIENT_SECRET_2 }}
+          EBAY_CLIENT_ID_3: ${{ secrets.EBAY_CLIENT_ID_3 }}
+          EBAY_CLIENT_SECRET_3: ${{ secrets.EBAY_CLIENT_SECRET_3 }}
+          EBAY_API_KEYS: ${{ secrets.EBAY_API_KEYS }}
           EBAY_MARKETPLACE_ID: EBAY_DE
-          # HTML first (curl_cffi + m.ebay + Playwright). Browse API only last resort.
+          EMOBILE_CONFIG: "1"
+          # HTML is primary; Browse API is a bounded reserve respecting quota.
           EBAY_SOURCE: auto
-          EBAY_HTML_PLAYWRIGHT: "1"
+          EBAY_HTML_PLAYWRIGHT: ${{ steps.html_browser.outcome == 'success' && '1' || '0' }}
           EBAY_HTML_MOBILE_FIRST: "1"
           # GitHub's 5-min cron is best effort and regularly lands 10–40 min
           # late, which is what made alerts arrive an hour after the listing.
           # So one run keeps sweeping for its whole budget instead of doing two
           # passes and waiting for the scheduler; the concurrency group makes
           # the next run queue up right behind it.
-          RUN_INTERVAL_SEC: 60
+          # Search-level180s pacing and provider quota still apply. This is
+          # only the checkpoint-to-next-pass pause, not a per-product interval.
+          RUN_INTERVAL_SEC: 10
           # 30 min of sweeping + the manifest and state-commit steps stay clear
           # of the job's 45-min timeout even when a pass runs long.
           RUN_BUDGET_SEC: 1800
@@ -101,9 +138,28 @@ jobs:
             echo "===== E MONITOR ITERATION $i (budget ${RUN_BUDGET_SEC}s) =====" | tee -a run_output_all.log
             echo "iteration_start=$(date -u '+%Y-%m-%d %H:%M:%S UTC')" | tee -a run_output_all.log
 
+            git pull --ff-only origin main || exit 1
             pass_start=$SECONDS
-            python monitor.py --once 2>&1 | tee run_output.log
+            # Refresh explicit phone settings before each sweep, never overwrite
+            # a pending Android manifest with a stale server config.
+            python config_crypt.py decrypt config.json.enc config.json || exit 1
+            WRITER="$(python -c 'import json; print(json.load(open("mobile/app_sync.json")).get("writer", "server"))')"
+            if [ "$WRITER" = "android" ]; then
+              python mobile/merge_app_sync_to_config.py || exit 1
+            fi
+            remaining=$(( RUN_BUDGET_SEC - (SECONDS - loop_start) ))
+            if [ "$remaining" -le 30 ]; then break; fi
+            pass_budget=$(( remaining - 20 ))
+            if [ "$pass_budget" -gt 480 ]; then pass_budget=480; fi
+            # Yield cooperatively before the hard guard. Keep90s for the last
+            # bounded network call and checkpoint; never cancel a Telegram send.
+            soft_budget=$(( pass_budget - 90 ))
+            if [ "$soft_budget" -le 30 ]; then break; fi
+            EMONITOR_PASS_SECONDS="$soft_budget" timeout --signal=TERM --kill-after=10s "${pass_budget}s" python monitor.py --once 2>&1 | tee run_output.log
             MONITOR_STATUS=${PIPESTATUS[0]}
+            if [ "$MONITOR_STATUS" -eq 124 ] || [ "$MONITOR_STATUS" -eq 137 ]; then
+              python -m mobile.runtime_status "Проверка превысила время одного шага; состояние сохранено, очередь продолжится"
+            fi
             pass_dur=$(( SECONDS - pass_start ))
             echo "pass_seconds=$pass_dur" | tee -a run_output_all.log
             cat run_output.log >> run_output_all.log
@@ -188,6 +244,7 @@ jobs:
               'time': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'),
               'trigger': os.environ.get('GITHUB_EVENT_NAME', '${{ github.event_name }}'),
               'loop_index': int(os.environ.get('LOOP_INDEX') or 0),
+              'logic_version': int(open('logic_version.txt', encoding='utf-8').read().strip()),
               'new': output.count('send_notification') + output.count('🆕') + output.count('🚨'),
               'blocked': bool(reason),
               'blocked_reason': reason,
@@ -202,27 +259,26 @@ jobs:
           print(f'Log: {entry}')
           PY
 
-            git add seen_ids.json price_history.db run_log.json || true
+            tail -n 240 run_output_all.log > monitor_debug_tail.txt
+            python config_crypt.py encrypt config.json config.json.enc || exit 1
+            python mobile/build_app_sync.py || exit 1
+            git add seen_ids.json price_history.db run_log.json config.json.enc || true
+            [ -f mobile/feed.json ] && git add mobile/feed.json
+            [ -f mobile/feed_pending.json ] && git add mobile/feed_pending.json
+            [ -f mobile/telegram_text_outbox.json.enc ] && git add mobile/telegram_text_outbox.json.enc
             [ -f mobile/app_sync.json ] && git add mobile/app_sync.json
+            [ -f mobile/runtime_status.json ] && git add mobile/runtime_status.json
             [ -f details_test_output.json ] && git add details_test_output.json
             [ -f monitor_debug_tail.txt ] && git add monitor_debug_tail.txt
             if ! git diff --cached --quiet; then
               git commit -m "Checkpoint monitor state"
               # seen_ids must reach origin so the next run does not re-notify.
-              push_ok=0
-              for attempt in 1 2 3 4 5; do
-                git pull --rebase --autostash origin main || true
-                if git push; then
-                  push_ok=1
-                  break
-                fi
-                echo "Checkpoint push failed (attempt $attempt/5), retrying..."
-                sleep 3
-              done
-              if [ "$push_ok" -ne 1 ]; then
-                echo "ERROR: failed to push checkpoint state after 5 attempts" >&2
-                exit 1
-              fi
+              python mobile/checkpoint_push.py || exit 1
+            fi
+
+            if [ "$MONITOR_STATUS" -ne 0 ]; then
+              echo "Monitor failed; checkpoint published, stopping for diagnosis"
+              exit "$MONITOR_STATUS"
             fi
 
             # The 4-bucket report is one long diagnostic pass, never a loop.
@@ -262,7 +318,11 @@ jobs:
           git config --global user.name "E Bot"
           git config --global user.email "bot@noreply.github.com"
           git add seen_ids.json price_history.db run_log.json || true
+          [ -f mobile/feed.json ] && git add mobile/feed.json
+          [ -f mobile/feed_pending.json ] && git add mobile/feed_pending.json
+          [ -f mobile/telegram_text_outbox.json.enc ] && git add mobile/telegram_text_outbox.json.enc
           [ -f mobile/app_sync.json ] && git add mobile/app_sync.json
+          [ -f mobile/runtime_status.json ] && git add mobile/runtime_status.json
           [ -f details_test_output.json ] && git add details_test_output.json
           [ -f monitor_debug_tail.txt ] && git add monitor_debug_tail.txt
           if git diff --cached --quiet; then
@@ -270,19 +330,30 @@ jobs:
             exit 0
           fi
           git commit -m "Update monitor state"
-          push_ok=0
-          for attempt in 1 2 3 4 5; do
-            git pull --rebase --autostash origin main || true
-            if git push; then
-              push_ok=1
-              break
-            fi
-            echo "Final state push failed (attempt $attempt/5), retrying..."
-            sleep 3
-          done
-          if [ "$push_ok" -ne 1 ]; then
-            echo "ERROR: failed to push final monitor state after 5 attempts" >&2
-            exit 1
+          python mobile/checkpoint_push.py
+
+      - name: Queue next normal run if the scheduler has left a gap
+        if: success()
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: python qa/dispatch_followup.py
+
+      - name: Publish failure without acknowledging pending settings
+        if: failure()
+        env:
+          CONFIG_PASSPHRASE: ${{ secrets.CONFIG_PASSPHRASE }}
+        run: |
+          python mobile/runtime_status.py "Рабочий прогон завершился ошибкой; новая конфигурация не подтверждена"
+          git config user.name "E Bot"
+          git config user.email "bot@noreply.github.com"
+          git add mobile/runtime_status.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish monitor failure status"
+            python mobile/checkpoint_push.py
           fi
 
 # Trigger: 2026-07-01T07:22:00Z

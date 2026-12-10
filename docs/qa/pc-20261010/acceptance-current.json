@@ -1,0 +1,3792 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-10-21T00:29:32.524529+00:00",
+  "overall": "PARTIAL",
+  "acceptanceComplete": false,
+  "apkVersion": "0.132",
+  "logicVersion": 1792541451,
+  "inventorySource": "PhysicalAPK0.106 all50saved rows/columns preserved before install through report/viewer/overview",
+  "savedSearches": 50,
+  "activeSearches": 48,
+  "activeProducts": 26,
+  "baskets": 104,
+  "scopeWarning": "Phone execution and unit parity do not certify independent catalogue/filters or actual Telegram delivery.",
+  "requirements": [
+    {
+      "id": "settings_roundtrip",
+      "request": "Все поля schema1, bestOffer, пустые/нули/false; APK→БД→GitHub→действующая конфигурация",
+      "status": "PARTIAL",
+      "evidence": [
+        "runtime066.json",
+        "REPORT.md",
+        "PRICE_CHAIN_094.md",
+        "EMULATOR_094.md",
+        "EMULATOR_094.json"
+      ],
+      "remaining": "Проверить полный набор schema1/пустые/нули/false, отключённые варианты и конфликты; реальная LG430→429→430 цепочка и GitHub Telegram120032 подтверждены на093."
+    },
+    {
+      "id": "settings_concurrency",
+      "request": "Фоновая синхронизация, удаление/восстановление, конфликт и offline-правки",
+      "status": "PARTIAL",
+      "evidence": [
+        "REPORT.md",
+        "EMULATOR_094.md",
+        "EMULATOR_094.json"
+      ],
+      "remaining": "Свежие UI сценарии гонок, сохранение после перезапуска и отсутствие воскрешения удалённых поисков."
+    },
+    {
+      "id": "group_price",
+      "request": "Один лимит обновляет все варианты товара, включая отключённые, без потери ID/флагов",
+      "status": "PARTIAL",
+      "evidence": [
+        "REPORT.md",
+        "PRICE_CHAIN_094.md",
+        "EMULATOR_094.md",
+        "EMULATOR_094.json"
+      ],
+      "remaining": "Проверить полный набор schema1/пустые/нули/false, отключённые варианты и конфликты; реальная LG430→429→430 цепочка и GitHub Telegram120032 подтверждены на093."
+    },
+    {
+      "id": "owner_changes",
+      "request": "Удалить15PM;16PM610;17PM910;S25Edge325;RayGen2 225; дополнительные названия",
+      "status": "PARTIAL",
+      "evidence": [
+        "REPORT.md"
+      ],
+      "remaining": "Настройки сохранены; независимое покрытие всех добавленных названий ещё неполное."
+    },
+    {
+      "id": "model_identity",
+      "request": "Бренд/семейство/поколение/Pro/Max/Ultra/Ti/DEX/SE, собственные характеристики",
+      "status": "PARTIAL",
+      "evidence": [
+        "DEX_MANUAL064.md",
+        "SAMSUNG_MANUAL.md",
+        "PS5_SSD_CORRECTION.md",
+        "S24_FAMILY_095.md",
+        "S24_BROWSER_095.json",
+        "PHONE_095.json",
+        "REPORT_096.md",
+        "S24_BROWSER_096.json",
+        "PHONE_096.json",
+        "REPORT_097.md",
+        "PHONE_097.json",
+        "REPORT_106.md",
+        "BROWSER_S24_106.json",
+        "PHONE_REPORT_106.json"
+      ],
+      "remaining": "Все26товаров и новые запросы; соседние модели/iOS17/17cm/части."
+    },
+    {
+      "id": "device_purpose",
+      "request": "Устройство/запчасть/совместимость/комплект; Sony swivel spindle buckle Drehgelenk f.Sony",
+      "status": "PARTIAL",
+      "evidence": [
+        "SONY_MANUAL.md",
+        "ASUS_MANUAL066.md",
+        "S24_FAMILY_095.md",
+        "S24_BROWSER_095.json",
+        "PHONE_095.json",
+        "REPORT_096.md",
+        "S24_BROWSER_096.json",
+        "PHONE_096.json",
+        "REPORT_106.md",
+        "BROWSER_S24_106.json",
+        "PHONE_REPORT_106.json"
+      ],
+      "remaining": "Независимые случаи всех категорий и сравнение по каждому ID."
+    },
+    {
+      "id": "seller_description",
+      "request": "Полное собственное описание, дефекты/ремонт/блокировки/комплект; без отзывов и рекомендаций",
+      "status": "PARTIAL",
+      "evidence": [
+        "DEX_MANUAL064.md",
+        "PIXEL_BATTERY_FIX.md",
+        "ASUS_MANUAL066.md",
+        "S24_FAMILY_095.md",
+        "S24_BROWSER_095.json",
+        "PHONE_095.json",
+        "REPORT_096.md",
+        "S24_BROWSER_096.json",
+        "PHONE_096.json",
+        "REPORT_106.md",
+        "BROWSER_S24_106.json",
+        "PHONE_REPORT_106.json"
+      ],
+      "remaining": "Недоступные тела остаются непроверенными; повторное применение всех фильтров после detail refresh."
+    },
+    {
+      "id": "owner_filters",
+      "request": "Обязательные/запрещённые слова, seller bans, hidden IDs, состояние/регион/радиус",
+      "status": "PARTIAL",
+      "evidence": [
+        "REPORT.md",
+        "REPORT_096.md",
+        "S24_BROWSER_096.json",
+        "PHONE_096.json"
+      ],
+      "remaining": "Полная таблица границ и свежая UI/server сверка, а не только3970compatibility."
+    },
+    {
+      "id": "price_contract",
+      "request": "Товар+доставка+импорт, min/notify/hardMax, hybrid BIN и bid",
+      "status": "PARTIAL",
+      "evidence": [
+        "OLED4050_MANUAL061.md",
+        "PS5_MANUAL.md",
+        "AUCTION_REFRESH061.md",
+        "REPORT_074.md",
+        "S24_FAMILY_095.md",
+        "S24_BROWSER_095.json",
+        "PHONE_095.json",
+        "REPORT_096.md",
+        "S24_BROWSER_096.json",
+        "PHONE_096.json"
+      ],
+      "remaining": "Все используемые категории и четыре корзины; цена изменившегося лота отдельно."
+    },
+    {
+      "id": "auction_notifications",
+      "request": "Точное время24ч/1ч/15м, waiting/sent/failed и повторные стадии",
+      "status": "PARTIAL",
+      "evidence": [
+        "AUCTION_REFRESH061.md",
+        "SAMSUNG_MANUAL.md"
+      ],
+      "remaining": "Сверить свежие живые аукционы/предыдущие доставки/ошибки, не считать savedreport отправкой."
+    },
+    {
+      "id": "shared_paths",
+      "request": "Общие решения превью/ручной проверки/мониторинга/статистики",
+      "status": "PARTIAL",
+      "evidence": [
+        "GLOBAL_PHONE063.md",
+        "REPORT.md",
+        "REPORT_074.md"
+      ],
+      "remaining": "Все26товаров с независимым вердиктом; ошибки запроса не становятся успехом с0результатов."
+    },
+    {
+      "id": "manual_catalogue",
+      "request": "40–50уникальных browser лотов/товар либо весь действительно меньший каталог, все4корзины/названия",
+      "status": "PARTIAL",
+      "evidence": [
+        "GLOBAL_PHONE063.md"
+      ],
+      "remaining": "Продолжить недостающие группы, aliases, minima, пустые корзины; свести прежние private доказательства."
+    },
+    {
+      "id": "progress_and_races",
+      "request": "Этап/%/объём описаний, квота/ошибка/отмена, старый запрос не перезаписывает новый",
+      "status": "PARTIAL",
+      "evidence": [
+        "progress.png",
+        "dex-grade065.png"
+      ],
+      "remaining": "Свежие UI сценарии смены/отмены запросов и фоновой ошибки."
+    },
+    {
+      "id": "single_product",
+      "request": "Карточка проверяет один товар/4корзины, отдельное редактирование и одна корзина",
+      "status": "PARTIAL",
+      "evidence": [
+        "dex-four065.png",
+        "REPORT.md"
+      ],
+      "remaining": "Полный проход актуальной UI на0.066+ и сохранённого отчёта после перезапуска."
+    },
+    {
+      "id": "overview_and_staleness",
+      "request": "Обзор/версии/server state/lastSuccess/revision; старый отчёт помечен после правок",
+      "status": "PARTIAL",
+      "evidence": [
+        "overview065.png",
+        "runtime066.json"
+      ],
+      "remaining": "Свежий вид Overview0.066 и invalidation после изменения условий."
+    },
+    {
+      "id": "api_html_failover",
+      "request": "При исчерпанной квоте последовательный HTML fallback, backoff; ошибки отдельно от пустого каталога",
+      "status": "PARTIAL",
+      "evidence": [
+        "html-four054.png",
+        "leading-negative-control054.json"
+      ],
+      "remaining": "Настоящее исчерпание API квоты/429 и физический fallback; HTML тоже не гарантирует доступность всегда."
+    },
+    {
+      "id": "pickup",
+      "request": "Только Berlin либо≤80км от09648; город и расстояние в Telegram",
+      "status": "PARTIAL",
+      "evidence": [
+        "REPORT.md"
+      ],
+      "remaining": "Свежий действующий NurAbholung лот, отрицательные дальние/неизвестные места и прямое чтение нового Telegram."
+    },
+    {
+      "id": "telegram_media",
+      "request": "Фото из собственного объявления, точный лот/цены/этап/APK/правила",
+      "status": "PARTIAL",
+      "evidence": [
+        "telegram-client061.json",
+        "telegram-outbox062.json",
+        "REPORT_074.md"
+      ],
+      "remaining": "Текущая версия/фото/полный текст непосредственно в ПК-клиенте;119991/119992не повторять."
+    },
+    {
+      "id": "delivery_feed",
+      "request": "Лента только после подтверждённой Telegram отправки, сбой публикации повторяет лишь feed",
+      "status": "PARTIAL",
+      "evidence": [
+        "REPORT.md"
+      ],
+      "remaining": "Реальное восстановление публикации без повторной отправки и cross-job checkpoint."
+    },
+    {
+      "id": "delivery_recovery",
+      "request": "СетьTelegram/GitHub/eBay, dedup/restart/429/ambiguous timeout/outbox междуjobs",
+      "status": "PARTIAL",
+      "evidence": [
+        "telegram-outbox062.json"
+      ],
+      "remaining": "Неоднозначная доставка самой фотографии и реальная переносимая очередь остаются открыты."
+    },
+    {
+      "id": "deploy_invariants",
+      "request": "Опубликовать проверенные APK/правила, сохранить подпись/данные/normal/recipient/searches",
+      "status": "PARTIAL",
+      "evidence": [
+        "runtime066.json",
+        "ASUS_CORRECTION066.md",
+        "REPORT_074.md"
+      ],
+      "remaining": "0.066 установлен/серверприменил/CIуспешен; повторный полный аудит остаётся открытым."
+    },
+    {
+      "id": "final_report",
+      "request": "Все запросы/фильтры/ссылки/время/скрины/версии/реальные доставки/непроверенные сценарии",
+      "status": "PARTIAL",
+      "evidence": [
+        "ACCEPTANCE_CURRENT.md"
+      ],
+      "remaining": "Итоговый вердикт только после всех ворот; сейчас PARTIAL."
+    }
+  ],
+  "products": [
+    {
+      "key": "4050_oled",
+      "name": "4050 OLED",
+      "savedIds": [
+        "4050_oled_buy",
+        "4050_oled_auc"
+      ],
+      "limits": [
+        625.0,
+        625.0
+      ],
+      "configuredQuery": "4050 oled",
+      "basicAliasGenerator": [
+        "4050 oled"
+      ],
+      "aliasesComplete": false,
+      "category": "laptops",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 40,
+        "nonemptyFullBodies": 40,
+        "evidence": "OLED4050_MANUAL061.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1478.2,
+          "url": "https://www.ebay.de/itm/267808972389?_skw=rtx+4050+oled+laptop&hash=item3e5aa89e65:g:IcAAAeSwufhqyQov",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 849.0,
+          "url": "https://www.ebay.de/itm/257781542239?_skw=rtx+4050+oled+laptop&hash=item3c04fa2d5f:g:yFcAAeSw8z5qwkv9",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено подходящих · Отсев кандидатов (1): модель / характеристики не соответствуют поиску ×1",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "4060_oled",
+      "name": "4060 OLED",
+      "savedIds": [
+        "4060_oled_buy",
+        "4060_oled_auc"
+      ],
+      "limits": [
+        750.0,
+        750.0
+      ],
+      "configuredQuery": "4060 oled",
+      "basicAliasGenerator": [
+        "4060 oled"
+      ],
+      "aliasesComplete": false,
+      "category": "laptops",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 41,
+        "nonemptyFullBodies": 41,
+        "evidence": "OLED4060_MANUAL062.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1399.0,
+          "url": "https://www.ebay.de/itm/407108230772?_skw=rtx+4060+%28aero%2Cvivobook%2Cspectre%2Cyoga%2Cxps%2Clegion%2Cproart%29&hash=item5ec98a9e74:g:lqEAAeSwwnxqaz92",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1304.49,
+          "url": "https://www.ebay.de/itm/357207267549?_skw=rtx+4060+oled+laptop&hash=item532b3658dd:g:pGYAAeSwmdhoY93m",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено подходящих · Отсев кандидатов (1): модель / характеристики не соответствуют поиску ×1",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "4080_pc",
+      "name": "4080",
+      "savedIds": [
+        "4080_pc_buy",
+        "4080_pc_auc"
+      ],
+      "limits": [
+        1200.0,
+        1200.0
+      ],
+      "configuredQuery": "4080 (pc, rechner, computer, desktop, gaming pc)",
+      "basicAliasGenerator": [
+        "4080 pc",
+        "4080 rechner",
+        "4080 computer",
+        "4080 desktop",
+        "4080 gaming pc",
+        "gaming pc 4080",
+        "rtx 4080 gaming pc",
+        "RTX4080"
+      ],
+      "aliasesComplete": false,
+      "category": "computers",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 42,
+        "nonemptyFullBodies": 42,
+        "historical": true,
+        "sourceDate": "6–7October2026",
+        "evidence": "4080_pc-historical-manual.json",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1709.0,
+          "url": "https://www.ebay.de/itm/287221987446?_skw=4080+pc&hash=item42dfc3b876:g:GlIAAeSwVhJpvqux",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1823.99,
+          "url": "https://www.ebay.de/itm/117422395011?_skw=4080+pc&hash=item1b56eb8e83:g:MW8AAeSwguFqsAsv",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 2023.99,
+          "url": "https://www.ebay.de/itm/137827997569?_skw=4080+pc&hash=item2017305781:g:~d4AAeSwRdtqvU6S",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1210.49,
+          "url": "https://www.ebay.de/itm/900005952964?_skw=4080+pc&hash=itemd18c88fdc4:g:VoAAAeSw5d9qy52k",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "5070_ti_pc",
+      "name": "5070 Ti",
+      "savedIds": [
+        "5070_ti_pc_buy",
+        "5070_ti_pc_auc"
+      ],
+      "limits": [
+        1300.0,
+        1300.0
+      ],
+      "configuredQuery": "5070 ti (pc, rechner, computer, desktop, gaming pc)",
+      "basicAliasGenerator": [
+        "5070 ti pc",
+        "5070 ti rechner",
+        "5070 ti computer",
+        "5070 ti desktop",
+        "5070 ti gaming pc",
+        "gaming pc 5070 ti",
+        "rtx 5070 ti gaming pc",
+        "RTX5070TI"
+      ],
+      "aliasesComplete": false,
+      "category": "computers",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 50,
+        "nonemptyFullBodies": 49,
+        "historical": true,
+        "sourceDate": "6–7October2026",
+        "evidence": "5070_ti_pc-historical-manual.json",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1820.66,
+          "url": "https://www.ebay.de/itm/314313513318?_skw=5070+ti+pc&hash=item492e8b9966:g:pb4AAOSwpwBjlK7u",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 2206.19,
+          "url": "https://www.ebay.de/itm/800754089913?_skw=5070+ti+pc&hash=itemba70a9bfb9:g:Oi8AAeSwrRRqwWSV",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 2000.0,
+          "url": "https://www.ebay.de/itm/168785489368?_skw=5070+ti+pc&hash=item274c662dd8:g:Y8IAAeSwiiZqy5Hy",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "asus_vivobook_14x_oled",
+      "name": "Asus Vivobook 14x OLED",
+      "savedIds": [
+        "asus_vivobook_14x_oled_buy",
+        "asus_vivobook_14x_oled_auc"
+      ],
+      "limits": [
+        425.0,
+        425.0
+      ],
+      "configuredQuery": "asus vivobook 14x oled",
+      "basicAliasGenerator": [
+        "asus vivobook 14x oled",
+        "asus vivobook14x oled",
+        "vivobook 14 x oled"
+      ],
+      "aliasesComplete": false,
+      "category": "laptops",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 23,
+        "nonemptyFullBodies": 17,
+        "evidence": "ASUS_MANUAL066.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "asus-phone066.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 547.69,
+          "url": "https://www.ebay.de/itm/236643373203?_skw=asus+vivobook+14x+oled&hash=item37190b5093:g:x-0AAeSwl~tpgJ9J",
+          "executionEvidence": "asus-phone066.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "asus-phone066.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "asus-phone066.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ],
+      "browserAliasesEvidence": "ASUS_ALIASES066.md"
+    },
+    {
+      "key": "iphone_16_pro_max",
+      "name": "iPhone 16 Pro Max",
+      "savedIds": [
+        "iphone_16_pro_max_buy",
+        "iphone_16_pro_max_auc"
+      ],
+      "limits": [
+        610.0,
+        610.0
+      ],
+      "configuredQuery": "iPhone 16 Pro Max",
+      "basicAliasGenerator": [
+        "iphone 16 pro max",
+        "apple iphone 16 pro max",
+        "iphone16 pro max",
+        "iphone16promax"
+      ],
+      "aliasesComplete": false,
+      "category": "phones",
+      "region": "de",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 47,
+        "nonemptyFullBodies": 45,
+        "historical": true,
+        "sourceDate": "6–7October2026",
+        "evidence": "iphone_16_pro_max-historical-manual.json",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 644.99,
+          "url": "https://www.ebay.de/itm/820170817255?_skw=iphone+16+pro+max&hash=itembef5fd7ee7:g:oKsAAeSwG9FqkF1L",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 705.19,
+          "url": "https://www.ebay.de/itm/117460155927?_skw=iphone+16+pro+max&hash=item1b592bbe17:g:P1kAAeSwfe5qyzHs",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟡 Ожидает времени аукциона · 1д 21ч · 0 ставок",
+          "total": 1.0,
+          "url": "https://www.ebay.de/itm/407278414311?_skw=iphone+16+pro+max&hash=item5ed3af69e7:g:jvoAAeSw2fxqyOxt",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 706.19,
+          "url": "https://www.ebay.de/itm/407268365668?_skw=iphone+16+pro+max&hash=item5ed3161564:g:71wAAeSwRWxqw11c",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "iphone_17_pro_max",
+      "name": "iPhone 17 Pro Max",
+      "savedIds": [
+        "iphone_17_pro_max"
+      ],
+      "limits": [
+        910.0
+      ],
+      "configuredQuery": "iphone 17 pro max",
+      "basicAliasGenerator": [
+        "iphone 17 pro max",
+        "apple iphone 17 pro max",
+        "iphone17 pro max",
+        "iphone17promax"
+      ],
+      "aliasesComplete": false,
+      "category": "phones",
+      "region": "de",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 48,
+        "nonemptyFullBodies": 47,
+        "historical": true,
+        "sourceDate": "6–7October2026",
+        "evidence": "iphone_17_pro_max-historical-manual.json",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1013.99,
+          "url": "https://www.ebay.de/itm/800760589970?_skw=iphone+17+pro+max&hash=itemba710cee92:g:HAMAAeSwWyBqwTXY",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 926.19,
+          "url": "https://www.ebay.de/itm/227563988660?_skw=iphone+17+pro+max&hash=item34fbdee6b4:g:XyIAAeSwdH5qzOfK",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟡 Ожидает времени аукциона · 5д 16ч · 3 ставки",
+          "total": 420.0,
+          "url": "https://www.ebay.de/itm/168785061740?_skw=iphone+17+pro+max&hash=item274c5fa76c:g:sJ4AAeSwuVdqy1BT",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1112.99,
+          "url": "https://www.ebay.de/itm/900001225244?_skw=iphone+17+pro+max&hash=itemd18c40da1c:g:zboAAeSwwzdqvMbY",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "lg_ultragear_oled_480hz",
+      "name": "Lg Ultragear OLED 480hz",
+      "savedIds": [
+        "lg_ultragear_oled_480hz_buy",
+        "lg_ultragear_oled_480hz_auc"
+      ],
+      "limits": [
+        430.0,
+        430.0
+      ],
+      "configuredQuery": "lg ultragear oled 480hz",
+      "basicAliasGenerator": [
+        "lg ultragear oled 480hz"
+      ],
+      "aliasesComplete": false,
+      "category": "monitors",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": null,
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 885.0,
+          "url": "https://www.ebay.de/itm/405736889294?_skw=lg+ultragear+oled+480hz&hash=item5e77cd9bce:g:AykAAOSwlsJn9F5v",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟢 Подходит по фильтрам",
+          "total": 423.99,
+          "url": "https://www.ebay.de/itm/800366377085?_skw=lg+ultragear+oled+480hz&hash=itemba598db87d:g:PowAAeSwrsFqW8PT",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "logitech_superlight_2_std",
+      "name": "Logitech Superlight 2",
+      "savedIds": [
+        "logitech_superlight_2_std_buy",
+        "logitech_superlight_2_std_auc"
+      ],
+      "limits": [
+        45.0,
+        45.0
+      ],
+      "configuredQuery": "logitech superlight 2",
+      "basicAliasGenerator": [
+        "logitech superlight 2"
+      ],
+      "aliasesComplete": false,
+      "category": "mice",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 7,
+        "nonemptyFullBodies": 7,
+        "evidence": "MOUSE_PARTIAL071.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 61.19,
+          "url": "https://www.ebay.de/itm/920017485002",
+          "executionEvidence": "mouse-phone075.json",
+          "independentAcceptance": "PENDING_CATALOGUE"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 72.79,
+          "url": "https://www.ebay.de/itm/318924464255",
+          "executionEvidence": "mouse-phone075.json",
+          "independentAcceptance": "OPEN_MODEL_CONTRADICTION"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟡 Ожидает времени аукциона · 4д 17ч · 6 ставок",
+          "total": 12.69,
+          "url": "https://www.ebay.de/itm/206618622307",
+          "executionEvidence": "mouse-phone075.json",
+          "independentAcceptance": "PENDING_CATALOGUE"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟢 Auktion+ · 5д 23ч · 0 ставок",
+          "total": 41.19,
+          "url": "https://www.ebay.de/itm/168787849340",
+          "executionEvidence": "mouse-phone075.json",
+          "independentAcceptance": "PENDING_CATALOGUE"
+        }
+      ],
+      "remaining": [
+        "Fix title/own MPN contradiction820221654834 before accepting Sofort+ minimum",
+        "Complete40–50 independent pages, aliases and four sale profiles",
+        "Separate waiting from expensive inspector count",
+        "Sold selection requires eBay sign-in in current session"
+      ]
+    },
+    {
+      "key": "logitech_superlight_2_dex",
+      "name": "Logitech Superlight 2 Dex",
+      "savedIds": [
+        "logitech_superlight_2_dex_buy",
+        "logitech_superlight_2_dex_auc"
+      ],
+      "limits": [
+        65.0,
+        65.0
+      ],
+      "configuredQuery": "logitech superlight 2 dex",
+      "basicAliasGenerator": [
+        "logitech superlight 2 dex"
+      ],
+      "aliasesComplete": false,
+      "category": "mice",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 40,
+        "nonemptyFullBodies": 39,
+        "evidence": "DEX_MANUAL064.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 84.95,
+          "url": "https://www.ebay.de/itm/800501582214?_skw=logitech+superlight+2+dex&hash=itemba619cc986:g:ql4AAeSweEtqfaWx",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 82.18,
+          "url": "https://www.ebay.de/itm/287501902036?_skw=logitech+superlight+2+dex&hash=item42f072e0d4:g:HAoAAeSwl85qcT60",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "logitech_superstrike",
+      "name": "Logitech Superstrike",
+      "savedIds": [
+        "logitech_superstrike_buy",
+        "logitech_superstrike_auc"
+      ],
+      "limits": [
+        85.0,
+        85.0
+      ],
+      "configuredQuery": "logitech superstrike",
+      "basicAliasGenerator": [
+        "logitech superstrike"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": null,
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 146.18,
+          "url": "https://www.ebay.de/itm/377520132383?_skw=logitech+superstrike&hash=item57e5f4111f:g:XnAAAeSwTy1qtTsp",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 128.51,
+          "url": "https://www.ebay.de/itm/137810920648?_skw=logitech+superstrike&hash=item20162bc4c8:g:ZpQAAeSwO9VqwhWz",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 131.19,
+          "url": "https://www.ebay.de/itm/920029872506?_skw=logitech+superstrike&hash=itemd6360dc17a:g:970AAeSwFp1qyk4g",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "nubia_z70_ultra",
+      "name": "Nubia Z70 Ultra",
+      "savedIds": [
+        "nubia_z70_ultra_buy",
+        "nubia_z70_ultra_auc"
+      ],
+      "limits": [
+        325.0,
+        325.0
+      ],
+      "configuredQuery": "Nubia Z70 Ultra",
+      "basicAliasGenerator": [
+        "nubia z70 ultra",
+        "zte nubia z70 ultra",
+        "nubia z70 ultra"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 40,
+        "nonemptyFullBodies": 40,
+        "evidence": "z70-manual077.json",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1450.57,
+          "url": "https://www.ebay.de/itm/306294088377?_skw=nubia+z70+ultra&hash=item47508ce2b9:g:5ywAAOSwwgJoHcUl",
+          "executionEvidence": "z70-phone069.json",
+          "independentAcceptance": "PENDING",
+          "estimatedImportCharges": 275.30999999999995,
+          "cloud092Acceptance": "BLOCKED",
+          "cloud092MinimumVerified": false
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 599.0,
+          "url": "https://www.ebay.de/itm/128040520757?_skw=nubia+z70+ultra&hash=item1dcfcf4c35:g:CE4AAeSwFLNqixdM",
+          "executionEvidence": "z70-phone069.json",
+          "independentAcceptance": "PENDING",
+          "estimatedImportCharges": null,
+          "cloud092Acceptance": "BLOCKED",
+          "cloud092MinimumVerified": false
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "z70-phone069.json",
+          "independentAcceptance": "PENDING",
+          "estimatedImportCharges": null,
+          "cloud092Acceptance": "BLOCKED",
+          "cloud092MinimumVerified": false
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "z70-phone069.json",
+          "independentAcceptance": "PENDING",
+          "estimatedImportCharges": null,
+          "cloud092Acceptance": "BLOCKED",
+          "cloud092MinimumVerified": false
+        }
+      ],
+      "remaining": [
+        "0.092 selected-capacity fix passed local paired replay; review/apply on PC, then verify current complete catalogue. No minimum certified.",
+        "Complete aliases/all sale profiles and per-candidate comparison",
+        "Actual import quote remains unknown"
+      ],
+      "cloudAudit092": {
+        "observedAtUtc": "2026-10-15T18:06:11.960918+00:00",
+        "ownBodies": 1,
+        "itemId": "267736285233",
+        "selectedVariantId": "567540570817",
+        "selectedCapacity": "512GB / 16GB RAM",
+        "price": 777,
+        "shipping": 25,
+        "importEstimated": 189.46,
+        "totalEstimated": 991.46,
+        "notifyLimit": 325,
+        "verdict": "over_limit",
+        "currentImportQuoteVerified": false,
+        "minimumVerified": false,
+        "evidence": "../cloud-20261015/nubia092.json",
+        "pairedReplay": "success"
+      }
+    },
+    {
+      "key": "nubia_z70s_ultra",
+      "name": "Nubia Z70S Ultra",
+      "savedIds": [
+        "nubia_z70s_ultra_buy",
+        "nubia_z70s_ultra_auc"
+      ],
+      "limits": [
+        325.0,
+        325.0
+      ],
+      "configuredQuery": "Nubia Z70S Ultra",
+      "basicAliasGenerator": [
+        "nubia z70s ultra",
+        "zte nubia z70s ultra",
+        "nubia z70 s ultra"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": null,
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 606.83,
+          "url": "https://www.ebay.de/itm/198669347531?_skw=nubia+z70s+ultra&hash=item2e419daacb:g:oNwAAeSwQutquDQC",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "❌ Не найдено подходящих · Отсев кандидатов (30): аксессуар: чехол ×19; аксессуар: аксессуар / запчасть ×6; аксессуар: дисплей ×4; дефект / ремонт в описании ×1",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "nubia_z80_ultra",
+      "name": "Nubia Z80 Ultra",
+      "savedIds": [
+        "nubia_z80_ultra_buy",
+        "nubia_z80_ultra_auc"
+      ],
+      "limits": [
+        375.0,
+        375.0
+      ],
+      "configuredQuery": "Nubia Z80 Ultra",
+      "basicAliasGenerator": [
+        "nubia z80 ultra",
+        "zte nubia z80 ultra",
+        "nubia z80 ultra"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": null,
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 699.0,
+          "url": "https://www.ebay.de/itm/336804110663?_skw=nubia+z80+ultra&hash=item4e6b16e147:g:6egAAeSwZkVqsDE-",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 599.0,
+          "url": "https://www.ebay.de/itm/407285231773?_skw=nubia+z80+ultra&hash=item5ed417709d:g:PDcAAeSwJiJqzPrz",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "nubia_z80_ultra_leading",
+      "name": "Nubia Z80 Ultra Leading",
+      "savedIds": [
+        "nubia_z80_ultra_leading_buy",
+        "nubia_z80_ultra_leading_auc"
+      ],
+      "limits": [
+        450.0,
+        450.0
+      ],
+      "configuredQuery": "Nubia Z80 Ultra Leading",
+      "basicAliasGenerator": [
+        "nubia z80 ultra leading",
+        "zte nubia z80 ultra leading",
+        "nubia z80 ultra leading version",
+        "nubia z80 ultra lv leading version"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 0,
+        "nonemptyFullBodies": 0,
+        "emptyExactSearches": 4,
+        "evidence": "LEADING_ZERO066.md",
+        "catalogueAndAliasesComplete": true,
+        "scope": "exact four configured names, Worldwide/DE09648 at observed time"
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "leading-phone066-oct13.json",
+          "independentAcceptance": "VERIFIED_EMPTY_PROFILE"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "leading-phone066-oct13.json",
+          "independentAcceptance": "VERIFIED_EMPTY_PROFILE"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "leading-phone066-oct13.json",
+          "independentAcceptance": "VERIFIED_EMPTY_PROFILE"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "leading-phone066-oct13.json",
+          "independentAcceptance": "VERIFIED_EMPTY_PROFILE"
+        }
+      ],
+      "remaining": [
+        "Other failure/restart/sync requirements remain overall open; latest068current-UI recheck optional after foreground available"
+      ],
+      "basicAliasBrowserCheckComplete": true,
+      "independentEmptyProfileVerified": true,
+      "specificProof": "LEADING_ZERO066.md"
+    },
+    {
+      "key": "pixel_5",
+      "name": "Pixel 5",
+      "savedIds": [
+        "pixel_5_buy",
+        "pixel_5_auc"
+      ],
+      "limits": [
+        70.0,
+        70.0
+      ],
+      "configuredQuery": "Pixel 5",
+      "basicAliasGenerator": [
+        "google pixel 5",
+        "pixel 5",
+        "pixel5"
+      ],
+      "aliasesComplete": false,
+      "category": "phones",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 40,
+        "nonemptyFullBodies": 40,
+        "evidence": "PIXEL_MANUAL060.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 244.81,
+          "url": "https://www.ebay.de/itm/178004100809?_skw=%28pixel+5%2Cpixel5%29&hash=item2971df06c9:g:0PEAAeSwsl9pyVXW",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 213.42,
+          "url": "https://www.ebay.de/itm/178338190650?_skw=google+pixel+5&hash=item2985c8d53a:g:4CMAAeSwuZlqYl9o",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟡 Ожидает времени аукциона · 1д 22ч · 1 ставка",
+          "total": 56.19,
+          "url": "https://www.ebay.de/itm/800783335722?_skw=google+pixel+5&hash=itemba7268012a:g:UAMAAeSwvfFqy6U~",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟢 Auktion+ · 3д 15ч · 0 ставок",
+          "total": 56.19,
+          "url": "https://www.ebay.de/itm/940005341619?_skw=google+pixel+5&hash=itemdadcaf39b3:g:HuYAAeSwYx1qy0CX",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "ps5_pro",
+      "name": "PlayStation 5 Pro",
+      "savedIds": [
+        "ps5_pro_buy",
+        "ps5_pro_auc"
+      ],
+      "limits": [
+        750.0,
+        750.0
+      ],
+      "configuredQuery": "(playstation 5 pro, ps5 pro)",
+      "basicAliasGenerator": [
+        "playstation 5 pro",
+        "ps5 pro"
+      ],
+      "aliasesComplete": false,
+      "category": "consoles",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 47,
+        "nonemptyFullBodies": 47,
+        "evidence": "PS5_MANUAL.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1017.38,
+          "url": "https://www.ebay.de/itm/366729042591?_skw=playstation+5+pro&hash=item5562c11a9f:g:0xAAAeSw1OxqzN2N",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 1000.49,
+          "url": "https://www.ebay.de/itm/168783023451?_skw=playstation+5+pro&hash=item274c408d5b:g:3mwAAeSw6GVqyhTp",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟡 Ожидает времени аукциона · 4д 5ч · 69 ставок",
+          "total": 565.49,
+          "url": "https://www.ebay.de/itm/820221826283?_skw=playstation+5+pro&hash=itembef907d4eb:g:cSkAAeSwgfZqyVy6",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 909.49,
+          "url": "https://www.ebay.de/itm/940001176756?_skw=playstation+5+pro&hash=itemdadc6facb4:g:tLAAAeSwu1dqyQ3a",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "ray_ban_meta_gen_2",
+      "name": "Ray-Ban Meta Gen 2",
+      "savedIds": [
+        "ray_ban_meta_gen_2"
+      ],
+      "limits": [
+        225.0
+      ],
+      "configuredQuery": "Ray-Ban Meta Gen 2",
+      "basicAliasGenerator": [
+        "Ray-Ban Meta Gen 2"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "de",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 40,
+        "nonemptyFullBodies": 39,
+        "evidence": "RAYBAN_MANUAL.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 285.25,
+          "url": "https://www.ebay.de/itm/168567790055?_skw=ray+ban+meta+gen+2&hash=item273f6c59e7:g:tXgAAeSw9JNqLTm9",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 306.19,
+          "url": "https://www.ebay.de/itm/287608281919?_skw=ray+ban+meta+gen+2&hash=item42f6ca1b3f:g:UGYAAeSwCh9qtp-t",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟡 Ожидает времени аукциона · 4д 14ч · 7 ставок",
+          "total": 114.9,
+          "url": "https://www.ebay.de/itm/920025916687?_skw=ray+ban+meta+gen+2&hash=itemd635d1650f:g:c94AAeSwi2pqyeEg",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 236.19,
+          "url": "https://www.ebay.de/itm/820228513937?_skw=ray+ban+meta+gen+2&hash=itembef96de091:g:yMMAAeSwO9VqvlG3",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "redmagic_11_pro",
+      "name": "Redmagic 11 Pro",
+      "savedIds": [
+        "redmagic_11_pro_buy",
+        "redmagic_11_pro_auc"
+      ],
+      "limits": [
+        400.0,
+        400.0
+      ],
+      "configuredQuery": "Redmagic 11 Pro",
+      "basicAliasGenerator": [
+        "redmagic 11 pro",
+        "red magic 11 pro",
+        "nubia redmagic 11 pro",
+        "redmagic 11 pro"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": null,
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "❌ Не найдено подходящих · Отсев кандидатов (327): варианты товара / цена от: цена нужной конфигурации не подтверждена ×152; аксессуар: аксессуар / запчасть ×100; аксессуар: чехол ×26; аксессуар: дисплей ×8; стоп-слово: 11s ×41",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 806.19,
+          "url": "https://www.ebay.de/itm/168787858083?_skw=redmagic+11+pro&hash=item274c8a52a3:g:ZW8AAeSwArhqzPX1",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "redmagic_11s_pro",
+      "name": "Redmagic 11S Pro",
+      "savedIds": [
+        "redmagic_11s_pro_buy",
+        "redmagic_11s_pro_auc"
+      ],
+      "limits": [
+        450.0,
+        450.0
+      ],
+      "configuredQuery": "Redmagic 11S Pro",
+      "basicAliasGenerator": [
+        "redmagic 11s pro",
+        "red magic 11s pro",
+        "nubia redmagic 11s pro",
+        "redmagic 11 s pro"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": null,
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 2459.75,
+          "url": "https://www.ebay.de/itm/128050237207?_skw=redmagic+11s+pro&hash=item1dd0638f17:g:DKQAAeSwSUlqkn8J",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "❌ Не найдено подходящих · Отсев кандидатов (19): аксессуар: аксессуар / запчасть ×15; аксессуар: дисплей ×1; аксессуар: чехол ×2; дешевле минимума ×1",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "samsung_galaxy_s25_edge",
+      "name": "Samsung Galaxy S25 Edge",
+      "savedIds": [
+        "samsung_galaxy_s25_edge"
+      ],
+      "limits": [
+        325.0
+      ],
+      "configuredQuery": "samsung galaxy s25 edge",
+      "basicAliasGenerator": [
+        "samsung galaxy s25 edge",
+        "samsung s25 edge",
+        "galaxy s25 edge",
+        "s25edge"
+      ],
+      "aliasesComplete": false,
+      "category": "phones",
+      "region": "de",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 50,
+        "nonemptyFullBodies": 40,
+        "decisiveVerdicts": 38,
+        "historical": true,
+        "sourceDate": "2026-10-15",
+        "evidence": "S25_SOLD_089.json",
+        "catalogueAndAliasesComplete": false,
+        "manualMismatchesAfter090": 0
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "рџџЈ Р”РѕСЂРѕРіРѕ",
+          "total": 485.99,
+          "url": "https://www.ebay.de/itm/920038228164",
+          "executionEvidence": "s25-phone090.json",
+          "independentCandidateAccepted": true,
+          "independentAcceptance": "PARTIAL: candidate descriptions confirmed, exhaustive minima/aliases not proven"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "рџџЈ Р”РѕСЂРѕРіРѕ",
+          "total": 499.99,
+          "url": "https://www.ebay.de/itm/188989652905",
+          "executionEvidence": "s25-phone090.json",
+          "independentCandidateAccepted": true,
+          "independentAcceptance": "PARTIAL: candidate descriptions confirmed, exhaustive minima/aliases not proven"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "рџџЈ Р”РѕСЂРѕРіРѕ",
+          "total": 506.19,
+          "url": "https://www.ebay.de/itm/237121832128",
+          "executionEvidence": "s25-phone090.json",
+          "independentCandidateAccepted": true,
+          "independentAcceptance": "PARTIAL: candidate descriptions confirmed, exhaustive minima/aliases not proven"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "рџџЈ Р”РѕСЂРѕРіРѕ",
+          "total": 556.19,
+          "url": "https://www.ebay.de/itm/940009119661",
+          "executionEvidence": "s25-phone090.json",
+          "independentCandidateAccepted": true,
+          "independentAcceptance": "PARTIAL: candidate descriptions confirmed, exhaustive minima/aliases not proven"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ],
+      "priorManualSample": {
+        "uniquePages": 45,
+        "nonemptyFullBodies": 42,
+        "historical": true,
+        "sourceDate": "6–7October2026",
+        "evidence": "samsung_galaxy_s25_edge-historical-manual.json",
+        "catalogueAndAliasesComplete": false
+      }
+    },
+    {
+      "key": "samsung_odyssey_oled_g6_500hz",
+      "name": "Samsung Odyssey OLED G6 500hz",
+      "savedIds": [
+        "samsung_odyssey_oled_g6_500hz_buy",
+        "samsung_odyssey_oled_g6_500hz_auc"
+      ],
+      "limits": [
+        400.0,
+        400.0
+      ],
+      "configuredQuery": "samsung odyssey oled g6 500hz",
+      "basicAliasGenerator": [
+        "samsung odyssey oled g6 500hz"
+      ],
+      "aliasesComplete": false,
+      "category": "monitors",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 12,
+        "nonemptyFullBodies": 11,
+        "evidence": "SAMSUNG_MANUAL.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 448.99,
+          "url": "https://www.ebay.de/itm/137797112911?_skw=%28G60SF+LS27FG602%2CLS27FG604+500Hz%29&hash=item201559144f:g:~F8AAeSw7bpqvRYN",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 523.99,
+          "url": "https://www.ebay.de/itm/398162444700?_skw=samsung+odyssey+oled+g6+500hz&hash=item5cb454c19c:g:7AsAAeSwnAFqUVLe",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "samsung_s24_ultra",
+      "name": "Samsung S24 Ultra",
+      "savedIds": [
+        "samsung_s24_ultra_buy",
+        "samsung_s24_ultra_auc"
+      ],
+      "limits": [
+        350.0,
+        350.0
+      ],
+      "configuredQuery": "samsung s24 ultra",
+      "basicAliasGenerator": [
+        "samsung galaxy s24 ultra",
+        "samsung s24 ultra",
+        "galaxy s24 ultra",
+        "s24ultra"
+      ],
+      "aliasesComplete": false,
+      "category": "phones",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 40,
+        "nonemptyFullBodies": 40,
+        "evidence": "S24_MANUAL.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 499.9,
+          "url": "https://www.ebay.de/itm/198611296847?_skw=samsung+galaxy+s24+ultra&hash=item2e3e27e24f:g:FeQAAeSwxZRqlztJ",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING",
+          "cloud092Acceptance": "BLOCKED",
+          "cloud092MinimumVerified": false
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 466.19,
+          "url": "https://www.ebay.de/itm/298435287203?_skw=samsung+galaxy+s24+ultra&hash=item457c2118a3:g:wYQAAeSw8ShqLdn7",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING",
+          "cloud092Acceptance": "BLOCKED",
+          "cloud092MinimumVerified": false
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟡 Ожидает времени аукциона · 6д 16ч · 3 ставки",
+          "total": 121.08,
+          "url": "https://www.ebay.de/itm/287642663040?_skw=samsung+galaxy+s24+ultra&hash=item42f8d6b880:g:uUoAAeSwa3RqzFpF",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING",
+          "cloud092Acceptance": "BLOCKED",
+          "cloud092MinimumVerified": false
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟢 Auktion+ · 2д 23ч · 0 ставок",
+          "total": 5.5,
+          "url": "https://www.ebay.de/itm/920033013392?_skw=samsung+galaxy+s24+ultra&hash=itemd6363dae90:g:ak8AAeSwE3tqzQKE",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING",
+          "cloud092Acceptance": "BLOCKED",
+          "cloud092MinimumVerified": false
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ],
+      "cloudAudit092": {
+        "observedAtUtc": "2026-10-15T18:06:17+00:00",
+        "ownSerpCardsReviewed": 120,
+        "ownFullDescriptions": 0,
+        "manualRefurbishedRefusals": 29,
+        "manualUnboundRangeRefusals": 16,
+        "preliminaryOnlyAccepted": 69,
+        "status": "BLOCKED",
+        "minimumVerified": false,
+        "aliasesComplete": false,
+        "blocker": "Auction search and one direct item attempt returned splashui/challenge; stopped requests.",
+        "evidence": "../cloud-20261015/s24-serp092.json"
+      }
+    },
+    {
+      "key": "sony_ult_wear",
+      "name": "Sony Ult Wear",
+      "savedIds": [
+        "sony_ult_wear_buy",
+        "sony_ult_wear_auc"
+      ],
+      "limits": [
+        30.0,
+        30.0
+      ],
+      "configuredQuery": "sony ult wear",
+      "basicAliasGenerator": [
+        "sony ult wear"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 40,
+        "nonemptyFullBodies": 40,
+        "evidence": "SONY_MANUAL.md",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 78.0,
+          "url": "https://www.ebay.de/itm/168626274515?_skw=sony+ult+wear&hash=item2742e8c0d3:g:67AAAeSw~CZqrx9z",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 79.9,
+          "url": "https://www.ebay.de/itm/307029264069?_skw=sony+ult+wear&hash=item477c5ec6c5:g:sOYAAeSwXSNqE9JW",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "❌ Не найдено подходящих · Отсев кандидатов (1): аксессуар ×1",
+          "total": null,
+          "url": null,
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 106.19,
+          "url": "https://www.ebay.de/itm/168775660282?_skw=sony+ult+wear&hash=item274bd032fa:g:yVIAAeSwpAxpU8iC",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "sony_wh_1000xm6",
+      "name": "Sony WH-1000XM6",
+      "savedIds": [
+        "sony_wh_1000xm6_buy",
+        "sony_wh_1000xm6_auc"
+      ],
+      "limits": [
+        200.0,
+        200.0
+      ],
+      "configuredQuery": "Sony WH-1000XM6",
+      "basicAliasGenerator": [
+        "sony wh-1000xm6",
+        "sony wh1000xm6",
+        "sony wh 1000 xm6",
+        "sony 1000xm6",
+        "1000xm6"
+      ],
+      "aliasesComplete": false,
+      "category": "all",
+      "region": "worldwide",
+      "independentStatus": "PARTIAL",
+      "manualSample": {
+        "uniquePages": 45,
+        "nonemptyFullBodies": 45,
+        "historical": true,
+        "sourceDate": "6–7October2026",
+        "evidence": "sony_wh_1000xm6-historical-manual.json",
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 256.99,
+          "url": "https://www.ebay.de/itm/128124433607?_skw=sony+wh-1000xm6&hash=item1dd4cfb4c7:g:YWIAAeSw8KxqyNBJ",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 285.79,
+          "url": "https://www.ebay.de/itm/860013955834?_skw=sony+wh-1000xm6&hash=itemc83cd38afa:g:pE8AAeSwQYpqxJlM",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 211.19,
+          "url": "https://www.ebay.de/itm/307217017060?_skw=sony+wh-1000xm6&hash=item47878fa8e4:g:YYwAAeSwupxqxMgQ",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "observedExecutionVerdict": "🟣 Дорого",
+          "total": 285.19,
+          "url": "https://www.ebay.de/itm/336837160321?_skw=sony+wh-1000xm6&hash=item4e6d0f2d81:g:07oAAeSwWSVqvWJH",
+          "executionEvidence": "global-phone063.json",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимые актуальные aliases/форматы/пустые корзины",
+        "Сопоставление всех ручных ID и причин с APK/сервером",
+        "Более дешёвые пропуски, price/shipping/import refresh",
+        "Подтверждение права уведомления и действующих этапов"
+      ]
+    },
+    {
+      "key": "pixel_9_pro_xl",
+      "name": "Pixel 9 Pro XL",
+      "savedIds": [
+        "pixel_9_pro_xl"
+      ],
+      "limits": [
+        310.0
+      ],
+      "configuredQuery": "Pixel 9 pro xl",
+      "aliasesComplete": false,
+      "independentStatus": "PENDING",
+      "manualSample": {
+        "uniquePages": 0,
+        "nonemptyFullBodies": 0,
+        "catalogueAndAliasesComplete": false
+      },
+      "baskets": [
+        {
+          "label": "Sofort",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Sofort+",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion",
+          "independentAcceptance": "PENDING"
+        },
+        {
+          "label": "Auktion+",
+          "independentAcceptance": "PENDING"
+        }
+      ],
+      "remaining": [
+        "Независимая ручная проверка eBay",
+        "Фильтры, алиасы и четыре корзины"
+      ]
+    }
+  ],
+  "disabledSearchIds": [
+    "logitech_superlight_2_c_buy",
+    "logitech_superlight_2_c_auc"
+  ],
+  "unreconciledHistoricalProof": "Other previous manual batches (iPhone/PC/XM6/S25/LG/Nubia/Redmagic) remain in private audit; missing reconciled count is not zero checked and is not PASS.",
+  "currentAccess": {
+    "target": "emulator-5580",
+    "physicalPhoneAllowed": true,
+    "physicalPhoneConnected": false,
+    "telegram": "pc-background-readonly"
+  },
+  "newOpenFindings": [
+    {
+      "id": "import_estimate_presentation",
+      "evidence": "RELEASE069.md; saved-import069.png;z70-python069.json",
+      "status": "FIXED_RECHECKED",
+      "next": "Actual import amounts remain unknown when eBay does not quote them; no tariff certainty claimed."
+    },
+    {
+      "id": "auction_offer_price_label",
+      "status": "FIXED_RECHECKED",
+      "evidence": "RELEASE070.md; user screenshot iPhone17PM568.28 and nativebot read",
+      "next": "Client receipt120009 and sold controls pending; no claim of final auction purchase price."
+    },
+    {
+      "id": "confirmed_device_variant_rejected",
+      "status": "FIXED_CLOUD_REPLAY_PC_RECHECK_PENDING",
+      "evidence": "Z70_PARTIAL066.md;z70-selected-variant069.json;../cloud-20261015/REPORT_092.md;../cloud-20261015/nubia092.json",
+      "next": "0.092 bound own selected Black512GB/16GB var567540570817 to777EUR and positive stock; paired full-description replay passed. Review/apply on PC and recheck. Unbound ranges still refused, actual import quote and catalogue minimum remain unverified."
+    },
+    {
+      "id": "mouse_kufen_false_device",
+      "status": "FIXED_RECHECKED",
+      "evidence": "RELEASE070.md;mouse-kufen-delivery069.json",
+      "next": "Keep additional language/manual profiles ongoing; whole-mouse Scrollrad refusal is separate."
+    },
+    {
+      "id": "mouse_scrollrad_feature_false_accessory",
+      "status": "FIXED_RECHECKED",
+      "evidence": "scrollrad-python071.json;scrollrad-kept071.png",
+      "next": "Current bid45.69 exceeds45, correct Expensive card. Separate model/counter findings remain OPEN."
+    },
+    {
+      "id": "mouse_own_MPN_model_contradiction",
+      "status": "FIXED_RECHECKED",
+      "evidence": "mouse-phone072.json;mouse-python072.json;mouse-four072.png;36 shared MPN cases",
+      "next": "Contradictory item820221654834 excluded; new Sofort+76.51/366640211196 independently read. Remaining manual aliases/completed catalogue not accepted."
+    },
+    {
+      "id": "inspector_waiting_counted_expensive",
+      "status": "FIXED_RECHECKED",
+      "evidence": "mouse-waiting072.png",
+      "next": "Actual inspector total2/pass0/waiting1/expensive1/reject0. Auction timing unchanged."
+    },
+    {
+      "id": "mouse_german_button_count_false_accessory",
+      "status": "FIXED_RECHECKED",
+      "evidence": "tasten-python073-before.json;tasten-python073-after.json;tasten-kept073.png;12 shared boundary cases",
+      "next": "Actual102.94 mouse is Expensive45, not accessory. Six historical refusal reasons reviewed separately, notification remains false."
+    },
+    {
+      "id": "server_history_before_details_validation",
+      "status": "FIXED_PARTIALLY_RECHECKED",
+      "evidence": "REPORT_074.md;live-history074.json;phone-history074-migration.json",
+      "next": "Real Python normal path checked; physical Android normal-history network and all25catalogue remain pending."
+    },
+    {
+      "id": "CI_artifact_storage_quota072",
+      "status": "HANDLED_EXTERNAL_QUOTA_UNRESOLVED",
+      "evidence": "workflow38430771783/readiness and38433983088/emulator logs; both code/test builds passed, Artifact storage quota failure;readiness38787776084",
+      "next": "0.092 checks/build green, optional upload again blocked by artifact quota; local QA APK saved separately, previous artifacts preserved."
+    },
+    {
+      "id": "hybrid_missing_purchase_notification_fallback",
+      "status": "OPEN",
+      "evidence": "filter_results hybrid or item[price]; MonitorFilters.selectPrice fallback; history074 protects missing side only",
+      "next": "Never present known auction bid as unknown BIN. Keep known side usable; report unavailable price distinctly; test preview/stats/monitor/notifications."
+    },
+    {
+      "id": "s24_unread_current_bodies092",
+      "status": "BLOCKED",
+      "evidence": "../cloud-20261015/REPORT_092.md;../cloud-20261015/s24-serp092.json",
+      "next": "Obtain own current descriptions at ordinary eBay access, including model-code conflicts880011273268/398396410018 and whole-bundle question257796872236; verify four-basket/alias minima.120SERP fields reviewed,0new full bodies; requests stopped on challenge."
+    }
+  ],
+  "additionalUserRequirements070": [
+    "Sold/completed browser pages for independent retrospective filter cases, separately from live notification eligibility.",
+    "Current auction bids are separate from fixed purchase median; Auction+ proposal price unknown."
+  ],
+  "latestStage075": {
+    "evidence": "REPORT_075.md",
+    "acceptanceComplete": false,
+    "phoneTemporarilyForbidden": true,
+    "runtimeState": "error",
+    "pythonTests": 324,
+    "androidTests": 299,
+    "emulatorEvidence": "emulator-price075.json",
+    "serverTimeoutConfirmed": true
+  },
+  "latestStage076": {
+    "evidence": "REPORT_076.md",
+    "acceptanceComplete": false,
+    "emulatorCrud": true,
+    "productionFirstPassExit": 0,
+    "htmlErrorsRemain": true,
+    "productionRunCompleted": true,
+    "disabledPriceUi": true
+  },
+  "latestStage077": {
+    "editorDeletionGuard": true,
+    "realRoom": true,
+    "acceptanceComplete": false,
+    "evidence": "REPORT_077.md"
+  },
+  "latestStage078": {
+    "evidence": "REPORT_078.md",
+    "manualZ70": 40,
+    "purposeControlCases": 120,
+    "acceptanceComplete": false
+  },
+  "latestStage079": {
+    "report": "REPORT_079.md",
+    "physicalInstalled": true,
+    "acceptanceComplete": false,
+    "soldOwnBodies": 4
+  },
+  "latestStage080": {
+    "report": "REPORT_080.md",
+    "physicalInstalled": true,
+    "acceptanceComplete": false,
+    "PS5SoldDescriptionsRead": 40
+  },
+  "latestStage081": {
+    "report": "REPORT_081.md",
+    "physicalInstalled": true,
+    "acceptanceComplete": false,
+    "products": 27,
+    "baskets": 108,
+    "activeProducts": 26,
+    "activeBaskets": 104,
+    "telegramPhotoMessageId": 120022,
+    "fullCaptionClientConfirmed": false
+  },
+  "allProductProfiles": 27,
+  "allBasketsIncludingDisabled": 108,
+  "latestStage082": {
+    "report": "REPORT_082.md",
+    "physicalInstalled": true,
+    "acceptanceComplete": false,
+    "candidateResumeControlsPassed": true,
+    "serverApplicationConfirmed": false
+  },
+  "s25Sold090": {
+    "opened": 50,
+    "ownBrowserDescriptions": 40,
+    "decisiveManual": 38,
+    "manualMismatch": 0,
+    "providerDetails": 50,
+    "pairedCases": 100,
+    "remaining": "Independent current basket minima, aliases and unavailable descriptions."
+  },
+  "latestStage090": {
+    "version": "0.090",
+    "logicVersion": 1792059553,
+    "runtimeCommit": "3f951de2754467a61fff0778a5716d79c60ccd7a",
+    "runtimeUpdatedAt": "2026-10-15T10:36:03+00:00",
+    "runtimeState": "error",
+    "sourcePolicy": "html_first",
+    "settingsRevision": "68e60173-fdaa-4a91-92a8-88f97ca7162a",
+    "dirty": false,
+    "searchesPreservedExactly": 50,
+    "historyCounts": {
+      "price_snapshots": 3902,
+      "seller_prices": 6625,
+      "seen_items": 510
+    },
+    "physicalServerVersionVisible": true,
+    "physicalOnlyOneProductRun": true,
+    "physicalViewer": {
+      "basket": "Sofort",
+      "total": 39,
+      "expensive": 22,
+      "rejected": 17,
+      "unavailable": 0,
+      "priceRange": [
+        500,
+        530
+      ],
+      "rangeShown": 5,
+      "rangeExpensive": 1,
+      "rangeRejected": 4,
+      "rangeReset": true,
+      "rejectedPhotosVisible": true,
+      "wordPickerPlainRussianVisible": true,
+      "wordPickerCancelled": true
+    },
+    "postApply": {
+      "python": 358,
+      "android": 336,
+      "sync": 9,
+      "build": "success"
+    },
+    "allThreeCI": "success",
+    "telegramNew090Confirmed": false,
+    "acceptanceComplete": false
+  },
+  "cloudHandoff090": {
+    "emulatorPriceRestored": true,
+    "testMessage": 120029,
+    "apiPhotoConfirmed": true,
+    "clientConfirmed": false,
+    "automaticFeedReceipts": [
+      120027,
+      120028
+    ],
+    "acceptanceComplete": false
+  },
+  "latestCloudStage091": {
+    "report": "../cloud-20261015/REPORT_091.md",
+    "version": "0.091",
+    "logicVersion": 1792085545,
+    "historyVersion": 11,
+    "manualOwnSellerDescriptions": 2,
+    "catalogueAcceptanceComplete": false,
+    "pythonTests": 362,
+    "syncTests": 9,
+    "androidStatus": "success",
+    "sellerMetadataFix": true,
+    "shippingDestinationFix": true,
+    "physicalInstalled": false,
+    "serverApplied": false,
+    "telegramSent": false,
+    "remaining": "Full catalogue/aliases/minima, destination-selected delivery verification, PC integration and local emulator UI, Telegram client confirmation.",
+    "androidTests": 339,
+    "build": "success",
+    "privatePairedLiveDetails": 2,
+    "ciStatus": "success",
+    "ci": {
+      "readinessRun": 38779957363,
+      "emulatorRun": 38779957334,
+      "headSha": "29a52d7542d8fa8d2bd4799ee50616afa7e3b5e8",
+      "status": "success"
+    }
+  },
+  "latestCloudStage092": {
+    "versionName": "0.092",
+    "versionCode": 92,
+    "logicVersion": 1792088387,
+    "historyVersion": 12,
+    "pythonTests": 366,
+    "android": {
+      "tests": 343,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "syncTests": 9,
+    "build": "success",
+    "apkSha256": "5460cb1fbc88f68f3d75de4b8e315ba2ef90eecb792a87c10f23bc08b911ada5",
+    "apkBytes": 70491247,
+    "privateFullNubiaReplay": {
+      "python": 1,
+      "android": 1,
+      "result": "success",
+      "sameSavedOwnDescription": true
+    },
+    "ciStatus": "success",
+    "installed": false,
+    "productionApplied": false,
+    "acceptanceComplete": false,
+    "verifiedAtUtc": "2026-10-15T18:40:56.583219+00:00",
+    "manualOwnBodies": 1,
+    "s24RealSerpItems": 120,
+    "s24OwnDescriptions": 0,
+    "s24RetrievalStatus": "BLOCKED",
+    "report": "docs/qa/cloud-20261015/REPORT_092.md",
+    "serverApplied": false,
+    "telegramSent": false,
+    "ci": {
+      "status": "success",
+      "headSha": "af24acd324a772fe8f8d171cb05112cd5f85a003",
+      "botCodeCommit": "7389ce7c9eec6773665376b1dc36d79dba05e53e",
+      "readinessRun": 38787776084,
+      "readinessJob": 116604131636,
+      "emulatorRun": 38787776085,
+      "emulatorJob": 116608964284,
+      "emulatorFirstAttempt": {
+        "status": "failure",
+        "cause": "Android Emulator SDK archive failed to unpack before boot; no UI tests ran",
+        "failedJob": 116604131645
+      },
+      "emulatorRerunRequested": true,
+      "emulatorAttempt": 2,
+      "emulatorStatus": "success",
+      "emulatorUiTests": 5,
+      "optionalUiArtifactStored": false,
+      "readinessStatus": "success",
+      "ciApkSha256": "2b494ab05b5a195f2d483336f41d2bcdd2c97986ecfba9f6c11a35730e13456a",
+      "optionalApkArtifactStored": false,
+      "artifactBlocker": "GitHub Actions artifact storage quota exceeded; existing artifacts preserved; local QA APK available separately.",
+      "note": "Tests/build refer to these exact code/test commits. Subsequent changes only update reports and acceptance inventory; installed APK/production remain0.090."
+    },
+    "botCodeCommit": "7389ce7c9eec6773665376b1dc36d79dba05e53e",
+    "androidCodeCommit": "af24acd324a772fe8f8d171cb05112cd5f85a003",
+    "ciObservedAtUtc": "2026-10-15T19:08:42.550478+00:00"
+  },
+  "pcReturn093": {
+    "phoneInstalled": true,
+    "settingsPreservedExactly": true,
+    "oneProductFourBuckets": true,
+    "boxOwnBodyReject": true,
+    "priceViewRange": true,
+    "telegramClient090Read": true,
+    "serverApplicationConfirmed": true,
+    "report": "../pc-20261015/REPORT_093.md"
+  },
+  "physicalApkVersion": "0.108",
+  "emulatorApkVersion": "0.129",
+  "pcStage096": {
+    "schema": 1,
+    "appVersion": "0.096",
+    "versionCode": 96,
+    "logicVersion": 1792132880,
+    "historyVersion": 16,
+    "apkSha256": "1e38263f306ee579c299d055cead135f895591c28fa8deb99ba50b162f07a15e",
+    "finishedAtUtc": "2026-10-16T06:44:51.483000+00:00",
+    "elapsedMs": 183617,
+    "savedSearches": 50,
+    "allSearchColumnsPreserved": true,
+    "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "buckets": [
+      {
+        "label": "Sofort",
+        "price": 505.78,
+        "url": "https://www.ebay.de/itm/880020109702?_skw=samsung+galaxy+s24+ultra&hash=itemcce5493986:g:GdMAAeSw1mpq0Vrs",
+        "title": "Samsung Galaxy S24 Ultra - 512GB - Titanium Black (Ohne Simlock) (Dual SIM)",
+        "verdict": "🟣 Дорого"
+      },
+      {
+        "label": "Sofort+",
+        "price": 466.19,
+        "url": "https://www.ebay.de/itm/298435287203?_skw=samsung+galaxy+s24+ultra&hash=item457c2118a3:g:wYQAAeSw8ShqLdn7",
+        "title": "Samsung Galaxy S24 Ultra 5G 256GB 12GB RAM Schwarz Android",
+        "verdict": "🟣 Дорого"
+      },
+      {
+        "label": "Auktion",
+        "price": 167.99,
+        "url": "https://www.ebay.de/itm/327399499743?_skw=samsung+galaxy+s24+ultra&hash=item4c3a87e7df:g:P9EAAeSwvfFqy4wu",
+        "title": "2 - Galaxy S24 Ultra – Sehr guter Zustand | OVP",
+        "verdict": "🟡 Ожидает времени аукциона · 5д 6ч · 12 ставок"
+      },
+      {
+        "label": "Auktion+",
+        "price": 406.19,
+        "url": "https://www.ebay.de/itm/137839581581?_skw=samsung+galaxy+s24+ultra&hash=item2017e1198d:g:5~wAAeSwhFtqzb1l",
+        "title": "Samsung Galaxy S24 Ultra 256 GB Grau/Slate ohne Simlock Android Fingerabdruck",
+        "verdict": "🟣 Дорого"
+      }
+    ],
+    "targetRejects": {
+      "237119211915": "модель / характеристики не соответствуют поиску",
+      "237125682016": "дефект / ремонт в описании"
+    },
+    "tests": {
+      "python": 377,
+      "androidUnit": 347,
+      "cloudSync": 9,
+      "verifiedInstaller": 4,
+      "build": "PASS"
+    },
+    "manualBrowser": {
+      "uniquePages": 50,
+      "nonemptyOwnTexts": 50,
+      "completeSingleProductDescriptions": 49,
+      "variationStillUnselected": true
+    },
+    "acceptanceComplete": false,
+    "allAliasesComplete": false,
+    "telegram096Confirmed": false,
+    "remaining": [
+      "Mixed S928B/S938B codes on137839581581 are unresolved; its correct eligibility is not certified.",
+      "Other25active products/remaining acceptance, aliases, minima, races and recovery remain open."
+    ],
+    "sourcePublications": {
+      "bot": "a5121e7d36080d03d48fd79ca778230b71db8623",
+      "android": "869b9441279c53adf18a2b5fa5ca772f84674f75"
+    },
+    "miniview": {
+      "bucket": "Auktion+",
+      "initialRows": 6,
+      "rangeEur": [
+        450,
+        460
+      ],
+      "filteredRows": 2,
+      "expensive": 2,
+      "rejected": 0,
+      "unavailable": 0,
+      "itemId": "860047665781",
+      "amountEur": 455.45,
+      "shippingEur": 5.45,
+      "pictureVisible": true,
+      "sellerVisible": true,
+      "verdict": "Дорого",
+      "rangeReset": true,
+      "originalLimitPreserved": true,
+      "all50SearchColumnsPreserved": true
+    }
+  },
+  "pcStage097": {
+    "schema": 1,
+    "versionName": "0.097",
+    "versionCode": 97,
+    "logicVersion": 1792134014,
+    "historyVersion": 17,
+    "sha256": "11dd957b35e3368021bb71e640b7f99470661369c897ff40557f27b1d756d190",
+    "finishedAtUtc": "2026-10-16T07:16:20.953000+00:00",
+    "elapsedMs": 239399,
+    "all50SearchColumnsPreserved": true,
+    "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "buckets": [
+      {
+        "label": "Sofort",
+        "price": 505.78,
+        "url": "https://www.ebay.de/itm/880020109702?_skw=samsung+galaxy+s24+ultra&hash=itemcce5493986:g:GdMAAeSw1mpq0Vrs",
+        "verdict": "🟣 Дорого",
+        "title": "Samsung Galaxy S24 Ultra - 512GB - Titanium Black (Ohne Simlock) (Dual SIM)"
+      },
+      {
+        "label": "Sofort+",
+        "price": 466.19,
+        "url": "https://www.ebay.de/itm/298435287203?_skw=samsung+galaxy+s24+ultra&hash=item457c2118a3:g:wYQAAeSw8ShqLdn7",
+        "verdict": "🟣 Дорого",
+        "title": "Samsung Galaxy S24 Ultra 5G 256GB 12GB RAM Schwarz Android"
+      },
+      {
+        "label": "Auktion",
+        "price": 167.99,
+        "url": "https://www.ebay.de/itm/327399499743",
+        "verdict": "🟡 Ожидает времени аукциона · 5д 6ч · 12 ставок",
+        "title": "2 - Galaxy S24 Ultra – Sehr guter Zustand | OVP"
+      },
+      {
+        "label": "Auktion+",
+        "price": 415.0,
+        "url": "https://www.ebay.de/itm/880018711090",
+        "verdict": "🟣 Дорого",
+        "title": "Samsung Galaxy S24 Ultra 256gb Titanium Gray"
+      }
+    ],
+    "actualRejectedConflict": {
+      "itemId": "137839581581",
+      "title": "Samsung Galaxy S24 Ultra 256 GB Grau/Slate ohne Simlock Android Fingerabdruck",
+      "url": "https://www.ebay.de/itm/137839581581",
+      "seller": "rokoseke",
+      "totalPrice": 406.19,
+      "reason": "модель / характеристики не соответствуют поиску",
+      "estimatedImportCharges": null,
+      "imageUrl": "https://i.ebayimg.com/images/g/5~wAAeSwhFtqzb1l/s-l300.webp"
+    },
+    "oldReportStaleWarningVisuallyConfirmed": true,
+    "tests": {
+      "python": 378,
+      "androidUnit": 349,
+      "build": "PASS",
+      "sharedCodeCases": 18,
+      "formatsPerCase": 4,
+      "compatibilityCasesUnchanged": 3970
+    },
+    "browserFreshVerification": "unavailable: selected Chrome tab returned Debugger unattached; hidden new-tab visibility capability unavailable; no window activation or alternate browser identity used",
+    "independentPreviousOwnEvidence": "S24_BROWSER_096.json;880018711090 read2026-10-16T06:06:35.330Z at415+0EUR,12GB whole handset; current phone observation is later",
+    "s25Followup": "live one-product four-basket APKrun started; not yet certified",
+    "telegram097Confirmed": false,
+    "acceptanceComplete": false
+  },
+  "pcStage098": {
+    "schema": 1,
+    "versionName": "0.098",
+    "versionCode": 98,
+    "logicVersion": 1792148597,
+    "historyVersion": 18,
+    "sha256": "cf24820a4538c3fae88c2e049a2aa52868ed75ba6cbe463f6ed26e63de78e84e",
+    "tests": {
+      "python": 389,
+      "androidUnit": 351,
+      "cloudSync": 9,
+      "phoneInstaller": 4,
+      "build": "PASS",
+      "compatibilityCasesUnchanged": 3970
+    },
+    "countryRegression": {
+      "itemId": "820244670988",
+      "messageId": 120034,
+      "location": "Brand-Erbisdorf DE 09618",
+      "before": "Не указано",
+      "after": "🇩🇪 Германия",
+      "browserOwnLocation": "Brand-Erbisdorf, Deutschland",
+      "bidHistoryStartLocal": "2026-10-16T10:52:40+02:00",
+      "feedConfirmedAt": "2026-10-16T09:15:39.083+00:00",
+      "startToFeedSeconds": 1379.083,
+      "telegramClientRead": true
+    },
+    "oldScreenshot": {
+      "itemId": "237125562884",
+      "messageId": 120031,
+      "version": "0.090",
+      "price": 14.19,
+      "alreadyRejectedSince": "0.093",
+      "telegramClientRead": true
+    },
+    "refurbishedOwnPurchase": {
+      "checkedAt": "2026-10-16T11:13:40.397301+00:00",
+      "itemId": "336839721068",
+      "sourcePolicy": "html_only",
+      "detailsAvailable": true,
+      "ownDescriptionCharacters": 1533,
+      "refurbishedHistory": true,
+      "accepted": false,
+      "location": "Baden-Württemberg, Deutschland"
+    },
+    "iphone16Phone": {
+      "appVersion": "0.098",
+      "logicVersionTs": 1792148597,
+      "finishedAtMs": 1792148950581,
+      "elapsedMs": 251047,
+      "build": "intermediate098-before-own-refurbished-fix",
+      "buckets": [
+        {
+          "label": "Sofort",
+          "price": 699.99,
+          "url": "https://www.ebay.de/itm/960041638850",
+          "title": "Apple iPhone 16 Pro Max - 256 GB - Titan Schwarz - Gewährleistung",
+          "verdict": "🟣 Дорого"
+        },
+        {
+          "label": "Sofort+",
+          "price": 696.99,
+          "url": "https://www.ebay.de/itm/336842481169",
+          "title": "iPhone 16 Pro Max 256 GB Desert Titanium gebraucht",
+          "verdict": "🟣 Дорого"
+        },
+        {
+          "label": "Auktion",
+          "price": 11.45,
+          "url": "https://www.ebay.de/itm/800795500239",
+          "title": "Apple iPhone 16 Pro Max 256 GB White Titanium Weiß 87% Handy Smartphone IOS 683",
+          "verdict": "🟡 Ожидает времени аукциона · 5д 8ч · 5 ставок"
+        },
+        {
+          "label": "Auktion+",
+          "price": 626.19,
+          "url": "https://www.ebay.de/itm/920036431622",
+          "title": "Apple iPhone 16 Pro Max 256GB, Schwarz",
+          "verdict": "🟣 Дорого"
+        }
+      ],
+      "all50ColumnsUnchanged": true
+    },
+    "s25FinalPhone": {
+      "appVersion": "0.098",
+      "logicVersionTs": 1792148597,
+      "finishedAtMs": 1792149389086,
+      "elapsedMs": 162859,
+      "all50ColumnsUnchanged": true,
+      "buckets": [
+        {
+          "label": "Sofort",
+          "price": 485.99,
+          "url": "https://www.ebay.de/itm/920038228164",
+          "title": "Samsung Galaxy S25 EDGE - titanium silver - 256 GB/12 GB RAM - gebraucht in OVP",
+          "verdict": "🟣 Дорого"
+        },
+        {
+          "label": "Sofort+",
+          "price": 499.99,
+          "url": "https://www.ebay.de/itm/188989652905",
+          "title": "Samsung Galaxy S25 Edge 256GB Schwarz Titanium Jetblack - WIE NEU & OVP",
+          "verdict": "🟣 Дорого"
+        },
+        {
+          "label": "Auktion",
+          "price": 506.19,
+          "url": "https://www.ebay.de/itm/237121832128",
+          "title": "Samsung Galaxy S25 Edge SM-S937B/DS 256GB 12GB RAM Dual SIM Titanium Jetblack",
+          "verdict": "🟣 Дорого"
+        },
+        {
+          "label": "Auktion+",
+          "price": 556.19,
+          "url": "https://www.ebay.de/itm/940016054198",
+          "title": "Samsung Galaxy S25 Edge 256 GB Titanium Jetblack",
+          "verdict": "🟣 Дорого"
+        }
+      ],
+      "rejectedOwnRefurbished": {
+        "itemId": "336839721068",
+        "title": "Samsung Galaxy S25 Edge - 512 GB - Titanium Icyblue (Ohne Simlock)",
+        "url": "https://www.ebay.de/itm/336839721068",
+        "seller": "yello96",
+        "totalPrice": 490.0,
+        "reason": "восстановленный телефон: состояние Refurbished указано в описании продавца",
+        "estimatedImportCharges": null,
+        "imageUrl": "https://i.ebayimg.com/images/g/KIIAAeSwnd5qy6ir/s-l300.webp"
+      }
+    },
+    "deployment": "actual runtime ACK1792148597; 3 initial098CI successful; later workflow/QA helper changes also pass389localPython",
+    "latencySlaProven": false,
+    "fullCatalogueAccepted": false,
+    "miniview": {
+      "basket": "Sofort+",
+      "rows": 15,
+      "expensive": 10,
+      "rejected": 5,
+      "unavailable": 0,
+      "refurbishedRowPhotoVisuallyConfirmed": true,
+      "refurbishedReasonVisible": true,
+      "priceRange": [
+        450,
+        495
+      ],
+      "rangeRows": 1,
+      "rangeRejected": 1,
+      "resetRestoredRows": 15,
+      "all50ColumnsUnchanged": true
+    },
+    "workflowQueueFix": {
+      "previousRun": 38892562909,
+      "previousConclusion": "skipped",
+      "cause": "cancelled App Sync completion shared workflow-level pending slot despite job if; it displaced real monitor",
+      "fixed": "non-success workflow_run uses unique nonproduction group; only successful sync resumes shared production queue",
+      "acceptance": "new production run pending"
+    },
+    "runtimeEvidence": "RUNTIME_098.json",
+    "telegram": {
+      "githubRun": 38894292831,
+      "githubAttempts": [
+        {
+          "attempt": 1,
+          "conclusion": "failure",
+          "sent": false,
+          "reason": "fresh own listing details unavailable or rejected; combined old diagnostic"
+        },
+        {
+          "attempt": 2,
+          "conclusion": "failure",
+          "sent": false,
+          "reason": "Fresh listing details unavailable"
+        }
+      ],
+      "githubRequestId": "lg-price-20261016-430-098",
+      "githubDeliveryProven": false,
+      "localDelivery": {
+        "requestId": "lg-price-20261016-430-098-local",
+        "execution": "local",
+        "logicVersion": 1792148597,
+        "apkVersion": "0.098",
+        "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+        "serverCommit": "5a17c715a996fb2e3e1d0f6488945dfec7ab4fed",
+        "itemId": "800366377085",
+        "price": 405.0,
+        "shipping": 18.99,
+        "total": 423.99,
+        "limit": 430,
+        "descriptionCharacters": 113,
+        "productionStateChanged": false,
+        "status": "photo_confirmed",
+        "claimedAtUtc": "2026-10-16T11:42:11.719094+00:00",
+        "messageId": 120035,
+        "confirmedAtUtc": "2026-10-16T11:42:13.785830+00:00",
+        "desktopToastObserved": true,
+        "fullCaptionReadInDesktop": false,
+        "duplicateSuppressedByDurableClaim": true
+      }
+    },
+    "all50ColumnsAfterSync": true
+  },
+  "pcStage099": {
+    "version": "0.099",
+    "versionCode": 99,
+    "logicVersion": 1792152281,
+    "historyVersion": 19,
+    "apkSha256": "7e51211b04bb8041af98aaaba467ce6f413569760825d9b54448c467ed73feaf",
+    "all50SearchColumnsPreserved": true,
+    "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "tests": {
+      "python": 397,
+      "android": 353,
+      "sync": 9,
+      "installer": 4
+    },
+    "runtimeAcknowledged": false,
+    "acceptance": "PARTIAL",
+    "globalProducts": 26,
+    "globalBaskets": 104
+  },
+  "pcStage100": {
+    "apkVersion": "0.100",
+    "versionCode": 100,
+    "logicVersion": 1792177727,
+    "historyVersion": 20,
+    "sha256": "50fa4c24a48af7c1535c39917b73c694d2288a630bd2d2162a5b014d2beb7369",
+    "all50SearchColumnsPreserved": true,
+    "revision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "tests": {
+      "python": 400,
+      "android": 356,
+      "sync": 9,
+      "installer": 4
+    },
+    "runtimeAcknowledged": true
+  },
+  "pcStage101": {
+    "apkVersion": "0.101",
+    "versionCode": 101,
+    "logicVersion": 1792179196,
+    "historyVersion": 20,
+    "sha256": "e088db8a73ee706130ce935c521eb273008fe867acc5ed3534b1994cf302246a",
+    "all50SearchColumnsPreserved": true,
+    "revision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "tests": {
+      "python": 409,
+      "android": 356,
+      "sync": 9,
+      "installer": 4
+    },
+    "runtimeAcknowledged": true
+  },
+  "pcStage102": {
+    "apkVersion": "0.102",
+    "versionCode": 102,
+    "logicVersion": 1792181294,
+    "historyVersion": 20,
+    "sha256": "f75097fcd6ddb2881f18060a2f4c7cb0301143ded6adbcce4836ba30ad48b59e",
+    "all50SearchColumnsPreserved": true,
+    "revision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "tests": {
+      "python": 415,
+      "android": 357
+    },
+    "runtimeAcknowledged": false
+  },
+  "pcStage103": {
+    "apkVersion": "0.103",
+    "versionCode": 103,
+    "logicVersion": 1792182018,
+    "historyVersion": 21,
+    "sha256": "2fb53671cd3313d131934b891e2ab13225a945f5b5fce0221540ded342d3fe7e",
+    "all50SearchColumnsPreserved": true,
+    "revision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "tests": {
+      "python": 417,
+      "android": 358
+    },
+    "runtimeAcknowledged": true
+  },
+  "pcStage104": {
+    "apkVersion": "0.104",
+    "versionCode": 104,
+    "logicVersion": 1792202952,
+    "historyVersion": 22,
+    "sha256": "3884d2681def04d55dae6cd62c956f77cd8198dcce6f8adfdefa6bf51f5930c7",
+    "pythonTests": 423,
+    "androidTests": 364,
+    "build": "PASS",
+    "all50SearchColumnsPreserved": true,
+    "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "runtimeAcknowledged": false
+  },
+  "pcStage105": {
+    "apkVersion": "0.105",
+    "versionCode": 105,
+    "logicVersion": 1792334648,
+    "historyVersion": 23,
+    "sha256": "064afb839169d52fb55e9bdfb79d1fbecf6d2de8a50a203f6e0adaa0147266ed",
+    "pythonTests": 429,
+    "androidTests": 366,
+    "build": "PASS",
+    "all50SearchColumnsPreserved": true,
+    "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "embeddedRulesMismatchVerifiedOnPhone": true,
+    "runtimeAcknowledged": true,
+    "matchingEmbeddedAndRuntimeRulesVerifiedOnPhone": true,
+    "telegramSearchButtonRealDeliveryVerified": true,
+    "telegramTestMessageId": 120079,
+    "automaticMessageId": 120080,
+    "nativePcTelegramVisualVerified": true,
+    "browserOwnDescriptionsReadThisStage": 7,
+    "singleProductReport": "iPhone17ProMax, four baskets,238831ms; all four displayed candidates independently read in Chrome",
+    "ci": "BLOCKED_ACCOUNT_BILLING",
+    "acceptanceComplete": false
+  },
+  "pcStage106": {
+    "apkVersion": "0.106",
+    "versionCode": 106,
+    "logicVersion": 1792338792,
+    "historyVersion": 24,
+    "sha256": "c81842b51296c3eef3dbe2cdfd60963f5bcfdffee07409ff10d54647a88bd122",
+    "pythonTests": 437,
+    "androidTests": 370,
+    "build": "PASS",
+    "all50SearchColumnsPreserved": true,
+    "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "runtimeAcknowledged": true,
+    "physicalFinalBuildInstalled": true,
+    "physicalNewRejectionNotYetVerified": true,
+    "correctionMessageId": 120081,
+    "correctionConfirmed": true,
+    "acceptanceComplete": false,
+    "all50SearchColumnsPreservedAfterReportAndOverview": true,
+    "physicalOverviewRulesMatch": true,
+    "physicalReportVerified": true,
+    "physicalNewRejectionLimitation": "Real107GB item was already sold and absent from current72-rowSofort+ viewer. Do not inject stale sold item into production UI or claim visual rejection.",
+    "physicalPriceViewerVerified": true,
+    "physicalRejectedThumbnailsVerified": true,
+    "correctionNativeTextVerified": true,
+    "telegramAutomatic106NativeTextCount": 7
+  },
+  "independentS24OwnReadUnique": 52,
+  "pcStage107": {
+    "apkVersion": "0.107",
+    "versionCode": 107,
+    "logicVersion": 1792354114,
+    "historyVersion": 24,
+    "sha256": "09f05fdb7bd36c3c951f7f82df9ef63d4a7eceeb58da085826f5b806299b7dc1",
+    "pythonTests": 441,
+    "androidTests": 370,
+    "build": "PASS",
+    "physicalInstalled": true,
+    "all50SearchColumnsPreserved": true,
+    "activeSearches": 48,
+    "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "runtimeAcknowledged": true,
+    "productionValidationResumeNotYetObserved": false,
+    "acceptanceComplete": false,
+    "physicalOverviewRulesMatch": true,
+    "physicalReportVerified": true,
+    "all50SearchColumnsPreservedAfterReportAndOverview": true,
+    "productionValidationResumeEnqueueObserved": true,
+    "productionValidationResumeConsumedVerified": false
+  },
+  "pcStage108": {
+    "apkVersion": "0.108",
+    "versionCode": 108,
+    "logicVersion": 1792356222,
+    "historyVersion": 25,
+    "sha256": "ce3375aec276b1ab6977cb4a329e14682311a653b830acc2458ddba46d91b1c8",
+    "pythonTests": 443,
+    "androidTests": 372,
+    "build": "PASS",
+    "physicalInstalled": true,
+    "all50SearchColumnsPreserved": true,
+    "activeSearches": 48,
+    "settingsRevision": "ce6d8944-34df-441a-8cd5-483e0b5a9542",
+    "dirty": false,
+    "runtimeAcknowledged": true,
+    "acceptanceComplete": false,
+    "all50SearchColumnsPreservedAfterReport": true,
+    "physicalReportVerified": true,
+    "knownCheaperEligibleAuctionMiss": true
+  },
+  "pairedS24OwnBodyRelevance": 31,
+  "pcStage109": {
+    "apkVersion": "0.109",
+    "versionCode": 109,
+    "logicVersion": 1792377485,
+    "historyVersion": 26,
+    "sha256": "a06ad8ef8c14ea742390cbef0d44dc8b650f606ed61324114093a70fd96c1785",
+    "pythonTests": 444,
+    "androidTests": 373,
+    "pairedOwnDescriptionRelevance": 31,
+    "pairedInputSha256": "9074119cfa9d3122c53721ef88ff0fc9cda6bf3a0378e41818371f561d2450f2",
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "installResult": "Success",
+    "postInstallIsolationNotYetVerified": false,
+    "acceptanceComplete": false,
+    "all49SearchColumnsPreserved": true,
+    "workerEnabled": false,
+    "autoSync": false,
+    "notifyEnabled": 0,
+    "githubCredentialsPresent": false,
+    "defaultDetailsResourceTests": 5,
+    "runtimeAcknowledged": true,
+    "liveEmulatorS24ReportNotYetComplete": false,
+    "liveEmulatorS24ReportComplete": true,
+    "liveEmulatorS24ReportSuccessful": false,
+    "liveEmulatorS24ReportError": "HTTP403",
+    "finalQaRevision": "3a339110-8393-4b56-a68e-dd83a48b90f2"
+  },
+  "emulatorUi109": {
+    "emulator109report": {
+      "saved": 49,
+      "original49AllColumnsPreserved": true,
+      "revision": "628eeef6-445d-4505-b658-67b2f19446c7",
+      "dirty": "true"
+    },
+    "emulator109clone": {
+      "saved": 50,
+      "original49AllColumnsPreserved": true,
+      "revision": "ed64de77-190e-45e8-a369-585ccde02815",
+      "dirty": "true",
+      "qaLimit": 920.0
+    },
+    "emulator109restart": {
+      "saved": 50,
+      "original49AllColumnsPreserved": true,
+      "revision": "ed64de77-190e-45e8-a369-585ccde02815",
+      "dirty": "true",
+      "qaLimit": 920.0
+    },
+    "emulator109deleted": {
+      "saved": 49,
+      "original49AllColumnsPreserved": true,
+      "revision": "014518f3-d26a-49c8-8dcc-64d3618602a2",
+      "dirty": "true"
+    },
+    "emulator109restored": {
+      "saved": 50,
+      "original49AllColumnsPreserved": true,
+      "revision": "606de910-612e-4683-980d-b6e75cd9a865",
+      "dirty": "true",
+      "qaLimit": 920.0
+    },
+    "emulator109edited": {
+      "saved": 50,
+      "original49AllColumnsPreserved": true,
+      "revision": "9f7285b7-d76d-4dec-a325-68e049cfb6ed",
+      "dirty": "true",
+      "qaLimit": 921.0
+    },
+    "emulator109final": {
+      "saved": 49,
+      "original49AllColumnsPreserved": true,
+      "revision": "2fcfd4e6-5555-42d4-97ab-52bada2c9ccb",
+      "dirty": "true"
+    },
+    "emulator109pricewindow": {
+      "saved": 49,
+      "original49AllColumnsPreserved": true,
+      "revision": "2fcfd4e6-5555-42d4-97ab-52bada2c9ccb",
+      "dirty": "true"
+    },
+    "report": {
+      "elapsedMs": 194368,
+      "all4BucketsHaveReal403": true,
+      "globalMinimumProven": false,
+      "new1TbLotLiveInclusionProven": false,
+      "priceWindowAll": 19,
+      "priceWindowMin500": 13,
+      "priceWindow500to540": 6,
+      "windowReset": 19,
+      "thumbnailsVisuallyRead": true,
+      "notificationLimitsUnchanged": true
+    },
+    "scope": "QA emulator only; no production sync or Telegram sends; original49 preserved",
+    "twoFormatCopy": {
+      "saved": 51,
+      "formats": [
+        "Sofort+",
+        "Auktion"
+      ],
+      "preservedAllSourceSettingsExceptQueryAndLimit": true,
+      "preservedDistinctMinimums": [
+        50,
+        null
+      ],
+      "commonEdit420to421BothRows": true,
+      "rowIdsPreservedOnEdit": true,
+      "original49AllColumnsPreserved": true,
+      "qaCopiesRemoved": true,
+      "disabledVariantsTested": false,
+      "productionSyncTested": false
+    },
+    "acceptanceComplete": false
+  },
+  "runtimeAcknowledged109": true,
+  "pcStage110": {
+    "apkVersion": "0.110",
+    "versionCode": 110,
+    "logicVersion": 1792379571,
+    "historyVersion": 27,
+    "sha256": "69a647199352cb8004b3a5b9175349cf2074866298198f18bf1bd7252ab9d969",
+    "pythonTests": 445,
+    "androidTests": 374,
+    "pairedOwnDescriptionRelevance": 31,
+    "pairedInputSha256": "9074119cfa9d3122c53721ef88ff0fc9cda6bf3a0378e41818371f561d2450f2",
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "installResult": "Success",
+    "postInstallIsolationNotYetVerified": false,
+    "acceptanceComplete": false,
+    "all49SearchColumnsPreserved": true,
+    "workerEnabled": false,
+    "autoSync": false,
+    "notifyEnabled": 0,
+    "githubCredentialsPresent": false,
+    "defaultDetailsResourceTests": 5,
+    "runtimeAcknowledged": true,
+    "qaRevision": "14946775-244a-4a7b-adbe-617e8c81a8b7",
+    "liveReportComplete": true,
+    "liveReportSuccessful": false,
+    "liveReportError": "site_error",
+    "instrumentedUiTests": 5
+  },
+  "instrumented110": {
+    "elapsedMs": 98347,
+    "allFourBucketsReportSiteError": true,
+    "globalMinimumProven": false,
+    "corrected1TbLotLiveInclusionProven": false,
+    "original49AllColumnsPreserved": true,
+    "instrumentedUiTests": 5,
+    "instrumentedTestApkSha256": "99042d87fd82efa4a048e66644d08530ccdba8c861c037325a0236ff4c1647db",
+    "instrumentedReportsUnchanged": true,
+    "physicalPhoneUsed": false,
+    "acceptanceComplete": false
+  },
+  "runtimeAcknowledged110": true,
+  "pcStage111": {
+    "apkVersion": "0.111",
+    "versionCode": 111,
+    "logicVersion": 1792380843,
+    "historyVersion": 27,
+    "sha256": "ff9f942c5ca8d498bd49703e47ca7ae8eee307e3b8f0b997fac619abf78e5cdd",
+    "pythonTests": 457,
+    "androidTests": 374,
+    "pairedOwnDescriptionRelevance": 31,
+    "pairedInputSha256": "9074119cfa9d3122c53721ef88ff0fc9cda6bf3a0378e41818371f561d2450f2",
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "installResult": "Success",
+    "postInstallIsolationNotYetVerified": false,
+    "acceptanceComplete": false,
+    "all49SearchColumnsPreserved": true,
+    "qaRevision": "14946775-244a-4a7b-adbe-617e8c81a8b7",
+    "notifyEnabled": 0,
+    "workerEnabled": false,
+    "autoSync": false,
+    "githubCredentialsPresent": false,
+    "defaultDetailsResourceTests": 5,
+    "runtimeAcknowledged": true,
+    "instrumentedUiTests": 5
+  },
+  "pcStage112": {
+    "apkVersion": "0.112",
+    "versionCode": 112,
+    "logicVersion": 1792380843,
+    "historyVersion": 27,
+    "sha256": "c60d8823d419f0954f9675949d217a721cf45005ca6dcabe5624426f1183ef5c",
+    "androidTests": 374,
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "installResult": "Success",
+    "uiOnlyChange": true,
+    "all49SearchColumnsPreserved": true,
+    "priorLiveReportUnchanged": true,
+    "offlineErrorBefore": "Часть выдачи недоступна: не удалось загрузить страницу eBay",
+    "offlineErrorAfter": "Нет сети",
+    "networkRestored": true,
+    "notifyEnabled": 0,
+    "workerEnabled": false,
+    "autoSync": false,
+    "acceptanceComplete": false
+  },
+  "runtimeAcknowledged111": true,
+  "pcStage113": {
+    "apkVersion": "0.113",
+    "versionCode": 113,
+    "logicVersion": 1792380843,
+    "historyVersion": 27,
+    "sha256": "18a1d376ca7a35050381f19fc116191f870ba69d5323bb3972ac74b32eff16ba",
+    "androidTests": 374,
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "installResult": "Success",
+    "uiOnlyChange": true,
+    "instrumentedUiTests": 2,
+    "instrumentedElapsedSeconds": 7.702,
+    "instrumented": {
+      "testApkSha256": "9b71ce1d7285b47720321d6439f67df9122df6e9cfc70af3934b853da1820ec7",
+      "mainApkSha256": "18a1d376ca7a35050381f19fc116191f870ba69d5323bb3972ac74b32eff16ba",
+      "phase": "pass",
+      "serial": "emulator-5580",
+      "newMessagesSent": false
+    },
+    "baseline112RegressionReproduced": true,
+    "manualPrimaryAndAliasesReset": true,
+    "all49SearchColumnsPreserved": true,
+    "priorLiveReportUnchanged": true,
+    "notificationsEnabled": 0,
+    "workerEnabled": false,
+    "autoSync": false,
+    "acceptanceComplete": false
+  },
+  "uiCancel112": {
+    "version": "0.112",
+    "startedProgress": "5% · Получение страниц eBay",
+    "changedQuery": "iphone 18 pro max",
+    "oldQuery": "iphone 17 pro max",
+    "afterChangeObservationDelaySeconds": 40.683,
+    "oldQueryDidNotOverwrite": true,
+    "doesNotProveNewQueryFetch": true,
+    "newMessagesSent": false
+  },
+  "liveAliasResumeProven": true,
+  "latencyUnder15MinutesProven": false,
+  "runtimeAcknowledged113": true,
+  "pcStage114": {
+    "apkVersion": "0.114",
+    "versionCode": 114,
+    "logicVersion": 1792399157,
+    "historyVersion": 27,
+    "sha256": "72040af60e754aa6ddfe07c5326f7298f028fc629fe5e0f4667edbb2009a0b78",
+    "androidTests": 374,
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "installResult": "Success",
+    "uiOnlyChange": false,
+    "pythonTests": 465,
+    "targetedTests": 20,
+    "pairedOwnRelevanceInputs": 32,
+    "pairedInputSha256": "e78363d37603ae5fb972b1416e3d4b8216978f8ee4727f38e69d094a349aeabe",
+    "all49SearchColumnsPreserved": true,
+    "priorLiveReportUnchanged": false,
+    "notifyEnabled": 0,
+    "workerEnabled": false,
+    "autoSync": false,
+    "credentialsPresent": false,
+    "acceptanceComplete": false,
+    "runtimeAcknowledged114": true,
+    "priorReportPreservedAtInstall": true,
+    "liveReportReplacedPriorReport": true,
+    "liveReportComplete": true,
+    "liveReportSuccessful": false,
+    "liveReportError": "site_error"
+  },
+  "runtimeAcknowledged114": true,
+  "liveRay114": {
+    "apkVersion": "0.114",
+    "logicVersion": 1792399157,
+    "searchIds": [
+      "ray_ban_meta_gen_2"
+    ],
+    "elapsedMs": 73899,
+    "allFourBuckets": "site_error",
+    "pricesConfirmed": false,
+    "minimumProven": false,
+    "newRayItemLiveInclusionProven": false,
+    "manualChromeItemPageAvailable": true,
+    "manualItemPageIsNotTheSameAsSearchPage": true,
+    "all49SearchColumnsPreserved": true,
+    "physicalPhoneUsed": false,
+    "notificationsSent": false,
+    "deviceTimezone": "GMT",
+    "deviceAirplaneMode": 0,
+    "deviceWifiEnabled": true,
+    "acceptanceComplete": false
+  },
+  "pcStage115": {
+    "version": "0.115",
+    "versionCode": 115,
+    "sha256": "4587449297a262439eb570cc4ef67a278b852072402d6bbeacee0543ee54c6a4",
+    "logicVersion": 1792399157,
+    "historyVersion": 27,
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "androidJvmTests": 374,
+    "installResult": "Success",
+    "instrumentedTests": 5,
+    "instrumentedElapsedSeconds": 1.948,
+    "baselineVersion": "0.114",
+    "baselineTests": 4,
+    "baselineFailures": 3,
+    "baselineNote": "Initial malformed fixture was corrected; baseline-corrected is authoritative. Parsed-card precondition passed before the engine lost it.",
+    "realRayReportElapsedMs": 122334,
+    "all49SearchRowsAndColumnsPreserved": true,
+    "oldReportPreservedAtInstall": true,
+    "newReportPreservedAcrossTests": true,
+    "realRejectionImagesVisuallyVerified": true,
+    "priceWindowFrom200CountBefore": 54,
+    "priceWindowFrom200CountAfter": 10,
+    "notificationLimitAfterPriceWindow": 225.0,
+    "priceWindowReset": true,
+    "productionConfigModified": false,
+    "telegramMessagesSent": false,
+    "fullAcceptanceComplete": false,
+    "liveBuckets": [
+      {
+        "label": "Sofort",
+        "price": 281.05,
+        "title": "Ray-Ban Meta Skyler (Gen 2) RW4014 6700MF 52-20 - Wie Neu -",
+        "verdict": "🟣 Дорого",
+        "rejectedCount": 54
+      },
+      {
+        "label": "Sofort+",
+        "price": 306.19,
+        "title": "Ray-Ban Meta glasses Skyler Shiny Black Clear RW4014 Gen 2",
+        "verdict": "🟣 Дорого",
+        "rejectedCount": 59
+      },
+      {
+        "label": "Auktion",
+        "price": null,
+        "title": null,
+        "verdict": "⚠️ Запрос не выполнен: сайт eBay отклонил запрос (403)",
+        "rejectedCount": 0
+      },
+      {
+        "label": "Auktion+",
+        "price": null,
+        "title": null,
+        "verdict": "⚠️ Запрос не выполнен: сайт eBay отклонил запрос (403)",
+        "rejectedCount": 0
+      }
+    ]
+  },
+  "runtimeAcknowledged115": true,
+  "historyVersion": 37,
+  "physicalLastVerifiedApkVersion": "0.131",
+  "verificationDevice": "emulator-5580",
+  "pcStage117": {
+    "version": "0.117",
+    "versionCode": 117,
+    "sha256": "a15dcce13605b61dc57aafd2f9cc329181c22d6b1d0410409f187825ef52bc13",
+    "logicVersion": 1792406732,
+    "historyVersion": 28,
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "androidJvmTests": 376,
+    "installResult": "Success",
+    "pythonTests": 467,
+    "androidInstrumentedTests": 9,
+    "all49SearchRowsAndColumnsPreserved": true,
+    "previous116LiveReportPreserved": true,
+    "realRayLiveInclusionProvenOnVersion": "0.116",
+    "realRayItemId": "820253193560",
+    "realRayTotal": 224.83,
+    "real116ReportElapsedMs": 75480,
+    "liveRecheckOn117Performed": false,
+    "spareLensItemLiveRetrievalOnAndroidProven": false,
+    "oldPriceHistoryRetainedButIneligibleForNewMedian": true,
+    "original3970FixturesChanged": false,
+    "fullAcceptanceComplete": false,
+    "telegramMessagesSent": false,
+    "phoneUsed": false,
+    "serverRuntime117Acknowledged": true
+  },
+  "runtimeAcknowledged117": true,
+  "pcStage119": {
+    "version": "0.119",
+    "versionCode": 119,
+    "sha256": "5e2c3e9319635a7cac28b6d41fa0a4ee6ea130ffd79bed2b950fd04cc3c657de",
+    "logicVersion": 1792430979,
+    "historyVersion": 28,
+    "serial": "emulator-5580",
+    "physicalPhoneUsed": false,
+    "androidJvmTests": 379,
+    "installResult": "Success",
+    "pythonTests": 469,
+    "androidInstrumentedTests": 11,
+    "fullAcceptanceComplete": false,
+    "telegramMessagesSent": false,
+    "original49RowsPreservedThroughUiAddition": true,
+    "saved": 50,
+    "active": 48,
+    "notificationsDisabled": true,
+    "workerEnabled": false,
+    "autoSyncEnabled": false,
+    "live119": {
+      "version": "0.119",
+      "logicVersion": 1792430979,
+      "elapsedMs": 37548,
+      "baskets": [
+        {
+          "label": "Sofort",
+          "price": null,
+          "url": null,
+          "verdict": "⚠️ Запрос не выполнен: eBay вернул страницу временной ошибки; повторите проверку",
+          "rejectedCount": 0
+        },
+        {
+          "label": "Sofort+",
+          "price": null,
+          "url": null,
+          "verdict": "⚠️ Запрос не выполнен: eBay вернул страницу временной ошибки; повторите проверку",
+          "rejectedCount": 0
+        },
+        {
+          "label": "Auktion",
+          "price": null,
+          "url": null,
+          "verdict": "⚠️ Запрос не выполнен: eBay вернул страницу временной ошибки; повторите проверку",
+          "rejectedCount": 0
+        },
+        {
+          "label": "Auktion+",
+          "price": null,
+          "url": null,
+          "verdict": "⚠️ Запрос не выполнен: eBay вернул страницу временной ошибки; повторите проверку",
+          "rejectedCount": 0
+        }
+      ],
+      "actualCorrectProXlRequestConfirmed": true,
+      "siteErrorBodyConfirmed": true,
+      "siteErrorBodySha256": "918b285ae93978716015ca7278bf21d02fb7985ea627dd7b0558220648b0b4c6",
+      "siteMessage": "SORRY: Something went wrong on our end",
+      "successfulZeroResults": false,
+      "all50RowsAndColumnsPreserved": true,
+      "reportSurvivedProcessRestart": true,
+      "deliveryProven": false,
+      "minimumProven": false
+    },
+    "all50RowsAndColumnsPreserved": true,
+    "report119SurvivedProcessRestart": true,
+    "runtime119Acknowledged": true
+  },
+  "runtimeAcknowledged119": true,
+  "pcStage128": {
+    "checkedAtUtc": "2026-10-20T14:57:43.414289+00:00",
+    "version": "0.128",
+    "logicVersion": 1792506986,
+    "historyVersion": 34,
+    "pythonTests": 481,
+    "jvmTests": 397,
+    "androidTests": 26,
+    "regularTestsPassed": true,
+    "independentNewEvidencePassed": false,
+    "independentEightInputSha": "b287d1ec4e291df7b613465f326fa36a30cf0665fbc0951ef630b3d5e0d42a54",
+    "independentPreparedInputs": 3,
+    "actualHistoricalInputs": 5,
+    "manualDisagreement": {
+      "itemId": "147637622122",
+      "expected": false,
+      "python": true,
+      "kotlin": true,
+      "issue": "Contradictory own declared phone model ignored; hardware identity is unverified",
+      "rawProviderCapture": false
+    },
+    "ownReadBatchIds": [
+      "147637622122",
+      "327399492289",
+      "920057523906"
+    ],
+    "globalUniqueOwnCountsRecomputed": false,
+    "fullCatalogueComplete": false,
+    "globalMinimaProven": false,
+    "deliveryLatencyUnder15MinutesProven": false,
+    "newTelegramMessagesSent": false,
+    "physicalPhoneUsed": false,
+    "runtimeAcknowledged": true,
+    "runtimeAt": "2026-10-20T14:53:29+00:00",
+    "report": "docs/qa/pc-20261010/REPORT_128.md"
+  },
+  "runtimeAcknowledged128": true,
+  "pcStage129": {
+    "checkedAtUtc": "2026-10-20T19:03:39.690193+00:00",
+    "version": "0.129",
+    "logicVersion": 1792509816,
+    "historyVersion": 35,
+    "pythonTests": 483,
+    "jvmTests": 399,
+    "androidTests": 28,
+    "regularTestsPassed": true,
+    "independentEightInputSha": "b287d1ec4e291df7b613465f326fa36a30cf0665fbc0951ef630b3d5e0d42a54",
+    "independentEightInputPassed": true,
+    "independentPreparedInputs": 3,
+    "actualHistoricalInputs": 5,
+    "physicalPhoneUsed": true,
+    "physicalPhoneAuthorized": true,
+    "phoneSearchRowsAllColumnsPreserved": true,
+    "newTelegramMessagesSent": false,
+    "fullCatalogueComplete": false,
+    "globalMinimaProven": false,
+    "deliveryLatencyUnder15MinutesProven": false,
+    "report": "docs/qa/pc-20261010/REPORT_129.md",
+    "runtimeAcknowledged": true,
+    "runtimeAt": "2026-10-20T20:24:36+00:00",
+    "phoneLive": {
+      "version": "0.129",
+      "serial": "324652776507",
+      "reportId": "1792522692359",
+      "finishedAtMs": 1792522692359,
+      "elapsedMs": 243299,
+      "startedFrom": "Real phone Searches product-card tap, no database injection",
+      "products": 1,
+      "searchIds": [
+        "iphone_17_pro_max"
+      ],
+      "buckets": [
+        {
+          "label": "Sofort",
+          "listingType": "buy_now",
+          "bestOffer": false,
+          "price": 1049.0,
+          "url": "https://www.ebay.de/itm/920013137592",
+          "verdict": "🟣 Дорого",
+          "title": "Apple iPhone 17 Pro Max 256GB tiefblau Smartphone 6,9 Zoll 48MPX - AKZEPTABEL",
+          "rejectedCount": 49,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Sofort+",
+          "listingType": "buy_now",
+          "bestOffer": true,
+          "price": 406.19,
+          "url": "https://www.ebay.de/itm/237133957801",
+          "verdict": "🟢 Подходит по фильтрам",
+          "title": "Dumm iPhone‼️‼️Apple iPhone 17 Pro Max Smartphone 2 TB Blau",
+          "rejectedCount": 45,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Auktion",
+          "listingType": "auction",
+          "bestOffer": false,
+          "price": 209.19,
+          "url": "https://www.ebay.de/itm/206634225427",
+          "verdict": "🟡 Ожидает времени аукциона · 4д 18ч · 7 ставок",
+          "title": "iPhone 17 Pro Max, 512 GB, Silber",
+          "rejectedCount": 47,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Auktion+",
+          "listingType": "auction",
+          "bestOffer": true,
+          "price": 794.19,
+          "url": "https://www.ebay.de/itm/198717501299",
+          "verdict": "🟢 Auktion+ · 1д 21ч · 0 ставок",
+          "title": "Apple iPhone 17 Pro Max in orange",
+          "rejectedCount": 8,
+          "estimatedImportCharges": null
+        }
+      ],
+      "modelRejection": {
+        "itemId": "147637622122",
+        "title": "iPhone 17 Pro Max 256 GB in Silber",
+        "url": "https://www.ebay.de/itm/147637622122",
+        "seller": "shiny3381",
+        "totalPrice": 906.19,
+        "reason": "модель в описании не соответствует поиску: «iphone 7 pro max»",
+        "estimatedImportCharges": null,
+        "imageUrl": "https://i.ebayimg.com/images/g/FaAAAeSwAHBq0TVf/s-l300.webp"
+      },
+      "priceViewer": {
+        "fromEur": 900,
+        "toEur": 910,
+        "rejectedSaved": 49,
+        "inRange": 1,
+        "thumbnailVisuallyConfirmed": true,
+        "limitNotChanged": true,
+        "screenshot": "images129/phone129-rejection-confirmed.png"
+      },
+      "phoneAll50RowsAllColumnsPreserved": true,
+      "emulatorAll50RowsAllColumnsPreserved": true,
+      "reportSha256": "0ca246519f887bb1a72ead3fc9db955019ffffa1915836b2f0e3551d4032072f",
+      "unresolvedCandidate": {
+        "itemId": "237133957801",
+        "price": 406.19,
+        "issue": "Own repeats ambiguous Dumm/Dumbb identity; no independent hardware/working confirmation. Accepted by129; unresolved, not claimed counterfeit."
+      },
+      "fullCatalogueComplete": false,
+      "globalMinimumProven": false,
+      "notificationOrLatencyProven": false,
+      "newTelegramMessagesSent": false
+    }
+  },
+  "runtimeAcknowledged129": true,
+  "pcStage130": {
+    "version": "0.130",
+    "at": "2026-10-20T20:52:01.537415+00:00",
+    "logicVersion": 1792528491,
+    "historyVersion": 36,
+    "phoneInstalled": true,
+    "phoneSearchRowsAllColumnsPreserved": true,
+    "pythonTests": 485,
+    "jvmTests": 401,
+    "currentArtTests": 2,
+    "artDevice": "324652776507",
+    "previous28ArtTestsVersion": "0.129",
+    "independentInputs": 9,
+    "actualHistoricalInputs": 5,
+    "preparedBrowserInputs": 4,
+    "inputSha256": "975309abba6f8c7f15c4845905f43cac4b44930a667527ad72cf5804d1b930d3",
+    "independentAllPassed": true,
+    "fixtureCases": 12,
+    "fixtureFormats": 4,
+    "fullCatalogueComplete": false,
+    "globalMinimumProven": false,
+    "latencyUnder15MinutesProven": false,
+    "telegramMessagesSent": false,
+    "report": "docs/qa/pc-20261010/REPORT_130.md",
+    "runtimeAcknowledged": true,
+    "runtimeAt": "2026-10-20T20:50:46+00:00",
+    "phoneLive": {
+      "version": "0.130",
+      "serial": "324652776507",
+      "reportId": "1792528807893",
+      "finishedAtMs": 1792528807893,
+      "elapsedMs": 245732,
+      "startedFrom": "Phone Searches product-card tap, ordinary network pipeline, no fixture injection",
+      "products": 1,
+      "searchIds": [
+        "iphone_17_pro_max"
+      ],
+      "buckets": [
+        {
+          "label": "Sofort",
+          "listingType": "buy_now",
+          "bestOffer": false,
+          "price": 1049.0,
+          "url": "https://www.ebay.de/itm/920013137592",
+          "verdict": "🟣 Дорого",
+          "title": "Apple iPhone 17 Pro Max 256GB tiefblau Smartphone 6,9 Zoll 48MPX - AKZEPTABEL",
+          "rejectedCount": 46,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Sofort+",
+          "listingType": "buy_now",
+          "bestOffer": true,
+          "price": 956.19,
+          "url": "https://www.ebay.de/itm/168805913699",
+          "verdict": "🟣 Дорого",
+          "title": "Apple iPhone 17 Pro Max 256 GB Blau 6,9 Zoll Smartphone Slate",
+          "rejectedCount": 48,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Auktion",
+          "listingType": "auction",
+          "bestOffer": false,
+          "price": 209.19,
+          "url": "https://www.ebay.de/itm/206634225427",
+          "verdict": "🟡 Ожидает времени аукциона · 4д 16ч · 7 ставок",
+          "title": "iPhone 17 Pro Max, 512 GB, Silber",
+          "rejectedCount": 45,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Auktion+",
+          "listingType": "auction",
+          "bestOffer": true,
+          "price": 794.19,
+          "url": "https://www.ebay.de/itm/198717501299",
+          "verdict": "🟢 Auktion+ · 1д 20ч · 0 ставок",
+          "title": "Apple iPhone 17 Pro Max in orange",
+          "rejectedCount": 7,
+          "estimatedImportCharges": null
+        }
+      ],
+      "ambiguousPurposeRejection": {
+        "itemId": "237133957801",
+        "title": "Dumm iPhone‼️‼️Apple iPhone 17 Pro Max Smartphone 2 TB Blau",
+        "url": "https://www.ebay.de/itm/237133957801",
+        "seller": "d3avintage10",
+        "totalPrice": 406.19,
+        "reason": "назначение товара неясно: «dumbb» в описании",
+        "estimatedImportCharges": null,
+        "imageUrl": "https://i.ebayimg.com/images/g/ktoAAeSwqkBq11gq/s-l300.webp"
+      },
+      "modelRejection": {
+        "itemId": "147637622122",
+        "title": "iPhone 17 Pro Max 256 GB in Silber",
+        "url": "https://www.ebay.de/itm/147637622122",
+        "seller": "shiny3381",
+        "totalPrice": 906.19,
+        "reason": "модель в описании не соответствует поиску: «iphone 7 pro max»",
+        "estimatedImportCharges": null,
+        "imageUrl": "https://i.ebayimg.com/images/g/FaAAAeSwAHBq0TVf/s-l300.webp"
+      },
+      "phoneAll50RowsAllColumnsPreserved": true,
+      "reportSha256": "a84c3f6d4a2ad5c740a971da3e07eea7187a81fc0d235f58d4af4fc2f9a0e71b",
+      "fullCatalogueComplete": false,
+      "globalMinimumProven": false,
+      "notificationOrLatencyProven": false,
+      "newTelegramMessagesSent": false,
+      "priceViewer": {
+        "fromEur": 400,
+        "toEur": 410,
+        "savedRejected": 48,
+        "inRange": 1,
+        "thumbnailVisuallyConfirmed": true,
+        "rangeReset": true,
+        "notificationLimitUnchanged": true,
+        "screenshot": "images130/phone130-rejection-confirmed.png"
+      },
+      "phoneAll50RowsAllColumnsPreservedThroughRestart": true
+    }
+  },
+  "runtimeAcknowledged130": true,
+  "pcStage131": {
+    "version": "0.131",
+    "at": "2026-10-20T21:37:46.822985+00:00",
+    "logicVersion": 1792531355,
+    "historyVersion": 36,
+    "apkSha256": "6690590451bfb636aad0e4c1b1e6866fe0a786b33d0c9594356b15e6bc39644b",
+    "phoneInstalled": true,
+    "phoneSearchRowsAllColumnsPreserved": true,
+    "pythonTests": 486,
+    "jvmTests": 402,
+    "currentArtTests": 7,
+    "artDevice": "324652776507",
+    "sharedStatusCases": 5,
+    "fixtureSha256": "aff3aec8a4c7b5d286f14e017bf1d23c912dae31d1e7bfe65b1c3cf9a60f9c65",
+    "pairedItemInputs": 9,
+    "pairedItemInputSha256": "975309abba6f8c7f15c4845905f43cac4b44930a667527ad72cf5804d1b930d3",
+    "fullCatalogueComplete": false,
+    "globalMinimumProven": false,
+    "latencyUnder15MinutesProven": false,
+    "telegramMessagesSent": false,
+    "runtimeAcknowledged": true,
+    "report": "docs/qa/pc-20261010/REPORT_131.md",
+    "phoneLive": {
+      "version": "0.131",
+      "serial": "324652776507",
+      "reportId": "1792531892335",
+      "elapsedMs": 110610,
+      "finishedAtMs": 1792531892335,
+      "startedFrom": "Ordinary Searches card tap on physical phone",
+      "product": "samsung_odyssey_oled_g6_500hz",
+      "searchIds": [
+        "samsung_odyssey_oled_g6_500hz_buy",
+        "samsung_odyssey_oled_g6_500hz_auc"
+      ],
+      "buckets": [
+        {
+          "label": "Sofort",
+          "listingType": "buy_now",
+          "bestOffer": false,
+          "price": 469.95,
+          "url": "https://www.ebay.de/itm/307187709157?_skw=samsung+odyssey+oled+g6+500hz&epid=5084985843&itmmeta=01M5DKJZ4BTP40DZK017B6K7JJ&hash=item4785d074e5%3Ag%3A-JYAAeSw04tqh5B8&itmprp=enc%3AAQALAAAA4CHNgUiiE%2FjQhlDTaMiAde9FYVHlhd%2BM3uCPffxkfqxuWmRtupnBXpaa1CWbjBCM7OJ8QMMu%2BOcEpOO68fsinHeduAD3iPY6WPrKPF8p1w4rtiXtF2uRXQ7%2Fov7FIvEldQvldVxFaxz8qvW3hsYEtH5RKoeuK6oaKeHlAT2DyiS%2BRHJ1CyC2RFw1oT99C74%2BnlDjIASyTJ4Go9Owt5gwKAqN2%2BoDOjigvbhsRznTm1MieKC0WyLxDpqZvgzB%2Bd61OXKsZJqKJNr9bdls2uv6WPFUxHjaX5UgEt2kWtD4LrGr%7Ctkp%3ABk9SR87yy7OraA&keyword=samsung+odyssey+oled+g6+500hz&sacat=80053&relatedSearch=true&LH_BIN=1&LH_ItemCondition=1500%7C1000%7C2010%7C2020%7C2030%7C3000",
+          "verdict": "🟣 Дорого",
+          "title": "Samsung LS27FG602SUXEN Odyssey OLED G6 27\" QHD Gaming Monitor 500Hz 0,03ms",
+          "rejectedCount": 63,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Sofort+",
+          "listingType": "buy_now",
+          "bestOffer": true,
+          "price": 523.99,
+          "url": "https://www.ebay.de/itm/398162444700?_skw=samsung+odyssey+oled+g6+500hz&epid=5084985843&itmmeta=01M5DKJZ4BKDSDVGTENY0QGKR9&hash=item5cb454c19c%3Ag%3A7AsAAeSwnAFqUVLe&itmprp=enc%3AAQALAAAA4CHNgUiiE%2FjQhlDTaMiAde8I0Ln7GyHu14vw2H9sR5paF0cddA7wbqG%2BcPj%2Fg86iazIj09dYtn3jB9HxkbjKe2dswJH1CAaFj6IwFOOw2w7fZx84RimZk1jPCxlhSiaOLdTq47TEDdgaKWWstUEnmtydsI9G1DjLvPqCG8pdGninnTGwMVHkf6fgWWXe3p85pC78YdLFvWwlzXcoyxVieYw%2BWi9yJjpbc0gLquR%2BiDZzuzVJxb7IzEDmCl%2BxiXB6r6wNpdJ0xQUPT0XQDP2lvG9oSwZCU8OFKykEpHREFB9h%7Ctkp%3ABk9SR87yy7OraA&keyword=samsung+odyssey+oled+g6+500hz&sacat=80053&relatedSearch=true&LH_BIN=1&LH_ItemCondition=1500%7C1000%7C2010%7C2020%7C2030%7C3000",
+          "verdict": "🟣 Дорого",
+          "title": "Samsung Odyssey G6 G60SF LS27FG602SUXEN 27 Zoll WQHD QD-OLED 16:9 500 Hz Gami...",
+          "rejectedCount": 15,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Auktion",
+          "listingType": "auction",
+          "bestOffer": false,
+          "price": null,
+          "url": null,
+          "verdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "title": null,
+          "rejectedCount": 0,
+          "estimatedImportCharges": null
+        },
+        {
+          "label": "Auktion+",
+          "listingType": "auction",
+          "bestOffer": true,
+          "price": null,
+          "url": null,
+          "verdict": "❌ Не найдено · в полученной выдаче нет объявлений этой корзины",
+          "title": null,
+          "rejectedCount": 0,
+          "estimatedImportCharges": null
+        }
+      ],
+      "all50SearchRowsColumnsPreserved": true,
+      "auctionEmptyVsErrorFixedInOrdinaryGui": true,
+      "independentCurrentMinimaProven": false,
+      "fullCatalogueComplete": false,
+      "telegramMessagesSent": false,
+      "scope": "Four ordinary app baskets completed. Both actual auction results are empty rather than Parse; separate earlier site errors were retained as errors. Not proof of current global minimum or all aliases/stock acceptance."
+    },
+    "runtimeAt": "2026-10-20T21:43:08+00:00"
+  },
+  "runtimeAcknowledged131": true,
+  "pcStage132": {
+    "version": "0.132",
+    "at": "2026-10-21T00:29:32.524529+00:00",
+    "logicVersion": 1792541451,
+    "historyVersion": 37,
+    "apkSha256": "f754461bd7df33d97a8c87c9c7ea0dd815d6993b54ecfe361112b9089e569fb8",
+    "emulatorInstalled": true,
+    "physicalPhone132Installed": false,
+    "physicalLastVerifiedVersion": "0.131",
+    "verificationDevice": "emulator-5580",
+    "all50EmulatorRowsColumnsPreserved": true,
+    "all50ConditionsMatchLastPhoneExceptNotifyAndTimestamps": true,
+    "qaNotify": 0,
+    "qaWorker": false,
+    "qaAutoSync": false,
+    "pythonTests": 487,
+    "jvmTests": 403,
+    "currentArtTests": 9,
+    "fixtureCases": 15,
+    "fixtureFormats": 4,
+    "fixtureSha256": "bbf5a8444c67fe17ed71d94276ffe24c2016857e52acdd309932cd3d9f89a2bc",
+    "manualMonitorOwns": 19,
+    "catalogueInputs": 32,
+    "catalogueUniqueIds": 28,
+    "catalogueInputSha256": "896277813e50ae0f4a9b0ff2c65112d49d9eacc2184525139a511927f6bb3165",
+    "fullCatalogueComplete": false,
+    "latencyUnder15MinutesProven": false,
+    "telegramMessagesSent": false,
+    "telegramVisualProofThisStage": false,
+    "globalReportStarted": true,
+    "globalReportCompleted": false,
+    "runtimeAcknowledged": true,
+    "report": "docs/qa/pc-20261010/REPORT_132.md",
+    "runtimeAt": "2026-10-21T00:25:38+00:00",
+    "lastObservedGlobalProgress": "1/26 · 4060 OLED",
+    "globalProcessPid": "3989"
+  },
+  "runtimeAcknowledged132": true
+}

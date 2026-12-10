@@ -49,6 +49,141 @@ def item(title, item_id="100", price=100, **overrides):
 
 
 class SearchIntentRuleTests(unittest.TestCase):
+    def test_full_mouse_scroll_feature_and_separate_wheel_are_distinct(self):
+        import json
+        from pathlib import Path
+        cases=json.loads((Path(__file__).parent/'qa/fixtures/mouse_features_oct13.json').read_text(encoding='utf8'))
+        for case in cases:
+            title=monitor._normalize(case['title'])
+            query='logitech superlight 2 dex' if 'dex' in title else 'logitech superlight 2'
+            with self.subTest(title=case['title']):
+                self.assertEqual(not case['keep'],monitor._is_category_blocked_title(title,'mice',query))
+                for category in ('mice','all'):
+                    search={'query':query,'filters':{'category':category,'listing_type':'all'}}
+                    kept=monitor.filter_results([item(case['title'])],search,DummyConfig(),skip_seen=True,is_statistics=True)
+                    self.assertEqual(case['keep'],bool(kept),(case['title'],category))
+
+    def test_mouse_kufen_are_parts_and_full_mouse_bundles_remain_devices(self):
+        import json
+        from pathlib import Path
+        cases=json.loads((Path(__file__).parent/'qa/fixtures/mouse_kufen_oct13.json').read_text(encoding='utf8'))
+        for case in cases:
+            title=monitor._normalize(case['title'])
+            with self.subTest(title=case['title']):
+                self.assertEqual(case['accessory'],monitor._is_category_blocked_title(title,'mice','logitech superlight 2'))
+                query='logitech superlight 2 dex' if 'dex' in title else 'logitech superstrike' if 'superstrike' in title else 'logitech superlight 2'
+                for category in ('mice','all'):
+                    search={'query':query,'filters':{'category':category,'listing_type':'all'}}
+                    rows=monitor.filter_results([item(case['title'],price=100)],search,DummyConfig(),skip_seen=True,is_statistics=True)
+                    self.assertEqual(not case['accessory'],bool(rows),(case['title'],category))
+
+    def test_independently_indexed_ebay_device_titles_and_seller_bans(self):
+        """Public search index cases; only title intent, not live stock."""
+        import json
+        from pathlib import Path
+        fixture = Path(__file__).resolve().parent / "qa/fixtures/web_indexed_listing_cases_2026-10-08.json"
+        cases = json.loads(fixture.read_text(encoding="utf-8"))["cases"]
+        config = DummyConfig(sellers=["talk point gmbh"])
+        for index, case in enumerate(cases):
+            with self.subTest(source=case["source"], title=case["title"]):
+                search = {
+                    "query": case["query"],
+                    "filters": {"category": case["category"], "listing_type": "buy_now_offer",
+                                "location": "worldwide", "condition": "any",
+                                "max_price": 3000, "limit_price": 3000}}
+                candidate = item(case["title"], item_id=str(800000 + index),
+                                 price=500, seller_name=case["seller"])
+                kept = monitor.filter_results([candidate], search, config,
+                                              skip_seen=True, is_statistics=True)
+                self.assertEqual(case["keep"], bool(kept), case)
+
+    def test_sony_xm6_search_aliases_keep_wh_wf_separate(self):
+        from query_variants import phone_aliases
+        headphone = phone_aliases("Sony WH-1000XM6")
+        self.assertIn("sony 1000xm6", headphone)
+        self.assertIn("1000xm6", headphone)
+        self.assertIn("sony wh-1000xm6", headphone)
+        self.assertNotIn("sony wf-1000xm6", headphone)
+        self.assertEqual(headphone, phone_aliases("Sony 1000XM6"))
+        earbud = phone_aliases("Sony WF-1000XM6")
+        self.assertIn("sony wf-1000xm6", earbud)
+        self.assertNotIn("sony 1000xm6", earbud)
+        self.assertNotIn("sony wh-1000xm6", earbud)
+        # Search expansion does not bypass the final device/accessory filter.
+        for title in ("Ersatz Ohrpolster für Sony WH-1000XM6 Kopfhörer",
+                      "SONY WH-1000XM6 Compatible Case"):
+            self.assertTrue(monitor._is_category_blocked_title(monitor._normalize(title), "headphones"))
+
+    def test_html_queries_do_not_pre_exclude_valid_listings_and_redmagic_spelling(self):
+        redmagic = {"query": "Redmagic 11 Pro", "filters": {"category": "phones"}}
+        self.assertEqual(monitor._build_smart_search_query(redmagic), "Redmagic 11 Pro")
+        aliases = monitor._search_query_variants(redmagic)
+        self.assertIn("redmagic 11 pro", aliases)
+        self.assertIn("red magic 11 pro", aliases)
+        phone = {"query": "iPhone 16 Pro Max", "filters": {"category": "phones"}}
+        q = monitor._build_smart_search_query(phone)
+        self.assertNotIn("-defekt", q)
+        self.assertNotIn("-reparatur", q)
+        self.assertNotIn("-icloud", q)
+        self.assertNotIn("-sperre", q)
+        self.assertEqual("iPhone 16 Pro Max", q)
+        self.assertEqual("iPhone 16 Pro Max -hülle", monitor._build_smart_search_query(
+            {"query": "iPhone 16 Pro Max -hülle", "filters": {"category": "phones"}}))
+        # Retrieval must not drop working stock; local rules still reject parts.
+        self.assertFalse(monitor._is_category_blocked_title(
+            monitor._normalize("iPhone 16 Pro Max 256GB ohne Defekt"), "phones"))
+        self.assertTrue(monitor._is_phone_accessory_title(
+            monitor._normalize("iPhone 16 Pro Max Display Ersatzteil")))
+
+    def test_negated_ersatzteil_preserves_full_phones_not_cases_or_defects(self):
+        keep = "Apple iPhone 16 Pro Max 256GB Kein Ersatzteil, voll funktionsfaehig"
+        case = "Apple iPhone 16 Pro Max 256GB Kein Ersatzteil, nur Case Cover"
+        fault = "Apple iPhone 16 Pro Max 256GB Kein Ersatzteil, Display defekt"
+        self.assertFalse(monitor._is_phone_accessory_title(monitor._normalize(keep)))
+        self.assertTrue(monitor._is_phone_accessory_title(monitor._normalize(case)))
+        # A faulty handset is still a handset; its defect keeps it rejected.
+        self.assertFalse(monitor._is_phone_accessory_title(monitor._normalize(fault)))
+        self.assertTrue(monitor._is_category_blocked_title(monitor._normalize(fault), "phones"))
+        self.assertTrue(monitor._is_phone_accessory_title(
+            monitor._normalize("Ersatzteil iPhone 16 Pro Max 256GB")))
+
+    def test_html_sold_out_notices_only_from_own_listing(self):
+        """A seller's sold-out quantity is unavailable; related items are irrelevant."""
+        cases = [
+            ('<div class="x-quantity__availability">Dieser Artikel ist nicht mehr vorrätig. 3 verkauft</div>', True),
+            ('<div class="x-quantity__availability">This item is out of stock</div>', True),
+            ('<section class="recommended">Dieser Artikel ist nicht mehr vorrätig</section>', False),
+        ]
+        for html, expected in cases:
+            with self.subTest(html=html):
+                details = monitor._parse_item_details_html(
+                    '<h1 class="x-item-title">REDMAGIC 11 Pro 512GB</h1>' + html,
+                    description="Voll funktionsfähiges Smartphone."
+                )
+                unavailable = any(row.get("estimatedAvailabilityStatus") == "UNAVAILABLE"
+                                  for row in details.get("estimatedAvailabilities", []))
+                self.assertEqual(expected, unavailable)
+
+    def test_browser_verified_console_generation_and_cover_bundle(self):
+        query = 'playstation 5 pro'
+        wrong = [
+            'Sony PlayStation 4 Pro Konsole Schwarz Bundle mit 5 Controllern, Spielen..',
+            'PlayStation 5 Digital Edition + 1TB Samsung 980 Pro + DualSense Edge + Headset',
+            'Sony PS5 Pro Konsole Cover & DualSense Controller Wolverine Battle Yellow Ltd Ed',
+        ]
+        for title in wrong:
+            with self.subTest(title=title):
+                self.assertFalse(monitor._has_ps5_pro_console_hint(monitor._normalize(title)))
+        for title in ['Sony PlayStation 5 Pro Konsole 2TB mit Controller',
+                      'Sony Playstation 5 Pro PS5 Pro 2TB CFI-7021 + Controller + OVP + Kabel',
+                      'Playstation Pro Konsole CFI-7121 mit Laufwerk']:
+            self.assertTrue(monitor._has_ps5_pro_console_hint(monitor._normalize(title)))
+        for title,category in [('Sony PS5 Pro Konsole Cover & Controller','consoles'),
+                               ('Asus Laptop Tastatur + Kabel','laptops'),
+                               ('Sony Kopfhörer Ohrpolster + Case','headphones'),
+                               ('Samsung Monitor Netzteil + Kabel','monitors')]:
+            self.assertTrue(monitor._is_category_blocked_title(monitor._normalize(title),category))
+
     def test_vivobook_requires_3050_in_details(self):
         search = {
             "query": "asus vivobook 14x oled",
@@ -65,6 +200,32 @@ class SearchIntentRuleTests(unittest.TestCase):
 
         bad_details = {"title": "ASUS Vivobook Pro 14X OLED", "description": "Ryzen 7 5800H 16 GB RAM OLED"}
         self.assertFalse(monitor._intent_details_match(search, candidate, bad_details))
+
+    def test_sony_wh_wf_hyphenated_aliases_preserve_headphone_family(self):
+        from query_variants import phone_aliases
+        for family in ("wh", "wf"):
+            query = f"Sony {family.upper()}-1000XM6"
+            aliases = phone_aliases(query)
+            self.assertIsNotNone(aliases, query)
+            self.assertIn(f"sony {family}-1000xm6", aliases)
+            self.assertIn(f"sony {family}1000xm6", aliases)
+            self.assertIn(f"sony {family} 1000 xm6", aliases)
+            self.assertEqual(aliases, monitor._search_query_variants({"query": query, "filters": {"category": "headphones"}}))
+            other = "wf" if family == "wh" else "wh"
+            self.assertFalse(any(f"sony {other}" in value for value in aliases))
+
+    def test_rtx_oled_search_variants(self):
+        search = {"query": "4050 oled", "filters": {"category": "laptops"}}
+        self.assertEqual(
+            monitor._search_query_variants(search),
+            [
+                "rtx 4050 oled laptop",
+                "rtx 4050 oled notebook",
+                "laptop 4050 oled",
+                "4050 oled",
+                'rtx 4050 (aero,vivobook,spectre,yoga,xps,legion,proart)',
+            ],
+        )
 
     def test_rtx_oled_laptop_rules(self):
         search = {"query": "4050 oled", "filters": {"category": "laptops", "listing_type": "auction"}}
@@ -125,6 +286,61 @@ class SearchIntentRuleTests(unittest.TestCase):
         cfg = DummyConfig()
         self.assertEqual(len(monitor.filter_results([good], search, cfg, skip_seen=True, is_statistics=True)), 1)
         self.assertEqual(monitor.filter_results([bad], search, cfg, skip_seen=True, is_statistics=True), [])
+
+    def test_5070_ti_ebay_url_is_clean_nkw_sitewide_price_asc(self):
+        """Parentheses + _sacat=179 hid auctions / cheap BIN. Match the live SERP."""
+        search = {
+            "query": "5070 ti (pc, rechner, computer, desktop, gaming pc)",
+            "filters": {"category": "computers", "listing_type": "auction"},
+        }
+        prepared = monitor._prepare_monitor_fetch_search(search)
+        url = monitor._build_url_with_host("ebay.de", prepared)
+        nkw = url.split("_nkw=", 1)[1].split("&", 1)[0]
+        self.assertIn("5070", nkw)
+        self.assertIn("ti", nkw)
+        self.assertIn("pc", nkw)
+        self.assertNotIn("rechner", nkw)
+        self.assertNotIn("(", nkw)
+        self.assertNotIn("_sacat=179", url)
+        self.assertIn("LH_Auction=1", url)
+        self.assertIn("_sop=15", url)
+        auc = item(
+            "Lenovo Gaming PC Legion T5 RTX 5070TI Ultra 9",
+            item_id="auc1",
+            price=1799,
+            auction=True,
+            buy_now=False,
+            time_left="1d 18h",
+        )
+        cheap_bin = item(
+            "Gaming PC (Rtx5070Ti, Ryzen 7 5800x, 32gb DDR4 Ram)",
+            item_id="bin1",
+            price=1450,
+        )
+        cfg = DummyConfig()
+        auc_search = {**search, "filters": {**search["filters"], "listing_type": "auction"}}
+        bin_search = {**search, "filters": {**search["filters"], "listing_type": "buy_now_offer"}}
+        self.assertEqual(
+            [x["item_id"] for x in monitor.filter_results([auc], auc_search, cfg, skip_seen=True, is_statistics=True)],
+            ["auc1"],
+        )
+        self.assertEqual(
+            [x["item_id"] for x in monitor.filter_results([cheap_bin], bin_search, cfg, skip_seen=True, is_statistics=True)],
+            ["bin1"],
+        )
+
+    def test_sony_wh_accessories_are_not_the_headset(self):
+        search = {"query": "Sony WH-1000XM6", "filters": {"category": "all", "listing_type": "buy_now_offer"}}
+        cfg = DummyConfig()
+        junk = [
+            item("EVA Hartschalen Tragetasche für Sony WH-1000XM6", item_id="j1", price=52),
+            item("Leichte Silikonhülle für Sony WH-1000XM6", item_id="j2", price=29),
+            item("Silikon Sweat Cover für Sony WH-1000XM6", item_id="j3", price=27),
+            item("Protein Leder Ohrpolster für Sony WH-1000XM6", item_id="j4", price=28),
+        ]
+        good = item("Sony WH-1000XM6 Wireless Kopfhörer Schwarz", item_id="ok", price=220)
+        kept = monitor.filter_results(junk + [good], search, cfg, skip_seen=True, is_statistics=True)
+        self.assertEqual([x["item_id"] for x in kept], ["ok"])
 
     def test_ps5_pro_cover_and_vr_only_rejected_console_bundle_allowed(self):
         search = {"query": "(playstation 5 pro, ps5 pro)", "filters": {"category": "consoles", "listing_type": "buy_now_offer"}}
@@ -379,6 +595,7 @@ class SearchIntentRuleTests(unittest.TestCase):
         )
         details = {
             "title": "Samsung Galaxy S24 Ultra - 256 GB - Titan Schwarz Graphite",
+            "description": "Samsung S24 Ultra 256 GB, fully functional phone.",
             "price": {"value": "430.0", "currency": "EUR"},
             "htmlShippingCost": {"value": "6.19", "currency": "EUR"},
             "itemLocationText": "Erkner, Deutschland",
@@ -410,11 +627,13 @@ class SearchIntentRuleTests(unittest.TestCase):
         details_by_id = {
             "236905989506": {
                 "title": first_by_card["title"],
+                "description": "Samsung S24 Ultra 256 GB, fully functional phone.",
                 "price": {"value": "450.0", "currency": "EUR"},
                 "htmlShippingCost": {"value": "6.19", "currency": "EUR"},
             },
             "117236309864": {
                 "title": cheaper_after_details["title"],
+                "description": "Samsung S24 Ultra 256 GB, fully functional phone.",
                 "price": {"value": "430.0", "currency": "EUR"},
                 "htmlShippingCost": {"value": "6.19", "currency": "EUR"},
             },
@@ -438,6 +657,7 @@ class SearchIntentRuleTests(unittest.TestCase):
         )
         details = {
             "title": candidate["title"],
+            "description": "Samsung S24 Ultra 256 GB, fully functional phone.",
             "price": {"value": "430.0", "currency": "EUR"},
             "htmlShippingCost": {"value": "242.40", "currency": "EUR"},
             "itemLocationText": "Erkner, Deutschland",
@@ -453,7 +673,7 @@ class SearchIntentRuleTests(unittest.TestCase):
         search = {"query": "samsung s24 ultra", "filters": {"category": "phones", "listing_type": "buy_now_offer"}}
         cheap = item("Samsung Galaxy S24 Ultra 256 GB Grau", item_id="1", price=450, total_price=450)
         far = item("Samsung Galaxy S24 Ultra 1TB", item_id="2", price=900, total_price=900)
-        with patch.object(monitor, "_fetch_item_details", return_value={"title": cheap["title"], "price": {"value": "450", "currency": "EUR"}}) as fetch:
+        with patch.object(monitor, "_fetch_item_details", return_value={"title": cheap["title"], "description": "Samsung S24 Ultra 256 GB, fully functional phone.", "price": {"value": "450", "currency": "EUR"}}) as fetch:
             selected = asyncio.run(monitor._select_cheapest_valid_candidate([cheap, far], search))
         self.assertEqual(selected["item_id"], "1")
         self.assertEqual(fetch.call_count, 1)
@@ -624,7 +844,8 @@ class SearchIntentRuleTests(unittest.TestCase):
         ok, reason = monitor._notify_eligibility(long_auc, search)
         self.assertFalse(ok)
         self.assertEqual(reason, "wait_24h")
-        # Absurd 6€ floor is bait, not a real XM6
+        # A low opening bid does not establish bait. Model, purpose and full
+        # seller description decide whether it is a device; time controls alerts.
         bait_auc = item(
             "Sony WH-1000XM6",
             item_id="1b",
@@ -637,7 +858,7 @@ class SearchIntentRuleTests(unittest.TestCase):
         )
         ok, reason = monitor._notify_eligibility(bait_auc, search)
         self.assertFalse(ok)
-        self.assertEqual(reason, "too_cheap")
+        self.assertEqual(reason, "wait_24h")
 
         # Auktion+ under limit → alertable (green)
         bo = item(
@@ -708,9 +929,14 @@ class SearchIntentRuleTests(unittest.TestCase):
             "query": "Sony WH-1000XM6",
             "filters": {"listing_type": "buy_now_offer", "limit_price": 200, "max_price": 2500},
         }
-        prepared = monitor._prepare_monitor_fetch_search(search)
-        self.assertEqual(prepared["filters"]["sort"], "price_asc")
-        self.assertGreaterEqual(prepared["filters"]["_ipg"], 240)
+        # Page size is deliberately bounded on Actions; the old expectation
+        # silently depended on the developer's environment and failed in CI.
+        for on_actions, expected_page in ((False,240),(True,60)):
+            with patch.object(monitor,"_on_github_actions",return_value=on_actions):
+                prepared = monitor._prepare_monitor_fetch_search(search)
+            self.assertEqual(prepared["filters"]["sort"], "price_asc")
+            self.assertEqual(prepared["filters"]["_ipg"], expected_page)
+            self.assertNotIn("_ipg", search["filters"])
 
     def test_xm6_rejects_implausible_4_euro_floor(self):
         search = {
@@ -741,6 +967,16 @@ class SearchIntentRuleTests(unittest.TestCase):
             [bait, real], search, cfg, skip_seen=True, is_statistics=True
         )
         self.assertEqual([x["item_id"] for x in result], ["real246"])
+
+
+    def test_redmagic_12_and_hyphenated_11_models_match_strictly(self):
+        self.assertTrue(monitor._phone_model_number_matches("RedMagic 11S-Pro 512GB", "Redmagic 11S Pro"))
+        self.assertTrue(monitor._phone_model_number_matches("RedMagic 11-Pro 512GB", "Redmagic 11 Pro"))
+        self.assertTrue(monitor._phone_model_number_matches("Nubia RedMagic 12 512GB", "Redmagic 12"))
+        self.assertTrue(monitor._phone_model_number_matches("Nubia RedMagic 12 Pro 512GB", "Redmagic 12"))
+        self.assertFalse(monitor._phone_model_number_matches("Nubia RedMagic 12 Air 256GB", "Redmagic 12"))
+        self.assertFalse(monitor._phone_model_number_matches("Nubia RedMagic 12S 512GB", "Redmagic 12"))
+        self.assertFalse(monitor._phone_model_number_matches("Nubia RedMagic 11 Pro 512GB", "Redmagic 12"))
 
 
 if __name__ == "__main__":
