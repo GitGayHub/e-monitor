@@ -4,48 +4,64 @@
   "appliedAt": "2026-12-12T18:42:37+00:00",
   "logicVersion": 1794138000,
   "lastSuccessfulRun": "2026-10-16T10:08:38+00:00",
-  "updatedAt": "2026-12-20T06:16:08+00:00",
+  "updatedAt": "2026-12-20T06:22:28+00:00",
   "state": "partial",
   "error": null,
-  "pendingCount": 16,
+  "pendingCount": 13,
   "pendingChecks": [
-    "redmagic_11_pro_auc: search_deferred",
-    "redmagic_12_buy: очередь проверки, переход к следующему товару (3 описаний); очередь продолжится",
-    "sony_wh_1000xm6_buy: search_deferred",
-    "sony_wh_1000xm6_buy: очередь проверки, переход к следующему товару (166 описаний); очередь продолжится",
+    "sony_ult_wear_buy: очередь проверки, переход к следующему товару (107 описаний); очередь продолжится",
+    "redmagic_11s_pro_auc: search_deferred",
+    "lg_ultragear_oled_480hz_auc: search_deferred",
+    "4060_oled_buy: очередь проверки, переход к следующему товару (12 описаний); очередь продолжится",
+    "ps5_pro_buy: очередь проверки, переход к следующему товару (182 описаний); очередь продолжится",
     "iphone_17_pro_max: очередь проверки, переход к следующему товару (79 описаний); очередь продолжится",
-    "4050_oled_auc: search_deferred",
-    "4080_pc_auc: search_deferred",
-    "4080_pc_buy: search_deferred",
-    "4080_pc_buy: очередь проверки, переход к следующему товару (12 описаний); очередь продолжится",
-    "ray_ban_meta_gen_2: search_deferred",
-    "ray_ban_meta_gen_2: очередь проверки, переход к следующему товару (38 описаний); очередь продолжится",
-    "logitech_superlight_2_std_buy: очередь проверки, переход к следующему товару (111 описаний); очередь продолжится",
-    "logitech_superlight_2_std_auc: очередь проверки, переход к следующему товару (2 описаний); очередь продолжится",
-    "redmagic_11_pro_buy: search_deferred",
-    "redmagic_11_pro_buy: проверка не завершена по времени (9 описаний); очередь продолжится",
+    "sony_wh_1000xm6_auc: очередь проверки, переход к следующему товару (4 описаний); очередь продолжится",
+    "pixel_9_pro_xl: search_deferred",
+    "pixel_9_pro_xl: очередь проверки, переход к следующему товару (57 описаний); очередь продолжится",
+    "asus_vivobook_14x_oled_auc: search_deferred",
+    "4050_oled_buy: search_deferred",
+    "4050_oled_buy: проверка не завершена по времени (4 описаний); очередь продолжится",
     "Проверка не завершена по времени; сохранённая очередь продолжится в следующем проходе"
   ],
-  "searchIssueCount": 0,
-  "searchIssues": [],
+  "searchIssueCount": 3,
+  "searchIssues": [
+    {
+      "searchId": "sony_ult_wear_buy",
+      "searchName": "sony ult wear",
+      "code": "details_unavailable",
+      "message": "Не удалось полностью проверить описание или цену"
+    },
+    {
+      "searchId": "ps5_pro_buy",
+      "searchName": "(playstation 5 pro, ps5 pro)",
+      "code": "details_unavailable",
+      "message": "Не удалось полностью проверить описание или цену"
+    },
+    {
+      "searchId": "iphone_17_pro_max",
+      "searchName": "iphone 17 pro max",
+      "code": "details_unavailable",
+      "message": "Не удалось полностью проверить описание или цену"
+    }
+  ],
   "lastPass": {
-    "startedAt": "2026-12-20T06:10:04+00:00",
-    "finishedAt": "2026-12-20T06:16:07+00:00",
+    "startedAt": "2026-12-20T06:16:25+00:00",
+    "finishedAt": "2026-12-20T06:22:27+00:00",
     "searchesAttempted": 13,
-    "searchesSucceeded": 5,
-    "candidatesReceived": 1441,
-    "descriptionsVerified": 16,
+    "searchesSucceeded": 7,
+    "candidatesReceived": 895,
+    "descriptionsVerified": 12,
     "notificationsConfirmed": 0
   },
   "searchCoverage": {
     "activeSearches": 48,
     "attemptedSearches": 48,
-    "within15Minutes": 30,
+    "within15Minutes": 25,
     "neverAttempted": 0,
-    "oldestAttemptAt": "2026-12-20T05:46:20+00:00",
-    "oldestAttemptAgeSeconds": 1788,
+    "oldestAttemptAt": "2026-12-20T05:52:53+00:00",
+    "oldestAttemptAgeSeconds": 1775,
     "successfulSearches": 48,
-    "successfulWithin15Minutes": 15,
+    "successfulWithin15Minutes": 13,
     "withoutRecordedSuccess": 0,
     "withResultsSearches": 43,
     "cleanEmptySearches": 0,
@@ -54,179 +70,179 @@
     "searches": [
       {
         "searchId": "4050_oled_auc",
-        "lastAttemptAgeSeconds": 197,
-        "lastSuccessAgeSeconds": 466195,
-        "lastResultsAgeSeconds": 293026,
+        "lastAttemptAgeSeconds": 577,
+        "lastSuccessAgeSeconds": 466575,
+        "lastResultsAgeSeconds": 293406,
         "lastReceived": 0,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.618
       },
       {
         "searchId": "4050_oled_buy",
-        "lastAttemptAgeSeconds": 788,
-        "lastSuccessAgeSeconds": 788,
-        "lastResultsAgeSeconds": 788,
-        "lastReceived": 5,
-        "lastError": null,
-        "lastDurationSeconds": 32.772
+        "lastAttemptAgeSeconds": 1,
+        "lastSuccessAgeSeconds": 1168,
+        "lastResultsAgeSeconds": 1,
+        "lastReceived": 4,
+        "lastError": "search_deferred",
+        "lastDurationSeconds": 13.165
       },
       {
         "searchId": "4060_oled_auc",
-        "lastAttemptAgeSeconds": 595,
-        "lastSuccessAgeSeconds": 1945685,
-        "lastResultsAgeSeconds": 309268,
+        "lastAttemptAgeSeconds": 975,
+        "lastSuccessAgeSeconds": 1946065,
+        "lastResultsAgeSeconds": 309648,
         "lastReceived": 0,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.477
       },
       {
         "searchId": "4060_oled_buy",
-        "lastAttemptAgeSeconds": 921,
-        "lastSuccessAgeSeconds": 921,
-        "lastResultsAgeSeconds": 921,
+        "lastAttemptAgeSeconds": 232,
+        "lastSuccessAgeSeconds": 232,
+        "lastResultsAgeSeconds": 232,
         "lastReceived": 16,
         "lastError": null,
-        "lastDurationSeconds": 32.518
+        "lastDurationSeconds": 33.229
       },
       {
         "searchId": "4080_pc_auc",
-        "lastAttemptAgeSeconds": 183,
-        "lastSuccessAgeSeconds": 2055891,
-        "lastResultsAgeSeconds": 183,
+        "lastAttemptAgeSeconds": 563,
+        "lastSuccessAgeSeconds": 2056271,
+        "lastResultsAgeSeconds": 563,
         "lastReceived": 53,
         "lastError": "search_deferred",
         "lastDurationSeconds": 13.109
       },
       {
         "searchId": "4080_pc_buy",
-        "lastAttemptAgeSeconds": 147,
-        "lastSuccessAgeSeconds": 3489458,
-        "lastResultsAgeSeconds": 147,
+        "lastAttemptAgeSeconds": 527,
+        "lastSuccessAgeSeconds": 3489838,
+        "lastResultsAgeSeconds": 527,
         "lastReceived": 456,
         "lastError": "search_deferred",
         "lastDurationSeconds": 27.625
       },
       {
         "searchId": "5070_ti_pc_auc",
-        "lastAttemptAgeSeconds": 912,
-        "lastSuccessAgeSeconds": 3490048,
-        "lastResultsAgeSeconds": 3260,
+        "lastAttemptAgeSeconds": 1293,
+        "lastSuccessAgeSeconds": 3490428,
+        "lastResultsAgeSeconds": 3640,
         "lastReceived": 0,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.357
       },
       {
         "searchId": "5070_ti_pc_buy",
-        "lastAttemptAgeSeconds": 879,
-        "lastSuccessAgeSeconds": 3489709,
-        "lastResultsAgeSeconds": 879,
+        "lastAttemptAgeSeconds": 1259,
+        "lastSuccessAgeSeconds": 3490089,
+        "lastResultsAgeSeconds": 1259,
         "lastReceived": 119,
         "lastError": "search_deferred",
         "lastDurationSeconds": 33.283
       },
       {
         "searchId": "asus_vivobook_14x_oled_auc",
-        "lastAttemptAgeSeconds": 683,
-        "lastSuccessAgeSeconds": 459122,
-        "lastResultsAgeSeconds": 1874766,
+        "lastAttemptAgeSeconds": 35,
+        "lastSuccessAgeSeconds": 459502,
+        "lastResultsAgeSeconds": 1875146,
         "lastReceived": 0,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 6.595
+        "lastDurationSeconds": 6.471
       },
       {
         "searchId": "asus_vivobook_14x_oled_buy",
-        "lastAttemptAgeSeconds": 663,
-        "lastSuccessAgeSeconds": 663,
-        "lastResultsAgeSeconds": 663,
+        "lastAttemptAgeSeconds": 16,
+        "lastSuccessAgeSeconds": 16,
+        "lastResultsAgeSeconds": 16,
         "lastReceived": 10,
         "lastError": null,
-        "lastDurationSeconds": 19.657
+        "lastDurationSeconds": 19.683
       },
       {
         "searchId": "iphone_17_pro_max",
-        "lastAttemptAgeSeconds": 221,
-        "lastSuccessAgeSeconds": 221,
-        "lastResultsAgeSeconds": 221,
+        "lastAttemptAgeSeconds": 160,
+        "lastSuccessAgeSeconds": 160,
+        "lastResultsAgeSeconds": 160,
         "lastReceived": 212,
         "lastError": null,
-        "lastDurationSeconds": 27.257
+        "lastDurationSeconds": 26.871
       },
       {
         "searchId": "lg_ultragear_oled_480hz_auc",
-        "lastAttemptAgeSeconds": 1710,
-        "lastSuccessAgeSeconds": 3491845,
-        "lastResultsAgeSeconds": 643590,
+        "lastAttemptAgeSeconds": 265,
+        "lastSuccessAgeSeconds": 3492225,
+        "lastResultsAgeSeconds": 643970,
         "lastReceived": 0,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 6.466
+        "lastDurationSeconds": 6.7
       },
       {
         "searchId": "lg_ultragear_oled_480hz_buy",
-        "lastAttemptAgeSeconds": 714,
-        "lastSuccessAgeSeconds": 714,
-        "lastResultsAgeSeconds": 714,
+        "lastAttemptAgeSeconds": 1094,
+        "lastSuccessAgeSeconds": 1094,
+        "lastResultsAgeSeconds": 1094,
         "lastReceived": 16,
         "lastError": null,
         "lastDurationSeconds": 19.516
       },
       {
         "searchId": "logitech_superlight_2_dex_auc",
-        "lastAttemptAgeSeconds": 1165,
-        "lastSuccessAgeSeconds": 965983,
-        "lastResultsAgeSeconds": 1165,
+        "lastAttemptAgeSeconds": 1545,
+        "lastSuccessAgeSeconds": 966364,
+        "lastResultsAgeSeconds": 1545,
         "lastReceived": 2,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.507
       },
       {
         "searchId": "logitech_superlight_2_dex_buy",
-        "lastAttemptAgeSeconds": 1173,
-        "lastSuccessAgeSeconds": 1173,
-        "lastResultsAgeSeconds": 1173,
+        "lastAttemptAgeSeconds": 1553,
+        "lastSuccessAgeSeconds": 1553,
+        "lastResultsAgeSeconds": 1553,
         "lastReceived": 66,
         "lastError": null,
         "lastDurationSeconds": 13.21
       },
       {
         "searchId": "logitech_superlight_2_std_auc",
-        "lastAttemptAgeSeconds": 19,
-        "lastSuccessAgeSeconds": 19,
-        "lastResultsAgeSeconds": 19,
+        "lastAttemptAgeSeconds": 399,
+        "lastSuccessAgeSeconds": 399,
+        "lastResultsAgeSeconds": 399,
         "lastReceived": 9,
         "lastError": null,
         "lastDurationSeconds": 13.095
       },
       {
         "searchId": "logitech_superlight_2_std_buy",
-        "lastAttemptAgeSeconds": 50,
-        "lastSuccessAgeSeconds": 50,
-        "lastResultsAgeSeconds": 50,
+        "lastAttemptAgeSeconds": 430,
+        "lastSuccessAgeSeconds": 430,
+        "lastResultsAgeSeconds": 430,
         "lastReceived": 242,
         "lastError": null,
         "lastDurationSeconds": 14.265
       },
       {
         "searchId": "logitech_superstrike_auc",
-        "lastAttemptAgeSeconds": 1369,
-        "lastSuccessAgeSeconds": 2055863,
-        "lastResultsAgeSeconds": 1369,
+        "lastAttemptAgeSeconds": 1749,
+        "lastSuccessAgeSeconds": 2056243,
+        "lastResultsAgeSeconds": 1749,
         "lastReceived": 4,
         "lastError": "search_deferred",
         "lastDurationSeconds": 25.889
       },
       {
         "searchId": "logitech_superstrike_buy",
-        "lastAttemptAgeSeconds": 1278,
-        "lastSuccessAgeSeconds": 1278,
-        "lastResultsAgeSeconds": 1278,
+        "lastAttemptAgeSeconds": 1658,
+        "lastSuccessAgeSeconds": 1658,
+        "lastResultsAgeSeconds": 1658,
         "lastReceived": 131,
         "lastError": null,
         "lastDurationSeconds": 33.16
       },
       {
         "searchId": "nubia_z70_ultra_auc",
-        "lastAttemptAgeSeconds": 1087,
-        "lastSuccessAgeSeconds": 3488128,
+        "lastAttemptAgeSeconds": 1467,
+        "lastSuccessAgeSeconds": 3488508,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -234,17 +250,17 @@
       },
       {
         "searchId": "nubia_z70_ultra_buy",
-        "lastAttemptAgeSeconds": 1074,
-        "lastSuccessAgeSeconds": 1074,
-        "lastResultsAgeSeconds": 1074,
+        "lastAttemptAgeSeconds": 1454,
+        "lastSuccessAgeSeconds": 1454,
+        "lastResultsAgeSeconds": 1454,
         "lastReceived": 30,
         "lastError": null,
         "lastDurationSeconds": 13.032
       },
       {
         "searchId": "nubia_z70s_ultra_auc",
-        "lastAttemptAgeSeconds": 1008,
-        "lastSuccessAgeSeconds": 3488948,
+        "lastAttemptAgeSeconds": 1388,
+        "lastSuccessAgeSeconds": 3489329,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -252,35 +268,35 @@
       },
       {
         "searchId": "nubia_z70s_ultra_buy",
-        "lastAttemptAgeSeconds": 823,
-        "lastSuccessAgeSeconds": 823,
-        "lastResultsAgeSeconds": 823,
+        "lastAttemptAgeSeconds": 1203,
+        "lastSuccessAgeSeconds": 1203,
+        "lastResultsAgeSeconds": 1203,
         "lastReceived": 8,
         "lastError": null,
         "lastDurationSeconds": 19.791
       },
       {
         "searchId": "nubia_z80_ultra_auc",
-        "lastAttemptAgeSeconds": 706,
-        "lastSuccessAgeSeconds": 1680847,
-        "lastResultsAgeSeconds": 1680847,
+        "lastAttemptAgeSeconds": 1086,
+        "lastSuccessAgeSeconds": 1681227,
+        "lastResultsAgeSeconds": 1681227,
         "lastReceived": 0,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.404
       },
       {
         "searchId": "nubia_z80_ultra_buy",
-        "lastAttemptAgeSeconds": 692,
-        "lastSuccessAgeSeconds": 692,
-        "lastResultsAgeSeconds": 692,
+        "lastAttemptAgeSeconds": 1072,
+        "lastSuccessAgeSeconds": 1072,
+        "lastResultsAgeSeconds": 1072,
         "lastReceived": 32,
         "lastError": null,
         "lastDurationSeconds": 13.466
       },
       {
         "searchId": "nubia_z80_ultra_leading_auc",
-        "lastAttemptAgeSeconds": 518,
-        "lastSuccessAgeSeconds": 3489722,
+        "lastAttemptAgeSeconds": 898,
+        "lastSuccessAgeSeconds": 3490102,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -288,8 +304,8 @@
       },
       {
         "searchId": "nubia_z80_ultra_leading_buy",
-        "lastAttemptAgeSeconds": 525,
-        "lastSuccessAgeSeconds": 2055881,
+        "lastAttemptAgeSeconds": 905,
+        "lastSuccessAgeSeconds": 2056261,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -297,125 +313,125 @@
       },
       {
         "searchId": "pixel_5_auc",
-        "lastAttemptAgeSeconds": 110,
-        "lastSuccessAgeSeconds": 110,
-        "lastResultsAgeSeconds": 110,
+        "lastAttemptAgeSeconds": 490,
+        "lastSuccessAgeSeconds": 490,
+        "lastResultsAgeSeconds": 490,
         "lastReceived": 28,
         "lastError": null,
         "lastDurationSeconds": 20.145
       },
       {
         "searchId": "pixel_5_buy",
-        "lastAttemptAgeSeconds": 635,
-        "lastSuccessAgeSeconds": 635,
-        "lastResultsAgeSeconds": 635,
+        "lastAttemptAgeSeconds": 1015,
+        "lastSuccessAgeSeconds": 1015,
+        "lastResultsAgeSeconds": 1015,
         "lastReceived": 205,
         "lastError": null,
         "lastDurationSeconds": 20.277
       },
       {
         "searchId": "pixel_9_pro_xl",
-        "lastAttemptAgeSeconds": 426,
-        "lastSuccessAgeSeconds": 101766,
-        "lastResultsAgeSeconds": 426,
+        "lastAttemptAgeSeconds": 66,
+        "lastSuccessAgeSeconds": 102146,
+        "lastResultsAgeSeconds": 66,
         "lastReceived": 130,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 32.954
+        "lastDurationSeconds": 33.77
       },
       {
         "searchId": "ps5_pro_auc",
-        "lastAttemptAgeSeconds": 505,
-        "lastSuccessAgeSeconds": 505,
-        "lastResultsAgeSeconds": 505,
+        "lastAttemptAgeSeconds": 885,
+        "lastSuccessAgeSeconds": 885,
+        "lastResultsAgeSeconds": 885,
         "lastReceived": 70,
         "lastError": null,
         "lastDurationSeconds": 13.392
       },
       {
         "searchId": "ps5_pro_buy",
-        "lastAttemptAgeSeconds": 1633,
-        "lastSuccessAgeSeconds": 1633,
-        "lastResultsAgeSeconds": 1633,
+        "lastAttemptAgeSeconds": 207,
+        "lastSuccessAgeSeconds": 207,
+        "lastResultsAgeSeconds": 207,
         "lastReceived": 201,
         "lastError": null,
-        "lastDurationSeconds": 13.328
+        "lastDurationSeconds": 13.801
       },
       {
         "searchId": "ray_ban_meta_gen_2",
-        "lastAttemptAgeSeconds": 83,
-        "lastSuccessAgeSeconds": 3489777,
-        "lastResultsAgeSeconds": 83,
+        "lastAttemptAgeSeconds": 463,
+        "lastSuccessAgeSeconds": 3490157,
+        "lastResultsAgeSeconds": 463,
         "lastReceived": 48,
         "lastError": "search_deferred",
         "lastDurationSeconds": 26.997
       },
       {
         "searchId": "redmagic_11_pro_auc",
-        "lastAttemptAgeSeconds": 336,
-        "lastSuccessAgeSeconds": 190790,
-        "lastResultsAgeSeconds": 336,
+        "lastAttemptAgeSeconds": 716,
+        "lastSuccessAgeSeconds": 191170,
+        "lastResultsAgeSeconds": 716,
         "lastReceived": 1,
         "lastError": "search_deferred",
         "lastDurationSeconds": 20.278
       },
       {
         "searchId": "redmagic_11_pro_buy",
-        "lastAttemptAgeSeconds": 1,
-        "lastSuccessAgeSeconds": 1810,
-        "lastResultsAgeSeconds": 1,
+        "lastAttemptAgeSeconds": 381,
+        "lastSuccessAgeSeconds": 2190,
+        "lastResultsAgeSeconds": 381,
         "lastReceived": 42,
         "lastError": "search_deferred",
         "lastDurationSeconds": 7.113
       },
       {
         "searchId": "redmagic_11s_pro_auc",
-        "lastAttemptAgeSeconds": 655,
-        "lastSuccessAgeSeconds": 3165828,
-        "lastResultsAgeSeconds": 206628,
+        "lastAttemptAgeSeconds": 299,
+        "lastSuccessAgeSeconds": 3166208,
+        "lastResultsAgeSeconds": 207009,
         "lastReceived": 0,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 6.441
+        "lastDurationSeconds": 6.742
       },
       {
         "searchId": "redmagic_11s_pro_buy",
-        "lastAttemptAgeSeconds": 608,
-        "lastSuccessAgeSeconds": 608,
-        "lastResultsAgeSeconds": 608,
+        "lastAttemptAgeSeconds": 272,
+        "lastSuccessAgeSeconds": 272,
+        "lastResultsAgeSeconds": 272,
         "lastReceived": 13,
         "lastError": null,
-        "lastDurationSeconds": 25.853
+        "lastDurationSeconds": 26.331
       },
       {
         "searchId": "redmagic_12_auc",
-        "lastAttemptAgeSeconds": 1256,
-        "lastSuccessAgeSeconds": 1256,
-        "lastResultsAgeSeconds": 1256,
+        "lastAttemptAgeSeconds": 1636,
+        "lastSuccessAgeSeconds": 1636,
+        "lastResultsAgeSeconds": 1636,
         "lastReceived": 2,
         "lastError": null,
         "lastDurationSeconds": 19.18
       },
       {
         "searchId": "redmagic_12_buy",
-        "lastAttemptAgeSeconds": 304,
-        "lastSuccessAgeSeconds": 304,
-        "lastResultsAgeSeconds": 304,
+        "lastAttemptAgeSeconds": 684,
+        "lastSuccessAgeSeconds": 684,
+        "lastResultsAgeSeconds": 684,
         "lastReceived": 70,
         "lastError": null,
         "lastDurationSeconds": 20.279
       },
       {
         "searchId": "samsung_galaxy_s25_edge",
-        "lastAttemptAgeSeconds": 562,
-        "lastSuccessAgeSeconds": 3490526,
-        "lastResultsAgeSeconds": 562,
+        "lastAttemptAgeSeconds": 942,
+        "lastSuccessAgeSeconds": 3490906,
+        "lastResultsAgeSeconds": 942,
         "lastReceived": 119,
         "lastError": "search_deferred",
         "lastDurationSeconds": 33.038
       },
       {
         "searchId": "samsung_odyssey_oled_g6_500hz_auc",
-        "lastAttemptAgeSeconds": 1250,
-        "lastSuccessAgeSeconds": 3489152,
+        "lastAttemptAgeSeconds": 1630,
+        "lastSuccessAgeSeconds": 3489532,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -423,63 +439,63 @@
       },
       {
         "searchId": "samsung_odyssey_oled_g6_500hz_buy",
-        "lastAttemptAgeSeconds": 1230,
-        "lastSuccessAgeSeconds": 1230,
-        "lastResultsAgeSeconds": 1230,
+        "lastAttemptAgeSeconds": 1610,
+        "lastSuccessAgeSeconds": 1610,
+        "lastResultsAgeSeconds": 1610,
         "lastReceived": 15,
         "lastError": null,
         "lastDurationSeconds": 19.446
       },
       {
         "searchId": "samsung_s24_ultra_auc",
-        "lastAttemptAgeSeconds": 462,
-        "lastSuccessAgeSeconds": 462,
-        "lastResultsAgeSeconds": 462,
+        "lastAttemptAgeSeconds": 842,
+        "lastSuccessAgeSeconds": 842,
+        "lastResultsAgeSeconds": 842,
         "lastReceived": 34,
         "lastError": null,
         "lastDurationSeconds": 26.391
       },
       {
         "searchId": "samsung_s24_ultra_buy",
-        "lastAttemptAgeSeconds": 847,
-        "lastSuccessAgeSeconds": 847,
-        "lastResultsAgeSeconds": 847,
+        "lastAttemptAgeSeconds": 1228,
+        "lastSuccessAgeSeconds": 1228,
+        "lastResultsAgeSeconds": 1228,
         "lastReceived": 206,
         "lastError": null,
         "lastDurationSeconds": 29.426
       },
       {
         "searchId": "sony_ult_wear_auc",
-        "lastAttemptAgeSeconds": 1096,
-        "lastSuccessAgeSeconds": 3489008,
-        "lastResultsAgeSeconds": 1096,
+        "lastAttemptAgeSeconds": 1476,
+        "lastSuccessAgeSeconds": 3489388,
+        "lastResultsAgeSeconds": 1476,
         "lastReceived": 2,
         "lastError": "search_deferred",
         "lastDurationSeconds": 12.926
       },
       {
         "searchId": "sony_ult_wear_buy",
-        "lastAttemptAgeSeconds": 1755,
-        "lastSuccessAgeSeconds": 1755,
-        "lastResultsAgeSeconds": 1755,
+        "lastAttemptAgeSeconds": 322,
+        "lastSuccessAgeSeconds": 322,
+        "lastResultsAgeSeconds": 322,
         "lastReceived": 299,
         "lastError": null,
-        "lastDurationSeconds": 33.071
+        "lastDurationSeconds": 33.459
       },
       {
         "searchId": "sony_wh_1000xm6_auc",
-        "lastAttemptAgeSeconds": 1542,
-        "lastSuccessAgeSeconds": 1542,
-        "lastResultsAgeSeconds": 1542,
+        "lastAttemptAgeSeconds": 110,
+        "lastSuccessAgeSeconds": 110,
+        "lastResultsAgeSeconds": 110,
         "lastReceived": 10,
         "lastError": null,
-        "lastDurationSeconds": 32.844
+        "lastDurationSeconds": 32.806
       },
       {
         "searchId": "sony_wh_1000xm6_buy",
-        "lastAttemptAgeSeconds": 258,
-        "lastSuccessAgeSeconds": 2065,
-        "lastResultsAgeSeconds": 258,
+        "lastAttemptAgeSeconds": 638,
+        "lastSuccessAgeSeconds": 2445,
+        "lastResultsAgeSeconds": 638,
         "lastReceived": 280,
         "lastError": "search_deferred",
         "lastDurationSeconds": 28.03
@@ -492,56 +508,56 @@
   "activeSearches": 48,
   "configFingerprint": "cee9fc00159f9cb93fcf5d2609a7ff34a603d137109b7af91fafb6c78b61cfc3",
   "schedule": {
-    "searchesPerMinute": 1.98,
+    "searchesPerMinute": 1.99,
     "passMinutes": 6.5,
     "priorityMaxWeight": 8.0,
     "intervalsMinutes": {
-      "redmagic_12_buy": 44.9,
-      "redmagic_12_auc": 44.9,
+      "redmagic_12_buy": 44.8,
+      "redmagic_12_auc": 44.8,
       "pixel_9_pro_xl": 10.4,
       "ray_ban_meta_gen_2": 8.5,
       "samsung_galaxy_s25_edge": 23.8,
       "iphone_17_pro_max": 6.6,
-      "samsung_odyssey_oled_g6_500hz_buy": 46.8,
-      "samsung_odyssey_oled_g6_500hz_auc": 46.8,
-      "sony_ult_wear_buy": 52.6,
-      "sony_ult_wear_auc": 52.6,
-      "samsung_s24_ultra_buy": 50.7,
-      "samsung_s24_ultra_auc": 50.7,
-      "sony_wh_1000xm6_buy": 48.7,
-      "sony_wh_1000xm6_auc": 48.7,
-      "redmagic_11_pro_buy": 44.9,
-      "redmagic_11_pro_auc": 44.9,
+      "samsung_odyssey_oled_g6_500hz_buy": 46.7,
+      "samsung_odyssey_oled_g6_500hz_auc": 46.7,
+      "sony_ult_wear_buy": 52.4,
+      "sony_ult_wear_auc": 52.4,
+      "samsung_s24_ultra_buy": 50.5,
+      "samsung_s24_ultra_auc": 50.5,
+      "sony_wh_1000xm6_buy": 48.6,
+      "sony_wh_1000xm6_auc": 48.6,
+      "redmagic_11_pro_buy": 44.8,
+      "redmagic_11_pro_auc": 44.8,
       "redmagic_11s_pro_buy": 12.3,
       "redmagic_11s_pro_auc": 12.3,
-      "nubia_z80_ultra_buy": 33.4,
-      "nubia_z80_ultra_auc": 33.4,
-      "nubia_z80_ultra_leading_buy": 41.1,
-      "nubia_z80_ultra_leading_auc": 41.1,
-      "nubia_z70_ultra_buy": 37.2,
-      "nubia_z70_ultra_auc": 37.2,
-      "nubia_z70s_ultra_buy": 39.2,
-      "nubia_z70s_ultra_auc": 39.2,
-      "pixel_5_buy": 29.6,
-      "pixel_5_auc": 29.6,
-      "logitech_superstrike_buy": 35.3,
-      "logitech_superstrike_auc": 35.3,
+      "nubia_z80_ultra_buy": 33.3,
+      "nubia_z80_ultra_auc": 33.3,
+      "nubia_z80_ultra_leading_buy": 41.0,
+      "nubia_z80_ultra_leading_auc": 41.0,
+      "nubia_z70_ultra_buy": 37.1,
+      "nubia_z70_ultra_auc": 37.1,
+      "nubia_z70s_ultra_buy": 39.1,
+      "nubia_z70s_ultra_auc": 39.1,
+      "pixel_5_buy": 29.5,
+      "pixel_5_auc": 29.5,
+      "logitech_superstrike_buy": 35.2,
+      "logitech_superstrike_auc": 35.2,
       "logitech_superlight_2_std_buy": 25.7,
       "logitech_superlight_2_std_auc": 25.7,
-      "logitech_superlight_2_dex_buy": 27.7,
-      "logitech_superlight_2_dex_auc": 27.7,
-      "ps5_pro_buy": 43.0,
-      "ps5_pro_auc": 43.0,
-      "lg_ultragear_oled_480hz_buy": 31.5,
-      "lg_ultragear_oled_480hz_auc": 31.5,
-      "4080_pc_buy": 20.0,
-      "4080_pc_auc": 20.0,
-      "4050_oled_buy": 16.2,
-      "4050_oled_auc": 16.2,
-      "4060_oled_buy": 18.1,
-      "4060_oled_auc": 18.1,
-      "5070_ti_pc_buy": 21.9,
-      "5070_ti_pc_auc": 21.9,
+      "logitech_superlight_2_dex_buy": 27.6,
+      "logitech_superlight_2_dex_auc": 27.6,
+      "ps5_pro_buy": 42.9,
+      "ps5_pro_auc": 42.9,
+      "lg_ultragear_oled_480hz_buy": 31.4,
+      "lg_ultragear_oled_480hz_auc": 31.4,
+      "4080_pc_buy": 19.9,
+      "4080_pc_auc": 19.9,
+      "4050_oled_buy": 16.1,
+      "4050_oled_auc": 16.1,
+      "4060_oled_buy": 18.0,
+      "4060_oled_auc": 18.0,
+      "5070_ti_pc_buy": 21.8,
+      "5070_ti_pc_auc": 21.8,
       "asus_vivobook_14x_oled_buy": 14.2,
       "asus_vivobook_14x_oled_auc": 14.2
     }
@@ -550,14 +566,14 @@
     {
       "label": "Ключ 1",
       "clientId": "…ae16",
-      "used24h": 4090,
+      "used24h": 4140,
       "limit": 5000,
-      "percent": 82,
+      "percent": 83,
       "paused": false,
       "usageSource": "ebay_analytics",
-      "usageUpdatedAt": "2026-12-20T05:57:05+00:00",
+      "usageUpdatedAt": "2026-12-20T06:16:31+00:00",
       "usageError": null,
-      "remaining": 910,
+      "remaining": 860,
       "quotaResetAt": "2026-12-20T08:00:00+00:00",
       "windowSeconds": 86400
     },
@@ -600,7 +616,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": null,
       "count": 4,
       "excluded": 0,
@@ -1553,7 +1569,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 625.0,
       "count": 59,
       "excluded": 0,
@@ -1748,6 +1764,13 @@
           "excluded": 0,
           "items": [
             {
+              "itemId": "407178886013",
+              "title": "Google Pixel 9 Pro XL 128GB Hazel 6,8 Zoll 5G ohne Simlock USB-PD",
+              "price": 706.19,
+              "observedAt": "2026-12-20T06:21:25+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "820350945428",
               "title": "Google Pixel 9 Pro XL 128GB Porcelain Weiß 5G Android Smartphone Handy",
               "price": 599.0,
@@ -1759,13 +1782,6 @@
               "title": "Google Pixel 9 Pro XL 256 GB Rose Quartz – Ohne OVP",
               "price": 503.0,
               "observedAt": "2026-12-20T05:40:48+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "960088460453",
-              "title": "Google Pixel 9 Pro XL 256 GB Obsidian Dual SIM Smartphone Handy Mobiltelefon",
-              "price": 743.2,
-              "observedAt": "2026-12-20T05:32:38+00:00",
               "condition": "used"
             }
           ],
@@ -1877,6 +1893,13 @@
           "excluded": 9,
           "items": [
             {
+              "itemId": "407178886013",
+              "title": "Google Pixel 9 Pro XL 128GB Hazel 6,8 Zoll 5G ohne Simlock USB-PD",
+              "price": 706.19,
+              "observedAt": "2026-12-20T06:21:25+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "820350945428",
               "title": "Google Pixel 9 Pro XL 128GB Porcelain Weiß 5G Android Smartphone Handy",
               "price": 599.0,
@@ -1888,13 +1911,6 @@
               "title": "Google Pixel 9 Pro XL 256 GB Rose Quartz – Ohne OVP",
               "price": 503.0,
               "observedAt": "2026-12-20T05:40:48+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "960088460453",
-              "title": "Google Pixel 9 Pro XL 256 GB Obsidian Dual SIM Smartphone Handy Mobiltelefon",
-              "price": 743.2,
-              "observedAt": "2026-12-20T05:32:38+00:00",
               "condition": "used"
             }
           ],
@@ -2270,6 +2286,13 @@
           "conditionExcludedOther": 40,
           "items": [
             {
+              "itemId": "407178886013",
+              "title": "Google Pixel 9 Pro XL 128GB Hazel 6,8 Zoll 5G ohne Simlock USB-PD",
+              "price": 706.19,
+              "observedAt": "2026-12-20T06:21:25+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "820350945428",
               "title": "Google Pixel 9 Pro XL 128GB Porcelain Weiß 5G Android Smartphone Handy",
               "price": 599.0,
@@ -2281,13 +2304,6 @@
               "title": "Google Pixel 9 Pro XL 128 GB 16 GB RAM 5G Smartphone 6,73 Zoll Dual SIM beige",
               "price": 634.5,
               "observedAt": "2026-12-20T05:14:57+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "365363403031",
-              "title": "google pixel 9 pro xl 256gb",
-              "price": 924.8,
-              "observedAt": "2026-12-20T03:39:19+00:00",
               "condition": "new"
             }
           ],
@@ -2401,6 +2417,13 @@
           "conditionExcludedOther": 83,
           "items": [
             {
+              "itemId": "407178886013",
+              "title": "Google Pixel 9 Pro XL 128GB Hazel 6,8 Zoll 5G ohne Simlock USB-PD",
+              "price": 706.19,
+              "observedAt": "2026-12-20T06:21:25+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "820350945428",
               "title": "Google Pixel 9 Pro XL 128GB Porcelain Weiß 5G Android Smartphone Handy",
               "price": 599.0,
@@ -2412,13 +2435,6 @@
               "title": "Google Pixel 9 Pro XL 128 GB 16 GB RAM 5G Smartphone 6,73 Zoll Dual SIM beige",
               "price": 634.5,
               "observedAt": "2026-12-20T05:14:57+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "365363403031",
-              "title": "google pixel 9 pro xl 256gb",
-              "price": 924.8,
-              "observedAt": "2026-12-20T03:39:19+00:00",
               "condition": "new"
             }
           ],
@@ -2534,9 +2550,9 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
-      "median": 294.9,
-      "count": 23,
+      "generatedAt": "2026-12-20T06:22:27+00:00",
+      "median": 290.54499999999996,
+      "count": 22,
       "excluded": 2,
       "points": [
         {
@@ -2715,8 +2731,8 @@
         },
         {
           "day": "2026-12-20",
-          "median": 294.9,
-          "count": 23,
+          "median": 290.54499999999996,
+          "count": 22,
           "excluded": 2
         }
       ],
@@ -2724,8 +2740,8 @@
       "minimum": 5,
       "conditionViews": {
         "all7": {
-          "median": 294.9,
-          "count": 23,
+          "median": 290.54499999999996,
+          "count": 22,
           "excluded": 2,
           "items": [
             {
@@ -2844,8 +2860,8 @@
             },
             {
               "day": "2026-12-20",
-              "median": 294.9,
-              "count": 23,
+              "median": 290.54499999999996,
+              "count": 22,
               "excluded": 2
             }
           ],
@@ -2986,7 +3002,7 @@
           "count": 8,
           "excluded": 2,
           "conditionExcludedUnknown": 3,
-          "conditionExcludedOther": 12,
+          "conditionExcludedOther": 11,
           "items": [
             {
               "itemId": "227666243188",
@@ -3244,8 +3260,8 @@
           "minimum": 5
         },
         "new7": {
-          "median": 296.01,
-          "count": 11,
+          "median": 288.76,
+          "count": 10,
           "excluded": 1,
           "conditionExcludedUnknown": 3,
           "conditionExcludedOther": 10,
@@ -3366,8 +3382,8 @@
             },
             {
               "day": "2026-12-20",
-              "median": 296.01,
-              "count": 11,
+              "median": 288.76,
+              "count": 10,
               "excluded": 1
             }
           ],
@@ -3515,7 +3531,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 1053.15,
       "count": 102,
       "excluded": 0,
@@ -4496,7 +4512,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 1053.095,
       "count": 108,
       "excluded": 2,
@@ -5478,7 +5494,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 776.02,
       "count": 19,
       "excluded": 1,
@@ -6424,7 +6440,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 117.47,
       "count": 31,
       "excluded": 2,
@@ -7406,7 +7422,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 541.395,
       "count": 98,
       "excluded": 3,
@@ -8388,7 +8404,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 323.98,
       "count": 104,
       "excluded": 3,
@@ -9370,7 +9386,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 964.2950000000001,
       "count": 6,
       "excluded": 0,
@@ -10338,7 +10354,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": null,
       "count": 1,
       "excluded": 0,
@@ -11249,7 +11265,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": null,
       "count": 2,
       "excluded": 0,
@@ -12195,7 +12211,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": null,
       "count": 0,
       "excluded": 0,
@@ -13045,7 +13061,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": null,
       "count": 4,
       "excluded": 0,
@@ -14013,7 +14029,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": null,
       "count": 3,
       "excluded": 0,
@@ -14967,7 +14983,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": null,
       "count": 0,
       "excluded": 0,
@@ -15861,7 +15877,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 168.775,
       "count": 116,
       "excluded": 6,
@@ -16843,7 +16859,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 89.99,
       "count": 123,
       "excluded": 24,
@@ -17163,7 +17179,7 @@
         },
         "all30": {
           "median": 98.99,
-          "count": 277,
+          "count": 275,
           "excluded": 8,
           "items": [
             {
@@ -17283,7 +17299,7 @@
             {
               "day": "2026-12-20",
               "median": 98.99,
-              "count": 277,
+              "count": 275,
               "excluded": 8
             }
           ],
@@ -17422,11 +17438,11 @@
           "minimum": 5
         },
         "used30": {
-          "median": 81.09,
-          "count": 84,
+          "median": 80.99,
+          "count": 83,
           "excluded": 0,
           "conditionExcludedUnknown": 5,
-          "conditionExcludedOther": 196,
+          "conditionExcludedOther": 195,
           "items": [
             {
               "itemId": "138000736306",
@@ -17544,8 +17560,8 @@
             },
             {
               "day": "2026-12-20",
-              "median": 81.09,
-              "count": 84,
+              "median": 80.99,
+              "count": 83,
               "excluded": 0
             }
           ],
@@ -17684,11 +17700,11 @@
           "minimum": 5
         },
         "new30": {
-          "median": 124.36500000000001,
-          "count": 196,
+          "median": 124.43,
+          "count": 195,
           "excluded": 0,
           "conditionExcludedUnknown": 5,
-          "conditionExcludedOther": 84,
+          "conditionExcludedOther": 83,
           "items": [
             {
               "itemId": "287797251750",
@@ -17806,8 +17822,8 @@
             },
             {
               "day": "2026-12-20",
-              "median": 124.36500000000001,
-              "count": 196,
+              "median": 124.43,
+              "count": 195,
               "excluded": 0
             }
           ],
@@ -17825,7 +17841,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 145.99,
       "count": 53,
       "excluded": 0,
@@ -18807,9 +18823,9 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 1325.0,
-      "count": 222,
+      "count": 223,
       "excluded": 8,
       "points": [
         {
@@ -18989,7 +19005,7 @@
         {
           "day": "2026-12-20",
           "median": 1325.0,
-          "count": 222,
+          "count": 223,
           "excluded": 8
         }
       ],
@@ -18998,9 +19014,16 @@
       "conditionViews": {
         "all7": {
           "median": 1325.0,
-          "count": 222,
+          "count": 223,
           "excluded": 8,
           "items": [
+            {
+              "itemId": "227669874021",
+              "title": "Sony Playstation 5 PS5 Pro Konsole mit Controller, Loader, Stand TOP in OVP",
+              "price": 1147.98,
+              "observedAt": "2026-12-20T06:19:20+00:00",
+              "condition": "used"
+            },
             {
               "itemId": "147736402599",
               "title": "Sony PlayStation 5 Pro 2TB Konsole mit DualSense & OVP",
@@ -19013,13 +19036,6 @@
               "title": "Sony PlayStation 5 Pro Konsole 2 TB Weiß/Schwarz 4K HDMI mit Controller",
               "price": 1369.49,
               "observedAt": "2026-12-20T05:48:57+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "168938029730",
-              "title": "Sony PlayStation 5 Pro 2TB + Disc Laufwerk + 5 Games, Top-Zustand!",
-              "price": 1249.0,
-              "observedAt": "2026-12-20T05:18:57+00:00",
               "condition": "used"
             }
           ],
@@ -19118,7 +19134,7 @@
             {
               "day": "2026-12-20",
               "median": 1325.0,
-              "count": 222,
+              "count": 223,
               "excluded": 8
             }
           ],
@@ -19127,9 +19143,16 @@
         },
         "all30": {
           "median": 1409.49,
-          "count": 889,
+          "count": 890,
           "excluded": 20,
           "items": [
+            {
+              "itemId": "227669874021",
+              "title": "Sony Playstation 5 PS5 Pro Konsole mit Controller, Loader, Stand TOP in OVP",
+              "price": 1147.98,
+              "observedAt": "2026-12-20T06:19:20+00:00",
+              "condition": "used"
+            },
             {
               "itemId": "147736402599",
               "title": "Sony PlayStation 5 Pro 2TB Konsole mit DualSense & OVP",
@@ -19142,13 +19165,6 @@
               "title": "Sony PlayStation 5 Pro Konsole 2 TB Weiß/Schwarz 4K HDMI mit Controller",
               "price": 1369.49,
               "observedAt": "2026-12-20T05:48:57+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "168938029730",
-              "title": "Sony PlayStation 5 Pro 2TB + Disc Laufwerk + 5 Games, Top-Zustand!",
-              "price": 1249.0,
-              "observedAt": "2026-12-20T05:18:57+00:00",
               "condition": "used"
             }
           ],
@@ -19247,7 +19263,7 @@
             {
               "day": "2026-12-20",
               "median": 1409.49,
-              "count": 889,
+              "count": 890,
               "excluded": 20
             }
           ],
@@ -19256,11 +19272,18 @@
         },
         "used7": {
           "median": 1260.49,
-          "count": 143,
+          "count": 144,
           "excluded": 5,
           "conditionExcludedUnknown": 4,
           "conditionExcludedOther": 78,
           "items": [
+            {
+              "itemId": "227669874021",
+              "title": "Sony Playstation 5 PS5 Pro Konsole mit Controller, Loader, Stand TOP in OVP",
+              "price": 1147.98,
+              "observedAt": "2026-12-20T06:19:20+00:00",
+              "condition": "used"
+            },
             {
               "itemId": "147736402599",
               "title": "Sony PlayStation 5 Pro 2TB Konsole mit DualSense & OVP",
@@ -19273,13 +19296,6 @@
               "title": "Sony PlayStation 5 Pro Konsole 2 TB Weiß/Schwarz 4K HDMI mit Controller",
               "price": 1369.49,
               "observedAt": "2026-12-20T05:48:57+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "168938029730",
-              "title": "Sony PlayStation 5 Pro 2TB + Disc Laufwerk + 5 Games, Top-Zustand!",
-              "price": 1249.0,
-              "observedAt": "2026-12-20T05:18:57+00:00",
               "condition": "used"
             }
           ],
@@ -19378,7 +19394,7 @@
             {
               "day": "2026-12-20",
               "median": 1260.49,
-              "count": 143,
+              "count": 144,
               "excluded": 5
             }
           ],
@@ -19386,12 +19402,19 @@
           "minimum": 5
         },
         "used30": {
-          "median": 1316.935,
-          "count": 462,
+          "median": 1316.49,
+          "count": 463,
           "excluded": 18,
           "conditionExcludedUnknown": 6,
           "conditionExcludedOther": 423,
           "items": [
+            {
+              "itemId": "227669874021",
+              "title": "Sony Playstation 5 PS5 Pro Konsole mit Controller, Loader, Stand TOP in OVP",
+              "price": 1147.98,
+              "observedAt": "2026-12-20T06:19:20+00:00",
+              "condition": "used"
+            },
             {
               "itemId": "147736402599",
               "title": "Sony PlayStation 5 Pro 2TB Konsole mit DualSense & OVP",
@@ -19404,13 +19427,6 @@
               "title": "Sony PlayStation 5 Pro Konsole 2 TB Weiß/Schwarz 4K HDMI mit Controller",
               "price": 1369.49,
               "observedAt": "2026-12-20T05:48:57+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "168938029730",
-              "title": "Sony PlayStation 5 Pro 2TB + Disc Laufwerk + 5 Games, Top-Zustand!",
-              "price": 1249.0,
-              "observedAt": "2026-12-20T05:18:57+00:00",
               "condition": "used"
             }
           ],
@@ -19508,8 +19524,8 @@
             },
             {
               "day": "2026-12-20",
-              "median": 1316.935,
-              "count": 462,
+              "median": 1316.49,
+              "count": 463,
               "excluded": 18
             }
           ],
@@ -19521,7 +19537,7 @@
           "count": 74,
           "excluded": 4,
           "conditionExcludedUnknown": 4,
-          "conditionExcludedOther": 148,
+          "conditionExcludedOther": 149,
           "items": [
             {
               "itemId": "880178546092",
@@ -19652,7 +19668,7 @@
           "count": 418,
           "excluded": 5,
           "conditionExcludedUnknown": 6,
-          "conditionExcludedOther": 480,
+          "conditionExcludedOther": 481,
           "items": [
             {
               "itemId": "880178546092",
@@ -19789,7 +19805,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 776.425,
       "count": 16,
       "excluded": 0,
@@ -20771,7 +20787,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 2416.97,
       "count": 8,
       "excluded": 0,
@@ -21753,7 +21769,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 1264.5,
       "count": 8,
       "excluded": 0,
@@ -22714,7 +22730,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 1599.0,
       "count": 7,
       "excluded": 0,
@@ -23668,7 +23684,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": 2465.01,
       "count": 16,
       "excluded": 0,
@@ -24650,7 +24666,7 @@
       "settingsRevision": "4b3a99e0-0572-4962-b297-155b1cf289c1",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2026-12-20T06:16:07+00:00",
+      "generatedAt": "2026-12-20T06:22:27+00:00",
       "median": null,
       "count": 1,
       "excluded": 0,
@@ -24848,7 +24864,7 @@
               "itemId": "920194870086",
               "title": "ASUS VivoBook Pro 14X OLED 14\" RTX3050Ryzen 9 5900HX 16GB 0,5TB SSD Win11 M7400Q",
               "price": 760.0,
-              "observedAt": "2026-12-20T06:05:05+00:00",
+              "observedAt": "2026-12-20T06:22:13+00:00",
               "condition": "used"
             }
           ],
@@ -24963,7 +24979,7 @@
               "itemId": "920194870086",
               "title": "ASUS VivoBook Pro 14X OLED 14\" RTX3050Ryzen 9 5900HX 16GB 0,5TB SSD Win11 M7400Q",
               "price": 760.0,
-              "observedAt": "2026-12-20T06:05:05+00:00",
+              "observedAt": "2026-12-20T06:22:13+00:00",
               "condition": "used"
             }
           ],
@@ -25080,7 +25096,7 @@
               "itemId": "920194870086",
               "title": "ASUS VivoBook Pro 14X OLED 14\" RTX3050Ryzen 9 5900HX 16GB 0,5TB SSD Win11 M7400Q",
               "price": 760.0,
-              "observedAt": "2026-12-20T06:05:05+00:00",
+              "observedAt": "2026-12-20T06:22:13+00:00",
               "condition": "used"
             }
           ],
@@ -25197,7 +25213,7 @@
               "itemId": "920194870086",
               "title": "ASUS VivoBook Pro 14X OLED 14\" RTX3050Ryzen 9 5900HX 16GB 0,5TB SSD Win11 M7400Q",
               "price": 760.0,
-              "observedAt": "2026-12-20T06:05:05+00:00",
+              "observedAt": "2026-12-20T06:22:13+00:00",
               "condition": "used"
             }
           ],
