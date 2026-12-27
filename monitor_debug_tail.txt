@@ -1,240 +1,240 @@
-2026-12-27 09:42:06,261 - 4060_oled_buy: live alias task 4/5 format=buy_now_offer query=4060 oled
-2026-12-27 09:42:06,261 - Fetching: 4060 oled
-2026-12-27 09:42:06,261 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:42:06,804 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:42:07,544 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:42:12,941 -   4060 oled -> 4 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:42:12,965 - 4060_oled_buy: live alias task 5/5 format=buy_now_offer query=rtx 4060 (aero,vivobook,spectre,yoga,xps,legion,proart)
-2026-12-27 09:42:12,965 - Fetching: 4060 oled
-2026-12-27 09:42:12,965 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:42:13,523 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:42:14,066 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:42:19,449 -   4060 oled -> 17 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:42:19,559 - Live validation queue search=4060_oled_buy candidates=17 omitted=0 rows=[{"id":"147725049765","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"257624149520","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"357699922805","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147738181922","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147732670023","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"377737808752","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801001889363","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336902683484","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128183479673","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"178518423864","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407108230772","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147302601298","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"389915361206","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"405313424223","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"356028004471","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"404844117829","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147738256141","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
-2026-12-27 09:42:19,559 - Live validation fairness search=4060_oled_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=17 oldest_priority_wait_seconds=None
-2026-12-27 09:42:19,600 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:42:19,600 - Scraping item page details for item 147725049765 via HTML
-2026-12-27 09:42:20,560 - _fetch_item_details_html: HTTP 403 for item 147725049765
-2026-12-27 09:42:27,125 - HTML browser details unavailable for 147725049765: TimeoutError stage=description_iframe_missing elapsed=6.564s
-2026-12-27 09:42:27,590 - Live validation result search=4060_oled_buy item=147725049765 status=verified deadline_expired=False
-2026-12-27 09:42:27,639 - Scraping item page details for item 257624149520 via HTML
-2026-12-27 09:42:29,518 - DESCRIPTION_SOURCE_GUARD outcome=seller_description_missing
-2026-12-27 09:42:36,104 - HTML browser details unavailable for 257624149520: TimeoutError stage=description_iframe_missing elapsed=6.586s
-2026-12-27 09:42:36,638 - Live validation result search=4060_oled_buy item=257624149520 status=rejected deadline_expired=False
-2026-12-27 09:42:36,648 - Live validation deferred search=4060_oled_buy reason=fair_slice priority_deferred=0
-2026-12-27 09:42:36,847 -   4060 oled: 19 results, 1 verified in fair live slice
-2026-12-27 09:42:37,037 - Normal search dispatch id=ps5_pro_auc priority=21 remaining=42
-2026-12-27 09:42:37,043 - Checking (playstation 5 pro, ps5 pro) through primary HTML
-2026-12-27 09:42:37,090 - ps5_pro_auc: live alias task 2/2 format=auction query=ps5 pro
-2026-12-27 09:42:37,090 - Fetching: (playstation 5 pro, ps5 pro)
-2026-12-27 09:42:37,489 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:42:38,047 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:42:43,758 -   (playstation 5 pro, ps5 pro) -> 53 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:42:43,822 - ps5_pro_auc: live alias task 1/2 format=auction query=playstation 5 pro
-2026-12-27 09:42:43,822 - Fetching: (playstation 5 pro, ps5 pro)
-2026-12-27 09:42:43,822 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:42:44,329 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:42:44,837 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:42:50,420 -   (playstation 5 pro, ps5 pro) -> 54 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:42:50,812 - Live validation queue search=ps5_pro_auc candidates=45 omitted=0 rows=[{"id":"920283032833","ready":true,"gate":"notify","minutes":3294,"tier":2,"source":"api"},{"id":"840253623783","ready":false,"gate":"over_limit","minutes":10077,"tier":3,"source":"api"},{"id":"920289612373","ready":false,"gate":"over_limit","minutes":536,"tier":3,"source":"api"},{"id":"198889742187","ready":false,"gate":"over_limit","minutes":445,"tier":3,"source":"api"},{"id":"327524611076","ready":false,"gate":"over_limit","minutes":6088,"tier":3,"source":"api"},{"id":"206793725481","ready":false,"gate":"over_limit","minutes":10010,"tier":3,"source":"api"},{"id":"900192114688","ready":false,"gate":"over_limit","minutes":4602,"tier":3,"source":"api"},{"id":"366900566236","ready":false,"gate":"over_limit","minutes":1522,"tier":3,"source":"api"},{"id":"377764461274","ready":false,"gate":"over_limit","minutes":1983,"tier":3,"source":"api"},{"id":"138020646631","ready":false,"gate":"wait_24h","minutes":7728,"tier":3,"source":"api"},{"id":"237266691712","ready":false,"gate":"wait_24h","minutes":7383,"tier":3,"source":"api"},{"id":"820523928351","ready":false,"gate":"over_limit","minutes":1559,"tier":3,"source":"api"},{"id":"820509738754","ready":false,"gate":"over_limit","minutes":6298,"tier":3,"source":"api"},{"id":"801068808654","ready":false,"gate":"over_limit","minutes":1921,"tier":3,"source":"api"},{"id":"267878309484","ready":false,"gate":"over_limit","minutes":1368,"tier":3,"source":"api"},{"id":"840237697323","ready":false,"gate":"over_limit","minutes":854,"tier":3,"source":"api"},{"id":"147737522284","ready":false,"gate":"over_limit","minutes":613,"tier":3,"source":"api"},{"id":"206783028401","ready":false,"gate":"over_limit","minutes":1663,"tier":3,"source":"api"},{"id":"287818420678","ready":false,"gate":"wait_24h","minutes":3521,"tier":3,"source":"api"},{"id":"407458224607","ready":false,"gate":"over_limit","minutes":3242,"tier":3,"source":"api"},{"id":"117582600332","ready":false,"gate":"over_limit","minutes":8704,"tier":3,"source":"api"},{"id":"267879955680","ready":false,"gate":"over_limit","minutes":985,"tier":3,"source":"api"},{"id":"267883166508","ready":false,"gate":"wait_24h","minutes":13619,"tier":3,"source":"api"},{"id":"327523275890","ready":false,"gate":"over_limit","minutes":4916,"tier":3,"source":"api"},{"id":"860259928050","ready":false,"gate":"over_limit","minutes":4923,"tier":3,"source":"api"},{"id":"227673148630","ready":false,"gate":"over_limit","minutes":3043,"tier":3,"source":"api"},{"id":"880223080823","ready":false,"gate":"over_limit","minutes":417,"tier":3,"source":"api"},{"id":"147743639905","ready":false,"gate":"over_limit","minutes":1620,"tier":3,"source":"api"},{"id":"138024156538","ready":false,"gate":"over_limit","minutes":3044,"tier":3,"source":"api"},{"id":"336957366223","ready":false,"gate":"over_limit","minutes":1627,"tier":3,"source":"api"},{"id":"377766344295","ready":false,"gate":"over_limit","minutes":281,"tier":3,"source":"api"},{"id":"168938950719","ready":false,"gate":"over_limit","minutes":82,"tier":3,"source":"api"},{"id":"168943988515","ready":false,"gate":"over_limit","minutes":1305,"tier":3,"source":"api"},{"id":"820528854367","ready":false,"gate":"over_limit","minutes":9272,"tier":3,"source":"api"},{"id":"336963191593","ready":false,"gate":"over_limit","minutes":3320,"tier":3,"source":"api"},{"id":"940195886266","ready":false,"gate":"over_limit","minutes":152,"tier":3,"source":"api"},{"id":"327526544761","ready":false,"gate":"over_limit","minutes":7958,"tier":3,"source":"api"},{"id":"128269995637","ready":false,"gate":"over_limit","minutes":12225,"tier":3,"source":"api"},{"id":"820525301493","ready":false,"gate":"wait_24h","minutes":2084,"tier":3,"source":"api"},{"id":"407456695307","ready":false,"gate":"over_limit","minutes":7788,"tier":3,"source":"api"},{"id":"960349471926","ready":false,"gate":"over_limit","minutes":7758,"tier":3,"source":"api"},{"id":"327526198448","ready":false,"gate":"over_limit","minutes":4750,"tier":3,"source":"api"},{"id":"820523987866","ready":false,"gate":"over_limit","minutes":7343,"tier":3,"source":"api"},{"id":"267881650966","ready":false,"gate":"over_limit","minutes":6511,"tier":3,"source":"api"},{"id":"900194536455","ready":false,"gate":"over_limit","minutes":618,"tier":3,"source":"api"}]
-2026-12-27 09:42:50,812 - Live validation fairness search=ps5_pro_auc fresh_ready=0 clock_unknown=0 recheck=1 waiting=44 oldest_priority_wait_seconds=None
-2026-12-27 09:42:50,852 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:42:50,853 - Scraping item page details for item 920283032833 via HTML
-2026-12-27 09:42:51,836 - _fetch_item_details_html: HTTP 403 for item 920283032833
-2026-12-27 09:42:58,424 - HTML browser details unavailable for 920283032833: TimeoutError stage=description_iframe_missing elapsed=6.588s
-2026-12-27 09:42:59,084 - eBay Browse details HTTP 404 for item 920283032833
-2026-12-27 09:42:59,085 - Live validation result search=ps5_pro_auc item=920283032833 status=unavailable deadline_expired=False
-2026-12-27 09:42:59,128 - Scraping item page details for item 840253623783 via HTML
-2026-12-27 09:43:00,916 - Fetching own seller description HTML for item 840253623783
-2026-12-27 09:43:01,299 - DESCRIPTION_SOURCE_GUARD outcome=http_source_verified
-2026-12-27 09:43:01,348 - DESCRIPTION_SOURCE_GUARD outcome=live_price_missing
-2026-12-27 09:43:07,991 - HTML browser details unavailable for 840253623783: TimeoutError stage=description_iframe_missing elapsed=6.601s
-2026-12-27 09:43:08,554 - Live validation result search=ps5_pro_auc item=840253623783 status=verified deadline_expired=False
-2026-12-27 09:43:08,563 - Live validation deferred search=ps5_pro_auc reason=fair_slice priority_deferred=0
-2026-12-27 09:43:08,764 -   (playstation 5 pro, ps5 pro): 55 results, 1 verified in fair live slice
-2026-12-27 09:43:08,955 - Normal search dispatch id=sony_wh_1000xm6_buy priority=24 remaining=41
-2026-12-27 09:43:08,962 - Checking Sony WH-1000XM6 through primary HTML
-2026-12-27 09:43:09,007 - sony_wh_1000xm6_buy: live alias task 4/5 format=buy_now_offer query=sony 1000xm6
-2026-12-27 09:43:09,007 - Fetching: Sony WH-1000XM6
-2026-12-27 09:43:09,468 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:43:09,928 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:43:15,790 -   Sony WH-1000XM6 -> 200 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:43:15,814 - sony_wh_1000xm6_buy: live alias task 5/5 format=buy_now_offer query=1000xm6
-2026-12-27 09:43:15,814 - Fetching: Sony WH-1000XM6
-2026-12-27 09:43:15,815 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:43:16,638 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:43:17,101 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:43:22,521 -   Sony WH-1000XM6 -> 200 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:43:22,575 - sony_wh_1000xm6_buy: live alias task 1/5 format=buy_now_offer query=sony wh-1000xm6
-2026-12-27 09:43:22,575 - Fetching: Sony WH-1000XM6
-2026-12-27 09:43:22,575 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:43:23,039 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:43:23,551 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:43:29,501 -   Sony WH-1000XM6 -> 200 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:43:29,525 - sony_wh_1000xm6_buy: live alias task 2/5 format=buy_now_offer query=sony wh1000xm6
-2026-12-27 09:43:29,525 - Fetching: Sony WH-1000XM6
-2026-12-27 09:43:29,525 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:43:29,964 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:43:30,416 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:43:36,429 -   Sony WH-1000XM6 -> 200 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:43:36,469 -   Sony WH-1000XM6: fetch error search_deferred
-2026-12-27 09:43:37,107 - Live validation queue search=sony_wh_1000xm6_buy candidates=172 omitted=92 rows=[{"id":"840138701023","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287749018420","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"257864248614","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"206717554127","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820364998972","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820364498730","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"137927902738","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"206701341800","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147679108113","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860140306622","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"206697891698","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800909814345","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"267841428365","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198788623094","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840119475582","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198788429217","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800905359041","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198787229959","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198786421932","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198894187482","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801086491787","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287818435325","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820526932496","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820526803200","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198892085637","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840250158421","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801083343227","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840250150436","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327526364608","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"900196551080","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"900196550421","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860262146516","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"257913943916","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820515306747","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407451189502","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860257118001","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840241819237","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198885390439","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801071267127","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"377754232512","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860253293301","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960336722427","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"920277803752","ready":false,"gate":"notify","minutes":null,"tier":3,"source":"api"},{"id":"820505247813","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128271330668","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198887109815","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128260912643","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128260912648","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128260912660","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128260912661","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128260912669","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128260912679","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860248779806","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860248778973","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860248777136","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198879949261","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860247026331","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860247019931","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860247017319","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860247012705","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"307343311809","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287806231162","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147735168825","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880218220642","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336961171663","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860242741649","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860242734264","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840229699480","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198875687380","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801054349799","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960323414640","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880214492082","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860240838567","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860240814208","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860240808686","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860240806492","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801051020021","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840226846379","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960318765388","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880211277745","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
-2026-12-27 09:43:37,107 - Live validation fairness search=sony_wh_1000xm6_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=172 oldest_priority_wait_seconds=None
-2026-12-27 09:43:37,147 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:43:37,147 - Scraping item page details for item 840138701023 via HTML
-2026-12-27 09:43:38,105 - _fetch_item_details_html: HTTP 403 for item 840138701023
-2026-12-27 09:43:44,677 - HTML browser details unavailable for 840138701023: TimeoutError stage=description_iframe_missing elapsed=6.571s
-2026-12-27 09:43:45,359 - Live validation result search=sony_wh_1000xm6_buy item=840138701023 status=verified deadline_expired=False
-2026-12-27 09:43:45,433 - Scraping item page details for item 287749018420 via HTML
-2026-12-27 09:43:46,517 - Fetching own seller description HTML for item 287749018420
-2026-12-27 09:43:46,940 - DESCRIPTION_SOURCE_GUARD outcome=http_source_verified
-2026-12-27 09:43:47,108 - Live validation result search=sony_wh_1000xm6_buy item=287749018420 status=verified deadline_expired=False
-2026-12-27 09:43:47,123 - Live validation deferred search=sony_wh_1000xm6_buy reason=fair_slice priority_deferred=0
-2026-12-27 09:43:47,334 -   Sony WH-1000XM6: 273 results, 2 verified in fair live slice
-2026-12-27 09:43:47,499 - Normal search dispatch id=redmagic_11_pro_buy priority=22 remaining=40
-2026-12-27 09:43:47,506 - Checking Redmagic 11 Pro through primary HTML
-2026-12-27 09:43:47,551 - redmagic_11_pro_buy: live alias task 1/3 format=buy_now_offer query=redmagic 11 pro
-2026-12-27 09:43:47,551 - Fetching: Redmagic 11 Pro
-2026-12-27 09:43:48,074 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:43:48,635 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:43:54,144 -   Redmagic 11 Pro -> 42 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:43:54,168 - redmagic_11_pro_buy: live alias task 2/3 format=buy_now_offer query=red magic 11 pro
-2026-12-27 09:43:54,168 - Fetching: Redmagic 11 Pro
-2026-12-27 09:43:54,168 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:43:54,737 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:43:55,177 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:44:00,675 -   Redmagic 11 Pro -> 42 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:44:00,700 - redmagic_11_pro_buy: live alias task 3/3 format=buy_now_offer query=nubia redmagic 11 pro
-2026-12-27 09:44:00,700 - Fetching: Redmagic 11 Pro
-2026-12-27 09:44:00,700 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:44:01,294 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:44:01,732 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:44:07,198 -   Redmagic 11 Pro -> 38 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:44:07,417 - Live validation queue search=redmagic_11_pro_buy candidates=10 omitted=0 rows=[{"id":"407403162645","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327495420104","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"940103350962","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"307246072754","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128150225776","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"307243817551","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"237093350026","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801067376257","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327513982616","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128236906446","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
-2026-12-27 09:44:07,418 - Live validation fairness search=redmagic_11_pro_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=10 oldest_priority_wait_seconds=None
-2026-12-27 09:44:07,461 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:44:07,461 - Scraping item page details for item 407403162645 via HTML
-2026-12-27 09:44:08,386 - _fetch_item_details_html: HTTP 403 for item 407403162645
-2026-12-27 09:44:14,961 - HTML browser details unavailable for 407403162645: TimeoutError stage=description_iframe_missing elapsed=6.574s
-2026-12-27 09:44:15,701 - Live validation result search=redmagic_11_pro_buy item=407403162645 status=verified deadline_expired=False
-2026-12-27 09:44:15,781 - Scraping item page details for item 327495420104 via HTML
-2026-12-27 09:44:16,893 - _fetch_item_details_html: HTTP 403 for item 327495420104
-2026-12-27 09:44:23,497 - HTML browser details unavailable for 327495420104: TimeoutError stage=description_iframe_missing elapsed=6.604s
-2026-12-27 09:44:24,055 - Live validation result search=redmagic_11_pro_buy item=327495420104 status=verified deadline_expired=False
-2026-12-27 09:44:24,071 - Live validation deferred search=redmagic_11_pro_buy reason=fair_slice priority_deferred=0
-2026-12-27 09:44:24,300 -   Redmagic 11 Pro: 42 results, 2 verified in fair live slice
-2026-12-27 09:44:24,473 - Normal search dispatch id=sony_ult_wear_buy priority=26 remaining=39
-2026-12-27 09:44:24,480 - Checking sony ult wear through primary HTML
-2026-12-27 09:44:24,526 - sony_ult_wear_buy: live alias task 2/5 format=buy_now_offer query=sony ultwear
-2026-12-27 09:44:24,526 - Fetching: sony ult wear
-2026-12-27 09:44:25,278 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:44:25,798 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:44:31,178 -   sony ult wear -> 20 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:44:31,224 - sony_ult_wear_buy: live alias task 3/5 format=buy_now_offer query=WH-ULT900N
-2026-12-27 09:44:31,224 - Fetching: sony ult wear
-2026-12-27 09:44:31,224 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:44:32,215 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:44:32,930 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:44:38,188 -   sony ult wear -> 200 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:44:38,212 - sony_ult_wear_buy: live alias task 4/5 format=buy_now_offer query=WHULT900N
-2026-12-27 09:44:38,212 - Fetching: sony ult wear
-2026-12-27 09:44:38,213 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:44:39,029 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:44:39,908 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:44:44,873 -   sony ult wear -> 43 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:44:44,897 - sony_ult_wear_buy: live alias task 5/5 format=buy_now_offer query=sony YY2981
-2026-12-27 09:44:44,897 - Fetching: sony ult wear
-2026-12-27 09:44:44,898 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:44:45,887 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:44:46,772 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:44:51,438 -   sony ult wear -> 9 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:44:51,463 - sony_ult_wear_buy: live alias task 1/5 format=buy_now_offer query=sony ult wear
-2026-12-27 09:44:51,463 - Fetching: sony ult wear
-2026-12-27 09:44:51,463 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:44:51,998 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:44:52,614 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:44:58,588 -   sony ult wear -> 200 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:44:59,058 - Live validation queue search=sony_ult_wear_buy candidates=108 omitted=28 rows=[{"id":"227660968145","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860229282422","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227658336626","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227655450895","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198854835759","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"377714535729","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"377714382100","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"940137953551","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840171935239","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128220805931","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336916101538","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880146870446","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840139523875","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"366816593234","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227617550342","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227617218016","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800925389207","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800924823932","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880109285603","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"267840214584","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820330610405","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"307338746829","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860082275220","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128146320345","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860050658596","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880007499058","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327395984921","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860013284110","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860008957317","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860008957334","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227550088700","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860003202959","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860003202962","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"298725949077","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407257713630","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"318928611059","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800778850346","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820117998515","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820423338729","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820423335104","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820413440028","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"168843026365","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"920094076983","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336643737267","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336643618264","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127629251753","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336900158636","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336900158640","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127729371223","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"307213647253","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"117295151983","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"306774259659","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820529182493","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"267882400624","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"206785140150","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840232472266","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327501431765","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"206744708710","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960171651627","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800821386654","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"398381787140","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"366651315772","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227480813213","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227480813159","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227480813117","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"298533346302","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800307253598","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800307243740","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800307235493","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800306720302","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800306716511","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800306689817","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"188434105660","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"306960552504","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"377197910189","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227338481724","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227322126681","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227307005254","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"137226029707","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"137226020865","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
-2026-12-27 09:44:59,058 - Live validation fairness search=sony_ult_wear_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=108 oldest_priority_wait_seconds=None
-2026-12-27 09:44:59,102 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:44:59,102 - Scraping item page details for item 227660968145 via HTML
-2026-12-27 09:45:00,795 - Fetching own seller description HTML for item 227660968145
-2026-12-27 09:45:01,130 - DESCRIPTION_SOURCE_GUARD outcome=http_source_verified
-2026-12-27 09:45:01,205 - DESCRIPTION_SOURCE_GUARD outcome=live_price_missing
-2026-12-27 09:45:07,907 - HTML browser details unavailable for 227660968145: TimeoutError stage=description_iframe_missing elapsed=6.646s
-2026-12-27 09:45:08,592 - Live validation result search=sony_ult_wear_buy item=227660968145 status=verified deadline_expired=False
-2026-12-27 09:45:08,652 - Scraping item page details for item 860229282422 via HTML
-2026-12-27 09:45:10,550 - Fetching own seller description HTML for item 860229282422
-2026-12-27 09:45:10,729 - DESCRIPTION_SOURCE_GUARD outcome=http_source_verified
-2026-12-27 09:45:10,818 - DESCRIPTION_SOURCE_GUARD outcome=live_price_missing
-2026-12-27 09:45:17,568 - HTML browser details unavailable for 860229282422: TimeoutError stage=description_iframe_missing elapsed=6.685s
-2026-12-27 09:45:18,475 - Live validation result search=sony_ult_wear_buy item=860229282422 status=verified deadline_expired=False
-2026-12-27 09:45:18,502 - Live validation deferred search=sony_ult_wear_buy reason=fair_slice priority_deferred=0
-2026-12-27 09:45:18,709 -   sony ult wear: 303 results, 2 verified in fair live slice
-2026-12-27 09:45:18,897 - Normal search dispatch id=4080_pc_auc priority=9 remaining=38
-2026-12-27 09:45:18,903 - Checking 4080 (pc, rechner, computer, desktop, gaming pc) through primary HTML
-2026-12-27 09:45:18,950 - 4080_pc_auc: live alias task 3/8 format=auction query=4080 computer
-2026-12-27 09:45:18,951 - Fetching: 4080 (pc, rechner, computer, desktop, gaming pc)
-2026-12-27 09:45:19,387 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:45:20,139 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:45:25,371 -   4080 (pc, rechner, computer, desktop, gaming pc) -> 0 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:45:25,398 -   4080 (pc, rechner, computer, desktop, gaming pc): fetch error search_deferred
-2026-12-27 09:45:25,422 - Normal search dispatch id=4080_pc_buy priority=9 remaining=37
-2026-12-27 09:45:25,428 - Checking 4080 (pc, rechner, computer, desktop, gaming pc) through primary HTML
-2026-12-27 09:45:25,504 - 4080_pc_buy: live alias task 4/8 format=buy_now_offer query=4080 desktop
-2026-12-27 09:45:25,504 - Fetching: 4080 (pc, rechner, computer, desktop, gaming pc)
-2026-12-27 09:45:25,504 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:45:25,978 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:45:26,508 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:45:31,934 -   4080 (pc, rechner, computer, desktop, gaming pc) -> 16 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:45:31,958 - 4080_pc_buy: live alias task 5/8 format=buy_now_offer query=4080 gaming pc
-2026-12-27 09:45:31,958 - Fetching: 4080 (pc, rechner, computer, desktop, gaming pc)
-2026-12-27 09:45:31,959 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:45:32,568 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:45:33,099 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:45:38,514 -   4080 (pc, rechner, computer, desktop, gaming pc) -> 51 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:45:38,538 - 4080_pc_buy: live alias task 6/8 format=buy_now_offer query=gaming pc 4080
-2026-12-27 09:45:38,539 - Fetching: 4080 (pc, rechner, computer, desktop, gaming pc)
-2026-12-27 09:45:38,539 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:45:38,967 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:45:39,509 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:45:45,095 -   4080 (pc, rechner, computer, desktop, gaming pc) -> 51 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:45:45,120 - 4080_pc_buy: live alias task 7/8 format=buy_now_offer query=rtx 4080 gaming pc
-2026-12-27 09:45:45,120 - Fetching: 4080 (pc, rechner, computer, desktop, gaming pc)
-2026-12-27 09:45:45,121 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:45:45,531 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:45:46,014 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:45:51,664 -   4080 (pc, rechner, computer, desktop, gaming pc) -> 48 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:45:51,689 - 4080_pc_buy: live alias task 8/8 format=buy_now_offer query=RTX4080
-2026-12-27 09:45:51,689 - Fetching: 4080 (pc, rechner, computer, desktop, gaming pc)
-2026-12-27 09:45:51,689 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:45:52,422 - eBay session ready (impersonate=chrome124)
-2026-12-27 09:45:52,886 - eBay session ready (impersonate=chrome120)
-2026-12-27 09:45:58,545 -   4080 (pc, rechner, computer, desktop, gaming pc) -> 200 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:45:58,577 -   4080 (pc, rechner, computer, desktop, gaming pc): fetch error search_deferred
-2026-12-27 09:45:58,722 - Live validation queue search=4080_pc_buy candidates=21 omitted=0 rows=[{"id":"920219259607","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"377422640984","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327522679132","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840250198431","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128266412193","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"377753708792","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820472446643","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801032700946","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960258459898","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840173866233","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407281391939","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800551637689","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"318692250917","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"177986026456","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"236676034640","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"389537767823","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"395790551647","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"900182330394","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"318382259113","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"195879547498","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820527083286","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
-2026-12-27 09:45:58,722 - Live validation fairness search=4080_pc_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=21 oldest_priority_wait_seconds=None
-2026-12-27 09:45:58,763 - eBay session ready (impersonate=safari17_2_ios)
-2026-12-27 09:45:58,763 - Scraping item page details for item 920219259607 via HTML
-2026-12-27 09:45:59,224 - _fetch_item_details_html: HTTP 403 for item 920219259607
-2026-12-27 09:46:05,794 - HTML browser details unavailable for 920219259607: TimeoutError stage=description_iframe_missing elapsed=6.570s
-2026-12-27 09:46:06,254 - Complete description or live price missing for item 920219259607; leaving unverified
-2026-12-27 09:46:06,268 - Live validation result search=4080_pc_buy item=920219259607 status=unavailable_price deadline_expired=False
-2026-12-27 09:46:06,268 - Live validation deferred search=4080_pc_buy reason=deadline priority_deferred=0
-2026-12-27 09:46:06,272 -   4080 (pc, rechner, computer, desktop, gaming pc): 252 results, 0 verified in fair live slice
-2026-12-27 09:46:06,453 - Normal search dispatch id=logitech_superlight_2_dex_buy priority=13 remaining=36
-2026-12-27 09:46:06,459 - Checking logitech superlight 2 dex through primary HTML
-2026-12-27 09:46:06,505 - logitech_superlight_2_dex_buy: live alias task 1/2 format=buy_now_offer query=logitech superlight 2 dex
-2026-12-27 09:46:06,506 - Fetching: logitech superlight 2 dex
-2026-12-27 09:46:06,891 - eBay session ready (impersonate=safari17_0)
-2026-12-27 09:46:07,466 - eBay session ready (impersonate=chrome131)
-2026-12-27 09:46:13,156 -   logitech superlight 2 dex -> 63 items via eBay Browse API (EBAY_DE)
-2026-12-27 09:46:13,208 -   logitech superlight 2 dex: fetch error search_deferred
-2026-12-27 09:46:13,487 - Live validation queue search=logitech_superlight_2_dex_buy candidates=51 omitted=0 rows=[{"id":"801056844834","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"206762759834","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407426546291","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198860434154","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"920221047579","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"257885668073","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147713853680","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407410414639","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198844224593","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198843947678","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"920214604865","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"900140531956","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407403148892","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"920207281730","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960250427341","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960241619739","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"940012942806","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"920031592184","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960048498813","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"278442632880","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"278442632072","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147600823266","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407215319900","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407186922492","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"278324279997","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"820051369632","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287529302683","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287501902036","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"318673431032","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147729429135","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"358863573650","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"358863573550","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336717368453","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407061585634","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"178288449090","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"206643463871","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287377713431","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127834180388","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127834153963","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"406481591254","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"278140435556","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"277570973627","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287003433690","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"406218242948","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"357127234891","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960353348260","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801072978015","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880225174543","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880225174549","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"880225174422","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860244617646","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
-2026-12-27 09:46:13,487 - Live validation fairness search=logitech_superlight_2_dex_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=51 oldest_priority_wait_seconds=None
-2026-12-27 09:46:13,487 - Live validation deferred search=logitech_superlight_2_dex_buy reason=deadline priority_deferred=0
-2026-12-27 09:46:13,500 -   logitech superlight 2 dex: 63 results, 0 verified in fair live slice
-2026-12-27 09:46:13,524 - Normal search dispatch id=5070_ti_pc_auc priority=10 remaining=35
-2026-12-27 09:46:13,530 - Checking 5070 ti (pc, rechner, computer, desktop, gaming pc) through primary HTML
-2026-12-27 09:46:13,541 - Проверка не завершена по времени; сохранённая очередь продолжится в следующем проходе
-2026-12-27 09:46:14,855 - === Done ===
+2026-12-27 09:48:41,177 - Live validation result search=ps5_pro_buy item=327528644943 status=verified deadline_expired=False
+2026-12-27 09:48:41,231 - Scraping item page details for item 377728592276 via HTML
+2026-12-27 09:48:42,141 - _fetch_item_details_html: HTTP 403 for item 377728592276
+2026-12-27 09:48:48,752 - HTML browser details unavailable for 377728592276: TimeoutError stage=description_iframe_missing elapsed=6.610s
+2026-12-27 09:48:49,182 - Live validation result search=ps5_pro_buy item=377728592276 status=verified deadline_expired=False
+2026-12-27 09:48:49,190 - Live validation deferred search=ps5_pro_buy reason=fair_slice priority_deferred=0
+2026-12-27 09:48:49,427 -   (playstation 5 pro, ps5 pro): 201 results, 2 verified in fair live slice
+2026-12-27 09:48:49,605 - Normal search dispatch id=nubia_z80_ultra_buy priority=16 remaining=41
+2026-12-27 09:48:49,612 - Checking Nubia Z80 Ultra through primary HTML
+2026-12-27 09:48:49,658 - nubia_z80_ultra_buy: live alias task 1/2 format=buy_now_offer query=nubia z80 ultra
+2026-12-27 09:48:49,658 - Fetching: Nubia Z80 Ultra
+2026-12-27 09:48:50,187 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:48:50,813 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:48:56,185 -   Nubia Z80 Ultra -> 32 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:48:56,209 - nubia_z80_ultra_buy: live alias task 2/2 format=buy_now_offer query=zte nubia z80 ultra
+2026-12-27 09:48:56,210 - Fetching: Nubia Z80 Ultra
+2026-12-27 09:48:56,210 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:48:56,500 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:48:56,836 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:49:02,814 -   Nubia Z80 Ultra -> 21 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:49:02,996 - Live validation queue search=nubia_z80_ultra_buy candidates=4 omitted=0 rows=[{"id":"306791527178","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127706197273","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"198794781427","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127706247021","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
+2026-12-27 09:49:02,996 - Live validation fairness search=nubia_z80_ultra_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=4 oldest_priority_wait_seconds=None
+2026-12-27 09:49:03,038 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:49:03,038 - Scraping item page details for item 306791527178 via HTML
+2026-12-27 09:49:04,207 - _fetch_item_details_html: HTTP 403 for item 306791527178
+2026-12-27 09:49:10,829 - HTML browser details unavailable for 306791527178: TimeoutError stage=description_iframe_missing elapsed=6.621s
+2026-12-27 09:49:11,605 - Live validation result search=nubia_z80_ultra_buy item=306791527178 status=verified deadline_expired=False
+2026-12-27 09:49:11,690 - Scraping item page details for item 127706197273 via HTML
+2026-12-27 09:49:12,846 - Fetching own seller description HTML for item 127706197273
+2026-12-27 09:49:13,029 - DESCRIPTION_SOURCE_GUARD outcome=http_source_verified
+2026-12-27 09:49:13,522 - Live validation result search=nubia_z80_ultra_buy item=127706197273 status=verified deadline_expired=False
+2026-12-27 09:49:13,574 - Live validation deferred search=nubia_z80_ultra_buy reason=fair_slice priority_deferred=0
+2026-12-27 09:49:13,817 -   Nubia Z80 Ultra: 32 results, 2 verified in fair live slice
+2026-12-27 09:49:13,991 - Normal search dispatch id=lg_ultragear_oled_480hz_buy priority=15 remaining=40
+2026-12-27 09:49:13,998 - Checking lg ultragear oled 480hz through primary HTML
+2026-12-27 09:49:14,080 - lg_ultragear_oled_480hz_buy: live alias task 1/3 format=buy_now_offer query=lg ultragear oled 480hz
+2026-12-27 09:49:14,080 - Fetching: lg ultragear oled 480hz
+2026-12-27 09:49:14,597 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:49:15,319 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:49:20,717 -   lg ultragear oled 480hz -> 8 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:49:20,741 - lg_ultragear_oled_480hz_buy: live alias task 2/3 format=buy_now_offer query=27GX790A
+2026-12-27 09:49:20,741 - Fetching: lg ultragear oled 480hz
+2026-12-27 09:49:20,742 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:49:21,273 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:49:21,975 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:49:27,274 -   lg ultragear oled 480hz -> 12 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:49:27,298 - lg_ultragear_oled_480hz_buy: live alias task 3/3 format=buy_now_offer query=32GS95UE OLED
+2026-12-27 09:49:27,298 - Fetching: lg ultragear oled 480hz
+2026-12-27 09:49:27,298 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:49:28,083 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:49:28,589 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:49:33,781 -   lg ultragear oled 480hz -> 1 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:49:33,875 - Live validation queue search=lg_ultragear_oled_480hz_buy candidates=16 omitted=0 rows=[{"id":"800461000257","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287396108161","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"397931913066","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"397791212905","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"168097472160","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"405736889294","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227664492159","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147723780211","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"147714958923","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"920216382767","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"307316013365","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"940014760141","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227545158419","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327380479735","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"257915455313","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"278435824228","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
+2026-12-27 09:49:33,875 - Live validation fairness search=lg_ultragear_oled_480hz_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=16 oldest_priority_wait_seconds=None
+2026-12-27 09:49:33,917 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:49:33,917 - Scraping item page details for item 800461000257 via HTML
+2026-12-27 09:49:35,696 - Fetching own seller description HTML for item 800461000257
+2026-12-27 09:49:35,985 - DESCRIPTION_SOURCE_GUARD outcome=seller_description_missing
+2026-12-27 09:49:42,580 - HTML browser details unavailable for 800461000257: TimeoutError stage=description_iframe_missing elapsed=6.596s
+2026-12-27 09:49:42,992 - Complete description or live price missing for item 800461000257; leaving unverified
+2026-12-27 09:49:42,993 - Live validation result search=lg_ultragear_oled_480hz_buy item=800461000257 status=unavailable deadline_expired=False
+2026-12-27 09:49:43,034 - Scraping item page details for item 287396108161 via HTML
+2026-12-27 09:49:44,082 - _fetch_item_details_html: HTTP 403 for item 287396108161
+2026-12-27 09:49:50,670 - HTML browser details unavailable for 287396108161: TimeoutError stage=description_iframe_missing elapsed=6.589s
+2026-12-27 09:49:51,259 - Live validation result search=lg_ultragear_oled_480hz_buy item=287396108161 status=verified deadline_expired=False
+2026-12-27 09:49:51,279 - Live validation deferred search=lg_ultragear_oled_480hz_buy reason=fair_slice priority_deferred=0
+2026-12-27 09:49:51,495 -   lg ultragear oled 480hz: 17 results, 1 verified in fair live slice
+2026-12-27 09:49:51,665 - Normal search dispatch id=pixel_5_buy priority=14 remaining=39
+2026-12-27 09:49:51,671 - Checking Pixel 5 through primary HTML
+2026-12-27 09:49:51,753 - pixel_5_buy: live alias task 2/3 format=buy_now_offer query=pixel 5
+2026-12-27 09:49:51,754 - Fetching: Pixel 5
+2026-12-27 09:49:52,724 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:49:53,805 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:49:58,688 -   Pixel 5 -> 200 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:49:58,714 - pixel_5_buy: live alias task 3/3 format=buy_now_offer query=pixel5
+2026-12-27 09:49:58,714 - Fetching: Pixel 5
+2026-12-27 09:49:58,714 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:49:59,378 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:49:59,727 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:50:05,556 -   Pixel 5 -> 200 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:50:05,580 - pixel_5_buy: live alias task 1/3 format=buy_now_offer query=google pixel 5
+2026-12-27 09:50:05,580 - Fetching: Pixel 5
+2026-12-27 09:50:05,580 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:50:06,692 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:50:07,138 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:50:12,677 -   Pixel 5 -> 200 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:50:13,486 - Live validation queue search=pixel_5_buy candidates=0 omitted=0 rows=[]
+2026-12-27 09:50:13,486 - Live validation fairness search=pixel_5_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=0 oldest_priority_wait_seconds=None
+2026-12-27 09:50:13,492 -   Pixel 5: 207 results, 0 verified in fair live slice
+2026-12-27 09:50:13,665 - Normal search dispatch id=nubia_z70_ultra_buy priority=18 remaining=38
+2026-12-27 09:50:13,671 - Checking Nubia Z70 Ultra through primary HTML
+2026-12-27 09:50:13,716 - nubia_z70_ultra_buy: live alias task 1/2 format=buy_now_offer query=nubia z70 ultra
+2026-12-27 09:50:13,716 - Fetching: Nubia Z70 Ultra
+2026-12-27 09:50:13,716 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:50:14,103 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:50:14,444 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:50:20,633 -   Nubia Z70 Ultra -> 30 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:50:20,657 - nubia_z70_ultra_buy: live alias task 2/2 format=buy_now_offer query=zte nubia z70 ultra
+2026-12-27 09:50:20,657 - Fetching: Nubia Z70 Ultra
+2026-12-27 09:50:20,657 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:50:21,546 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:50:22,600 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:50:27,213 -   Nubia Z70 Ultra -> 22 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:50:27,372 - Live validation queue search=nubia_z70_ultra_buy candidates=7 omitted=0 rows=[{"id":"306294088377","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"940195789621","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"257903788976","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"257895402414","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128040520757","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"306791558492","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"297290440945","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
+2026-12-27 09:50:27,372 - Live validation fairness search=nubia_z70_ultra_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=7 oldest_priority_wait_seconds=None
+2026-12-27 09:50:27,437 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:50:27,437 - Scraping item page details for item 306294088377 via HTML
+2026-12-27 09:50:28,606 - _fetch_item_details_html: challenge page hit for item 306294088377
+2026-12-27 09:50:29,630 - Live validation result search=nubia_z70_ultra_buy item=306294088377 status=verified deadline_expired=False
+2026-12-27 09:50:29,721 - Scraping item page details for item 940195789621 via HTML
+2026-12-27 09:50:30,687 - _fetch_item_details_html: HTTP 403 for item 940195789621
+2026-12-27 09:50:37,391 - HTML browser details unavailable for 940195789621: TimeoutError stage=description_iframe_missing elapsed=6.703s
+2026-12-27 09:50:37,965 - Live validation result search=nubia_z70_ultra_buy item=940195789621 status=verified deadline_expired=False
+2026-12-27 09:50:37,982 - Live validation deferred search=nubia_z70_ultra_buy reason=fair_slice priority_deferred=0
+2026-12-27 09:50:38,228 -   Nubia Z70 Ultra: 30 results, 2 verified in fair live slice
+2026-12-27 09:50:38,410 - Normal search dispatch id=asus_vivobook_14x_oled_buy priority=6 remaining=37
+2026-12-27 09:50:38,417 - Checking asus vivobook 14x oled through primary HTML
+2026-12-27 09:50:38,466 - asus_vivobook_14x_oled_buy: live alias task 3/3 format=buy_now_offer query=vivobook 14 x oled
+2026-12-27 09:50:38,466 - Fetching: asus vivobook 14x oled
+2026-12-27 09:50:40,085 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:50:40,703 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:50:44,989 -   asus vivobook 14x oled -> 10 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:50:45,015 - asus_vivobook_14x_oled_buy: live alias task 1/3 format=buy_now_offer query=asus vivobook 14x oled
+2026-12-27 09:50:45,016 - Fetching: asus vivobook 14x oled
+2026-12-27 09:50:45,016 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:50:45,525 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:50:46,347 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:50:51,647 -   asus vivobook 14x oled -> 6 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:50:51,695 - asus_vivobook_14x_oled_buy: live alias task 2/3 format=buy_now_offer query=asus vivobook14x oled
+2026-12-27 09:50:51,695 - Fetching: asus vivobook 14x oled
+2026-12-27 09:50:51,695 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:50:52,352 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:50:52,931 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:50:58,174 -   asus vivobook 14x oled -> 1 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:50:58,253 - Live validation queue search=asus_vivobook_14x_oled_buy candidates=1 omitted=0 rows=[{"id":"920194870086","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
+2026-12-27 09:50:58,253 - Live validation fairness search=asus_vivobook_14x_oled_buy fresh_ready=0 clock_unknown=0 recheck=0 waiting=1 oldest_priority_wait_seconds=None
+2026-12-27 09:50:58,297 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:50:58,297 - Scraping item page details for item 920194870086 via HTML
+2026-12-27 09:50:59,499 - _fetch_item_details_html: challenge page hit for item 920194870086
+2026-12-27 09:50:59,951 - Live validation result search=asus_vivobook_14x_oled_buy item=920194870086 status=verified deadline_expired=False
+2026-12-27 09:51:00,199 -   asus vivobook 14x oled: 10 results, 1 verified in fair live slice
+2026-12-27 09:51:00,372 - Normal search dispatch id=logitech_superlight_2_dex_auc priority=13 remaining=36
+2026-12-27 09:51:00,378 - Checking logitech superlight 2 dex through primary HTML
+2026-12-27 09:51:00,426 - logitech_superlight_2_dex_auc: live alias task 1/2 format=auction query=logitech superlight 2 dex
+2026-12-27 09:51:00,426 - Fetching: logitech superlight 2 dex
+2026-12-27 09:51:00,873 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:51:01,599 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:51:06,914 -   logitech superlight 2 dex -> 2 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:51:06,939 - logitech_superlight_2_dex_auc: live alias task 2/2 format=auction query=g pro x superlight 2 dex
+2026-12-27 09:51:06,939 - Fetching: logitech superlight 2 dex
+2026-12-27 09:51:06,940 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:51:07,796 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:51:08,616 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:51:13,431 -   logitech superlight 2 dex -> 0 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:51:13,456 -   logitech superlight 2 dex: fetch error search_deferred
+2026-12-27 09:51:13,547 - Live validation queue search=logitech_superlight_2_dex_auc candidates=2 omitted=0 rows=[{"id":"128266438323","ready":false,"gate":"over_limit","minutes":1622,"tier":3,"source":"api"},{"id":"940187785064","ready":false,"gate":"over_limit","minutes":3466,"tier":3,"source":"api"}]
+2026-12-27 09:51:13,547 - Live validation fairness search=logitech_superlight_2_dex_auc fresh_ready=0 clock_unknown=0 recheck=0 waiting=2 oldest_priority_wait_seconds=None
+2026-12-27 09:51:13,587 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:51:13,587 - Scraping item page details for item 128266438323 via HTML
+2026-12-27 09:51:14,275 - _fetch_item_details_html: challenge page hit for item 128266438323
+2026-12-27 09:51:14,779 - Live validation result search=logitech_superlight_2_dex_auc item=128266438323 status=verified deadline_expired=False
+2026-12-27 09:51:14,825 - Scraping item page details for item 940187785064 via HTML
+2026-12-27 09:51:15,436 - _fetch_item_details_html: HTTP 403 for item 940187785064
+2026-12-27 09:51:22,026 - HTML browser details unavailable for 940187785064: TimeoutError stage=description_iframe_missing elapsed=6.591s
+2026-12-27 09:51:22,526 - Live validation result search=logitech_superlight_2_dex_auc item=940187785064 status=verified deadline_expired=False
+2026-12-27 09:51:22,769 -   logitech superlight 2 dex: 2 results, 2 verified in fair live slice
+2026-12-27 09:51:23,029 - Normal search dispatch id=pixel_9_pro_xl priority=4 remaining=35
+2026-12-27 09:51:23,035 - Checking Pixel 9 pro xl through primary HTML
+2026-12-27 09:51:23,106 - pixel_9_pro_xl: live alias task 2/6 format=auction query=google pixel 9 pro xl
+2026-12-27 09:51:23,106 - Fetching: Pixel 9 pro xl
+2026-12-27 09:51:23,379 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:51:23,703 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:51:29,934 -   Pixel 9 pro xl -> 6 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:51:29,959 - pixel_9_pro_xl: live alias task 3/6 format=buy_now query=pixel 9 pro xl
+2026-12-27 09:51:29,959 - Fetching: Pixel 9 pro xl
+2026-12-27 09:51:29,959 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:51:30,385 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:51:30,913 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:51:36,725 -   Pixel 9 pro xl -> 118 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:51:36,750 - pixel_9_pro_xl: live alias task 4/6 format=auction query=pixel 9 pro xl
+2026-12-27 09:51:36,750 - Fetching: Pixel 9 pro xl
+2026-12-27 09:51:36,750 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:51:37,387 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:51:38,143 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:51:43,212 -   Pixel 9 pro xl -> 6 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:51:43,236 - pixel_9_pro_xl: live alias task 5/6 format=buy_now query=pixel9 pro xl
+2026-12-27 09:51:43,236 - Fetching: Pixel 9 pro xl
+2026-12-27 09:51:43,237 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:51:43,968 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:51:45,101 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:51:50,033 -   Pixel 9 pro xl -> 118 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:51:50,066 -   Pixel 9 pro xl: fetch error search_deferred
+2026-12-27 09:51:50,816 - Live validation queue search=pixel_9_pro_xl candidates=58 omitted=0 rows=[{"id":"287601433129","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"178496087006","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227514528159","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"407178886013","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"237030772701","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"188830524747","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"188830521801","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"188830515766","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"188830514094","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"188830509690","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227453812484","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287475507962","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"137482442044","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800267017350","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"178144798833","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"397689014211","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227226124154","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127671779730","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127651642643","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"358080704283","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"317591023278","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"389223212307","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"286888064017","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127438810006","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"177407229068","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"127365617463","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"197574852981","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"388765427631","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287618438015","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287136000235","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"365363403031","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"387541178484","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801082331473","ready":false,"gate":"over_limit","minutes":1758,"tier":3,"source":"api"},{"id":"198881457640","ready":false,"gate":"over_limit","minutes":398,"tier":3,"source":"api"},{"id":"920278487956","ready":false,"gate":"over_limit","minutes":1388,"tier":3,"source":"api"},{"id":"198893041485","ready":false,"gate":"over_limit","minutes":12944,"tier":3,"source":"api"},{"id":"267882326568","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"257916271196","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"117583097476","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"128259958380","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"860238697669","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287801315618","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"307332944327","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"801030450899","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"137993888963","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327494279096","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"327492192461","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227640345663","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336913215552","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"267839476670","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"336881411239","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287687004038","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"960088460453","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"840030381279","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"227571741269","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800986426162","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"800989717598","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"},{"id":"287614268217","ready":false,"gate":"over_limit","minutes":null,"tier":3,"source":"api"}]
+2026-12-27 09:51:50,816 - Live validation fairness search=pixel_9_pro_xl fresh_ready=0 clock_unknown=0 recheck=0 waiting=58 oldest_priority_wait_seconds=None
+2026-12-27 09:51:50,857 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:51:50,857 - Scraping item page details for item 287601433129 via HTML
+2026-12-27 09:51:52,475 - _fetch_item_details_html: challenge page hit for item 287601433129
+2026-12-27 09:51:53,871 - Live validation result search=pixel_9_pro_xl item=287601433129 status=rejected deadline_expired=False
+2026-12-27 09:51:54,002 - Scraping item page details for item 178496087006 via HTML
+2026-12-27 09:51:56,180 - _fetch_item_details_html: HTTP 403 for item 178496087006
+2026-12-27 09:52:03,056 - HTML browser details unavailable for 178496087006: TimeoutError stage=description_iframe_missing elapsed=6.876s
+2026-12-27 09:52:03,427 - Description blocked due to display/screen replacement pattern
+2026-12-27 09:52:03,427 - Live validation result search=pixel_9_pro_xl item=178496087006 status=rejected deadline_expired=False
+2026-12-27 09:52:03,428 - Live validation deferred search=pixel_9_pro_xl reason=fair_slice priority_deferred=0
+2026-12-27 09:52:03,429 -   Pixel 9 pro xl: 124 results, 0 verified in fair live slice
+2026-12-27 09:52:03,435 - Checking Pixel 9 pro xl through primary HTML
+2026-12-27 09:52:03,496 - pixel_9_pro_xl__ending_soon: live alias task 1/3 format=auction query=google pixel 9 pro xl
+2026-12-27 09:52:03,496 - Fetching: Pixel 9 pro xl
+2026-12-27 09:52:05,711 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:52:06,017 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:52:10,094 -   Pixel 9 pro xl -> 6 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:52:10,119 - pixel_9_pro_xl__ending_soon: live alias task 2/3 format=auction query=pixel 9 pro xl
+2026-12-27 09:52:10,119 - Fetching: Pixel 9 pro xl
+2026-12-27 09:52:10,119 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:52:10,544 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:52:11,123 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:52:16,658 -   Pixel 9 pro xl -> 6 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:52:16,683 - pixel_9_pro_xl__ending_soon: live alias task 3/3 format=auction query=pixel9 pro xl
+2026-12-27 09:52:16,683 - Fetching: Pixel 9 pro xl
+2026-12-27 09:52:16,683 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:52:17,492 - eBay session ready (impersonate=safari17_0)
+2026-12-27 09:52:18,195 - eBay session ready (impersonate=chrome131)
+2026-12-27 09:52:23,222 -   Pixel 9 pro xl -> 6 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:52:23,427 - Normal search dispatch id=samsung_s24_ultra_auc priority=25 remaining=34
+2026-12-27 09:52:23,434 - Checking samsung s24 ultra through primary HTML
+2026-12-27 09:52:23,482 - samsung_s24_ultra_auc: live alias task 1/4 format=auction query=samsung galaxy s24 ultra
+2026-12-27 09:52:23,482 - Fetching: samsung s24 ultra
+2026-12-27 09:52:23,482 - eBay session ready (impersonate=chrome124)
+2026-12-27 09:52:23,979 - eBay session ready (impersonate=chrome120)
+2026-12-27 09:52:24,568 - eBay session ready (impersonate=safari17_2_ios)
+2026-12-27 09:52:30,035 -   samsung s24 ultra -> 25 items via eBay Browse API (EBAY_DE)
+2026-12-27 09:52:30,065 -   samsung s24 ultra: fetch error search_deferred
+2026-12-27 09:52:30,407 - Live validation queue search=samsung_s24_ultra_auc candidates=21 omitted=0 rows=[{"id":"117579792409","ready":false,"gate":"over_limit","minutes":2207,"tier":3,"source":"api"},{"id":"900187529184","ready":false,"gate":"over_limit","minutes":2135,"tier":3,"source":"api"},{"id":"128269771821","ready":false,"gate":"wait_24h","minutes":7635,"tier":3,"source":"api"},{"id":"960334148762","ready":false,"gate":"over_limit","minutes":592,"tier":3,"source":"api"},{"id":"880233381681","ready":false,"gate":"over_limit","minutes":6179,"tier":3,"source":"api"},{"id":"168943656545","ready":false,"gate":"over_limit","minutes":3934,"tier":3,"source":"api"},{"id":"257918524225","ready":false,"gate":"over_limit","minutes":9348,"tier":3,"source":"api"},{"id":"138032869739","ready":false,"gate":"wait_24h","minutes":3457,"tier":3,"source":"api"},{"id":"377766877223","ready":false,"gate":"wait_24h","minutes":9142,"tier":3,"source":"api"},{"id":"128271250521","ready":false,"gate":"over_limit","minutes":9092,"tier":3,"source":"api"},{"id":"920295232996","ready":false,"gate":"over_limit","minutes":9084,"tier":3,"source":"api"},{"id":"257918116528","ready":false,"gate":"wait_24h","minutes":9022,"tier":3,"source":"api"},{"id":"257916390887","ready":false,"gate":"over_limit","minutes":11925,"tier":3,"source":"api"},{"id":"960347805236","ready":false,"gate":"wait_24h","minutes":6426,"tier":3,"source":"api"},{"id":"257914710119","ready":false,"gate":"over_limit","minutes":463,"tier":3,"source":"api"},{"id":"840245093863","ready":false,"gate":"wait_24h","minutes":4908,"tier":3,"source":"api"},{"id":"128266265291","ready":false,"gate":"over_limit","minutes":4359,"tier":3,"source":"api"},{"id":"940183139198","ready":false,"gate":"over_limit","minutes":618,"tier":3,"source":"api"},{"id":"168938902359","ready":false,"gate":"over_limit","minutes":21,"tier":3,"source":"api"},{"id":"920275666423","ready":false,"gate":"over_limit","minutes":90,"tier":3,"source":"api"},{"id":"900196423941","ready":false,"gate":"over_limit","minutes":4267,"tier":3,"source":"api"}]
+2026-12-27 09:52:30,407 - Live validation fairness search=samsung_s24_ultra_auc fresh_ready=0 clock_unknown=0 recheck=0 waiting=21 oldest_priority_wait_seconds=None
+2026-12-27 09:52:30,407 - Live validation deferred search=samsung_s24_ultra_auc reason=deadline priority_deferred=0
+2026-12-27 09:52:30,416 -   samsung s24 ultra: 25 results, 0 verified in fair live slice
+2026-12-27 09:52:30,439 - Normal search dispatch id=4050_oled_auc priority=7 remaining=33
+2026-12-27 09:52:30,446 - Checking 4050 oled through primary HTML
+2026-12-27 09:52:30,457 - Проверка не завершена по времени; сохранённая очередь продолжится в следующем проходе
+2026-12-27 09:52:31,793 - === Done ===
