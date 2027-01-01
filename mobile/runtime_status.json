@@ -4,45 +4,64 @@
   "appliedAt": "2026-12-21T17:05:08+00:00",
   "logicVersion": 1794138000,
   "lastSuccessfulRun": "2026-10-16T10:08:38+00:00",
-  "updatedAt": "2027-01-01T11:21:09+00:00",
+  "updatedAt": "2027-01-01T11:27:48+00:00",
   "state": "partial",
   "error": null,
   "pendingCount": 15,
   "pendingChecks": [
-    "5070_ti_pc_buy: search_deferred",
-    "5070_ti_pc_buy: очередь проверки, переход к следующему товару (43 описаний); очередь продолжится",
-    "ray_ban_meta_gen_2: search_deferred",
-    "ray_ban_meta_gen_2: очередь проверки, переход к следующему товару (2 описаний); очередь продолжится",
-    "asus_vivobook_14x_oled_auc: search_deferred",
-    "samsung_galaxy_s25_edge: search_deferred",
-    "samsung_galaxy_s25_edge: очередь проверки, переход к следующему товару (111 описаний); очередь продолжится",
-    "iphone_17_pro_max: очередь проверки, переход к следующему товару (74 описаний); очередь продолжится",
-    "samsung_odyssey_oled_g6_500hz_auc: search_deferred",
-    "4050_oled_auc: search_deferred",
-    "samsung_odyssey_oled_g6_500hz_buy: очередь проверки, переход к следующему товару (16 описаний); очередь продолжится",
-    "sony_wh_1000xm6_auc: очередь проверки, переход к следующему товару (2 описаний); очередь продолжится",
-    "4050_oled_buy: search_deferred",
-    "4050_oled_buy: проверка не завершена по времени (5 описаний); очередь продолжится",
+    "logitech_superlight_2_dex_buy: очередь проверки, переход к следующему товару (51 описаний); очередь продолжится",
+    "pixel_9_pro_xl: search_deferred",
+    "pixel_9_pro_xl: очередь проверки, переход к следующему товару (63 описаний); очередь продолжится",
+    "lg_ultragear_oled_480hz_auc: search_deferred",
+    "redmagic_11s_pro_auc: search_deferred",
+    "redmagic_11_pro_auc: search_deferred",
+    "redmagic_12_buy: очередь проверки, переход к следующему товару (3 описаний); очередь продолжится",
+    "sony_ult_wear_auc: search_deferred",
+    "4080_pc_auc: search_deferred",
+    "4080_pc_buy: search_deferred",
+    "4080_pc_buy: очередь проверки, переход к следующему товару (9 описаний); очередь продолжится",
+    "lg_ultragear_oled_480hz_buy: очередь проверки, переход к следующему товару (25 описаний); очередь продолжится",
+    "logitech_superlight_2_std_buy: проверка не завершена по времени (114 описаний); очередь продолжится",
+    "ps5_pro_auc: проверка не завершена по времени (35 описаний); очередь продолжится",
     "Проверка не завершена по времени; сохранённая очередь продолжится в следующем проходе"
   ],
-  "searchIssueCount": 0,
-  "searchIssues": [],
+  "searchIssueCount": 3,
+  "searchIssues": [
+    {
+      "searchId": "redmagic_11s_pro_buy",
+      "searchName": "Redmagic 11S Pro",
+      "code": "details_unavailable",
+      "message": "Не удалось полностью проверить описание или цену"
+    },
+    {
+      "searchId": "4080_pc_auc",
+      "searchName": "4080 (pc, rechner, computer, desktop, gaming pc)",
+      "code": "details_unavailable",
+      "message": "Не удалось полностью проверить описание или цену"
+    },
+    {
+      "searchId": "ps5_pro_auc",
+      "searchName": "(playstation 5 pro, ps5 pro)",
+      "code": "unknown",
+      "message": "Проверка поиска не завершена; повторится"
+    }
+  ],
   "lastPass": {
-    "startedAt": "2027-01-01T11:15:05+00:00",
-    "finishedAt": "2027-01-01T11:21:08+00:00",
-    "searchesAttempted": 13,
-    "searchesSucceeded": 5,
-    "candidatesReceived": 513,
+    "startedAt": "2027-01-01T11:21:47+00:00",
+    "finishedAt": "2027-01-01T11:27:46+00:00",
+    "searchesAttempted": 14,
+    "searchesSucceeded": 6,
+    "candidatesReceived": 1162,
     "descriptionsVerified": 15,
     "notificationsConfirmed": 0
   },
   "searchCoverage": {
     "activeSearches": 48,
     "attemptedSearches": 48,
-    "within15Minutes": 29,
+    "within15Minutes": 32,
     "neverAttempted": 0,
-    "oldestAttemptAt": "2027-01-01T10:51:07+00:00",
-    "oldestAttemptAgeSeconds": 1801,
+    "oldestAttemptAt": "2027-01-01T10:57:47+00:00",
+    "oldestAttemptAgeSeconds": 1800,
     "successfulSearches": 48,
     "successfulWithin15Minutes": 13,
     "withoutRecordedSuccess": 0,
@@ -53,197 +72,197 @@
     "searches": [
       {
         "searchId": "4050_oled_auc",
-        "lastAttemptAgeSeconds": 95,
-        "lastSuccessAgeSeconds": 1521296,
-        "lastResultsAgeSeconds": 1348127,
+        "lastAttemptAgeSeconds": 493,
+        "lastSuccessAgeSeconds": 1521694,
+        "lastResultsAgeSeconds": 1348525,
         "lastReceived": 0,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.605
       },
       {
         "searchId": "4050_oled_buy",
-        "lastAttemptAgeSeconds": 1,
-        "lastSuccessAgeSeconds": 1319,
-        "lastResultsAgeSeconds": 1,
+        "lastAttemptAgeSeconds": 400,
+        "lastSuccessAgeSeconds": 1718,
+        "lastResultsAgeSeconds": 400,
         "lastReceived": 5,
         "lastError": "search_deferred",
         "lastDurationSeconds": 19.878
       },
       {
         "searchId": "4060_oled_auc",
-        "lastAttemptAgeSeconds": 254,
-        "lastSuccessAgeSeconds": 254,
-        "lastResultsAgeSeconds": 254,
+        "lastAttemptAgeSeconds": 652,
+        "lastSuccessAgeSeconds": 652,
+        "lastResultsAgeSeconds": 652,
         "lastReceived": 1,
         "lastError": null,
         "lastDurationSeconds": 32.668
       },
       {
         "searchId": "4060_oled_buy",
-        "lastAttemptAgeSeconds": 454,
-        "lastSuccessAgeSeconds": 454,
-        "lastResultsAgeSeconds": 454,
+        "lastAttemptAgeSeconds": 853,
+        "lastSuccessAgeSeconds": 853,
+        "lastResultsAgeSeconds": 853,
         "lastReceived": 16,
         "lastError": null,
         "lastDurationSeconds": 32.631
       },
       {
         "searchId": "4080_pc_auc",
-        "lastAttemptAgeSeconds": 1297,
-        "lastSuccessAgeSeconds": 3110991,
-        "lastResultsAgeSeconds": 2780,
-        "lastReceived": 0,
+        "lastAttemptAgeSeconds": 109,
+        "lastSuccessAgeSeconds": 3111390,
+        "lastResultsAgeSeconds": 109,
+        "lastReceived": 1,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 6.425
+        "lastDurationSeconds": 13.065
       },
       {
         "searchId": "4080_pc_buy",
-        "lastAttemptAgeSeconds": 1181,
-        "lastSuccessAgeSeconds": 788904,
-        "lastResultsAgeSeconds": 1181,
-        "lastReceived": 145,
+        "lastAttemptAgeSeconds": 73,
+        "lastSuccessAgeSeconds": 789303,
+        "lastResultsAgeSeconds": 73,
+        "lastReceived": 535,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 33.623
+        "lastDurationSeconds": 27.001
       },
       {
         "searchId": "5070_ti_pc_auc",
-        "lastAttemptAgeSeconds": 415,
-        "lastSuccessAgeSeconds": 4545148,
-        "lastResultsAgeSeconds": 5111,
+        "lastAttemptAgeSeconds": 813,
+        "lastSuccessAgeSeconds": 4545547,
+        "lastResultsAgeSeconds": 5510,
         "lastReceived": 0,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.483
       },
       {
         "searchId": "5070_ti_pc_buy",
-        "lastAttemptAgeSeconds": 321,
-        "lastSuccessAgeSeconds": 4544809,
-        "lastResultsAgeSeconds": 321,
+        "lastAttemptAgeSeconds": 720,
+        "lastSuccessAgeSeconds": 4545208,
+        "lastResultsAgeSeconds": 720,
         "lastReceived": 109,
         "lastError": "search_deferred",
         "lastDurationSeconds": 33.582
       },
       {
         "searchId": "asus_vivobook_14x_oled_auc",
-        "lastAttemptAgeSeconds": 215,
-        "lastSuccessAgeSeconds": 1514222,
-        "lastResultsAgeSeconds": 2929867,
+        "lastAttemptAgeSeconds": 614,
+        "lastSuccessAgeSeconds": 1514621,
+        "lastResultsAgeSeconds": 2930265,
         "lastReceived": 0,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.502
       },
       {
         "searchId": "asus_vivobook_14x_oled_buy",
-        "lastAttemptAgeSeconds": 576,
-        "lastSuccessAgeSeconds": 576,
-        "lastResultsAgeSeconds": 576,
+        "lastAttemptAgeSeconds": 974,
+        "lastSuccessAgeSeconds": 974,
+        "lastResultsAgeSeconds": 974,
         "lastReceived": 8,
         "lastError": null,
         "lastDurationSeconds": 19.744
       },
       {
         "searchId": "iphone_17_pro_max",
-        "lastAttemptAgeSeconds": 120,
-        "lastSuccessAgeSeconds": 120,
-        "lastResultsAgeSeconds": 120,
+        "lastAttemptAgeSeconds": 518,
+        "lastSuccessAgeSeconds": 518,
+        "lastResultsAgeSeconds": 518,
         "lastReceived": 209,
         "lastError": null,
         "lastDurationSeconds": 27.023
       },
       {
         "searchId": "lg_ultragear_oled_480hz_auc",
-        "lastAttemptAgeSeconds": 1702,
-        "lastSuccessAgeSeconds": 4546946,
-        "lastResultsAgeSeconds": 1698690,
+        "lastAttemptAgeSeconds": 245,
+        "lastSuccessAgeSeconds": 4547345,
+        "lastResultsAgeSeconds": 1699089,
         "lastReceived": 0,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 6.537
+        "lastDurationSeconds": 6.505
       },
       {
         "searchId": "lg_ultragear_oled_480hz_buy",
-        "lastAttemptAgeSeconds": 1474,
-        "lastSuccessAgeSeconds": 1474,
-        "lastResultsAgeSeconds": 1474,
-        "lastReceived": 26,
+        "lastAttemptAgeSeconds": 36,
+        "lastSuccessAgeSeconds": 36,
+        "lastResultsAgeSeconds": 36,
+        "lastReceived": 28,
         "lastError": null,
-        "lastDurationSeconds": 19.96
+        "lastDurationSeconds": 19.854
       },
       {
         "searchId": "logitech_superlight_2_dex_auc",
-        "lastAttemptAgeSeconds": 673,
-        "lastSuccessAgeSeconds": 299852,
-        "lastResultsAgeSeconds": 673,
+        "lastAttemptAgeSeconds": 1072,
+        "lastSuccessAgeSeconds": 300251,
+        "lastResultsAgeSeconds": 1072,
         "lastReceived": 3,
         "lastError": "search_deferred",
         "lastDurationSeconds": 13.062
       },
       {
         "searchId": "logitech_superlight_2_dex_buy",
-        "lastAttemptAgeSeconds": 1788,
-        "lastSuccessAgeSeconds": 1788,
-        "lastResultsAgeSeconds": 1788,
+        "lastAttemptAgeSeconds": 339,
+        "lastSuccessAgeSeconds": 339,
+        "lastResultsAgeSeconds": 339,
         "lastReceived": 67,
         "lastError": null,
-        "lastDurationSeconds": 13.291
+        "lastDurationSeconds": 13.427
       },
       {
         "searchId": "logitech_superlight_2_std_auc",
-        "lastAttemptAgeSeconds": 599,
-        "lastSuccessAgeSeconds": 599,
-        "lastResultsAgeSeconds": 599,
+        "lastAttemptAgeSeconds": 998,
+        "lastSuccessAgeSeconds": 998,
+        "lastResultsAgeSeconds": 998,
         "lastReceived": 9,
         "lastError": null,
         "lastDurationSeconds": 13.085
       },
       {
         "searchId": "logitech_superlight_2_std_buy",
-        "lastAttemptAgeSeconds": 1443,
-        "lastSuccessAgeSeconds": 1443,
-        "lastResultsAgeSeconds": 1443,
-        "lastReceived": 239,
+        "lastAttemptAgeSeconds": 11,
+        "lastSuccessAgeSeconds": 11,
+        "lastResultsAgeSeconds": 11,
+        "lastReceived": 222,
         "lastError": null,
-        "lastDurationSeconds": 14.347
+        "lastDurationSeconds": 8.811
       },
       {
         "searchId": "logitech_superstrike_auc",
-        "lastAttemptAgeSeconds": 704,
-        "lastSuccessAgeSeconds": 3110963,
-        "lastResultsAgeSeconds": 704,
+        "lastAttemptAgeSeconds": 1102,
+        "lastSuccessAgeSeconds": 3111362,
+        "lastResultsAgeSeconds": 1102,
         "lastReceived": 5,
         "lastError": "search_deferred",
         "lastDurationSeconds": 26.566
       },
       {
         "searchId": "logitech_superstrike_buy",
-        "lastAttemptAgeSeconds": 511,
-        "lastSuccessAgeSeconds": 511,
-        "lastResultsAgeSeconds": 511,
+        "lastAttemptAgeSeconds": 909,
+        "lastSuccessAgeSeconds": 909,
+        "lastResultsAgeSeconds": 909,
         "lastReceived": 127,
         "lastError": null,
         "lastDurationSeconds": 33.427
       },
       {
         "searchId": "nubia_z70_ultra_auc",
-        "lastAttemptAgeSeconds": 487,
-        "lastSuccessAgeSeconds": 4543229,
-        "lastResultsAgeSeconds": 487,
+        "lastAttemptAgeSeconds": 886,
+        "lastSuccessAgeSeconds": 4543628,
+        "lastResultsAgeSeconds": 886,
         "lastReceived": 1,
         "lastError": "search_deferred",
         "lastDurationSeconds": 13.007
       },
       {
         "searchId": "nubia_z70_ultra_buy",
-        "lastAttemptAgeSeconds": 762,
-        "lastSuccessAgeSeconds": 2596,
-        "lastResultsAgeSeconds": 762,
+        "lastAttemptAgeSeconds": 1161,
+        "lastSuccessAgeSeconds": 2995,
+        "lastResultsAgeSeconds": 1161,
         "lastReceived": 29,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.597
       },
       {
         "searchId": "nubia_z70s_ultra_auc",
-        "lastAttemptAgeSeconds": 1394,
-        "lastSuccessAgeSeconds": 4544049,
+        "lastAttemptAgeSeconds": 1793,
+        "lastSuccessAgeSeconds": 4544448,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -251,35 +270,35 @@
       },
       {
         "searchId": "nubia_z70s_ultra_buy",
-        "lastAttemptAgeSeconds": 1375,
-        "lastSuccessAgeSeconds": 1375,
-        "lastResultsAgeSeconds": 1375,
+        "lastAttemptAgeSeconds": 1773,
+        "lastSuccessAgeSeconds": 1773,
+        "lastResultsAgeSeconds": 1773,
         "lastReceived": 6,
         "lastError": null,
         "lastDurationSeconds": 19.764
       },
       {
         "searchId": "nubia_z80_ultra_auc",
-        "lastAttemptAgeSeconds": 730,
-        "lastSuccessAgeSeconds": 2735948,
-        "lastResultsAgeSeconds": 943411,
+        "lastAttemptAgeSeconds": 1129,
+        "lastSuccessAgeSeconds": 2736347,
+        "lastResultsAgeSeconds": 943809,
         "lastReceived": 0,
         "lastError": "search_deferred",
         "lastDurationSeconds": 6.475
       },
       {
         "searchId": "nubia_z80_ultra_buy",
-        "lastAttemptAgeSeconds": 940,
-        "lastSuccessAgeSeconds": 940,
-        "lastResultsAgeSeconds": 940,
+        "lastAttemptAgeSeconds": 1338,
+        "lastSuccessAgeSeconds": 1338,
+        "lastResultsAgeSeconds": 1338,
         "lastReceived": 32,
         "lastError": null,
         "lastDurationSeconds": 13.179
       },
       {
         "searchId": "nubia_z80_ultra_leading_auc",
-        "lastAttemptAgeSeconds": 401,
-        "lastSuccessAgeSeconds": 4544822,
+        "lastAttemptAgeSeconds": 800,
+        "lastSuccessAgeSeconds": 4545221,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -287,8 +306,8 @@
       },
       {
         "searchId": "nubia_z80_ultra_leading_buy",
-        "lastAttemptAgeSeconds": 408,
-        "lastSuccessAgeSeconds": 3110982,
+        "lastAttemptAgeSeconds": 807,
+        "lastSuccessAgeSeconds": 3111380,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -296,125 +315,125 @@
       },
       {
         "searchId": "pixel_5_auc",
-        "lastAttemptAgeSeconds": 232,
-        "lastSuccessAgeSeconds": 232,
-        "lastResultsAgeSeconds": 232,
+        "lastAttemptAgeSeconds": 631,
+        "lastSuccessAgeSeconds": 631,
+        "lastResultsAgeSeconds": 631,
         "lastReceived": 29,
         "lastError": null,
         "lastDurationSeconds": 19.774
       },
       {
         "searchId": "pixel_5_buy",
-        "lastAttemptAgeSeconds": 546,
-        "lastSuccessAgeSeconds": 546,
-        "lastResultsAgeSeconds": 546,
+        "lastAttemptAgeSeconds": 945,
+        "lastSuccessAgeSeconds": 945,
+        "lastResultsAgeSeconds": 945,
         "lastReceived": 203,
         "lastError": null,
         "lastDurationSeconds": 20.58
       },
       {
         "searchId": "pixel_9_pro_xl",
-        "lastAttemptAgeSeconds": 808,
-        "lastSuccessAgeSeconds": 2452,
-        "lastResultsAgeSeconds": 808,
+        "lastAttemptAgeSeconds": 288,
+        "lastSuccessAgeSeconds": 2851,
+        "lastResultsAgeSeconds": 288,
         "lastReceived": 131,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 33.56
+        "lastDurationSeconds": 33.708
       },
       {
         "searchId": "ps5_pro_auc",
-        "lastAttemptAgeSeconds": 1418,
-        "lastSuccessAgeSeconds": 1418,
-        "lastResultsAgeSeconds": 1418,
-        "lastReceived": 48,
+        "lastAttemptAgeSeconds": 1,
+        "lastSuccessAgeSeconds": 1,
+        "lastResultsAgeSeconds": 1,
+        "lastReceived": 84,
         "lastError": null,
-        "lastDurationSeconds": 13.576
+        "lastDurationSeconds": 4.771
       },
       {
         "searchId": "ps5_pro_buy",
-        "lastAttemptAgeSeconds": 859,
-        "lastSuccessAgeSeconds": 859,
-        "lastResultsAgeSeconds": 859,
+        "lastAttemptAgeSeconds": 1257,
+        "lastSuccessAgeSeconds": 1257,
+        "lastResultsAgeSeconds": 1257,
         "lastReceived": 201,
         "lastError": null,
         "lastDurationSeconds": 13.484
       },
       {
         "searchId": "ray_ban_meta_gen_2",
-        "lastAttemptAgeSeconds": 297,
-        "lastSuccessAgeSeconds": 4544877,
-        "lastResultsAgeSeconds": 297,
+        "lastAttemptAgeSeconds": 695,
+        "lastSuccessAgeSeconds": 4545276,
+        "lastResultsAgeSeconds": 695,
         "lastReceived": 4,
         "lastError": "search_deferred",
         "lastDurationSeconds": 13.274
       },
       {
         "searchId": "redmagic_11_pro_auc",
-        "lastAttemptAgeSeconds": 1597,
-        "lastSuccessAgeSeconds": 1245891,
-        "lastResultsAgeSeconds": 825695,
+        "lastAttemptAgeSeconds": 190,
+        "lastSuccessAgeSeconds": 1246289,
+        "lastResultsAgeSeconds": 826093,
         "lastReceived": 0,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 6.493
+        "lastDurationSeconds": 6.54
       },
       {
         "searchId": "redmagic_11_pro_buy",
-        "lastAttemptAgeSeconds": 1095,
-        "lastSuccessAgeSeconds": 1095,
-        "lastResultsAgeSeconds": 1095,
+        "lastAttemptAgeSeconds": 1494,
+        "lastSuccessAgeSeconds": 1494,
+        "lastResultsAgeSeconds": 1494,
         "lastReceived": 45,
         "lastError": null,
         "lastDurationSeconds": 20.149
       },
       {
         "searchId": "redmagic_11s_pro_auc",
-        "lastAttemptAgeSeconds": 995,
-        "lastSuccessAgeSeconds": 4220928,
-        "lastResultsAgeSeconds": 1261729,
+        "lastAttemptAgeSeconds": 239,
+        "lastSuccessAgeSeconds": 4221327,
+        "lastResultsAgeSeconds": 1262128,
         "lastReceived": 0,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 6.439
+        "lastDurationSeconds": 6.386
       },
       {
         "searchId": "redmagic_11s_pro_buy",
-        "lastAttemptAgeSeconds": 969,
-        "lastSuccessAgeSeconds": 969,
-        "lastResultsAgeSeconds": 969,
+        "lastAttemptAgeSeconds": 213,
+        "lastSuccessAgeSeconds": 213,
+        "lastResultsAgeSeconds": 213,
         "lastReceived": 17,
         "lastError": null,
-        "lastDurationSeconds": 26.212
+        "lastDurationSeconds": 26.05
       },
       {
         "searchId": "redmagic_12_auc",
-        "lastAttemptAgeSeconds": 424,
-        "lastSuccessAgeSeconds": 424,
-        "lastResultsAgeSeconds": 424,
+        "lastAttemptAgeSeconds": 823,
+        "lastSuccessAgeSeconds": 823,
+        "lastResultsAgeSeconds": 823,
         "lastReceived": 3,
         "lastError": null,
         "lastDurationSeconds": 19.763
       },
       {
         "searchId": "redmagic_12_buy",
-        "lastAttemptAgeSeconds": 1577,
-        "lastSuccessAgeSeconds": 1577,
-        "lastResultsAgeSeconds": 1577,
+        "lastAttemptAgeSeconds": 170,
+        "lastSuccessAgeSeconds": 170,
+        "lastResultsAgeSeconds": 170,
         "lastReceived": 74,
         "lastError": null,
-        "lastDurationSeconds": 19.996
+        "lastDurationSeconds": 19.849
       },
       {
         "searchId": "samsung_galaxy_s25_edge",
-        "lastAttemptAgeSeconds": 187,
-        "lastSuccessAgeSeconds": 4545627,
-        "lastResultsAgeSeconds": 187,
+        "lastAttemptAgeSeconds": 586,
+        "lastSuccessAgeSeconds": 4546026,
+        "lastResultsAgeSeconds": 586,
         "lastReceived": 133,
         "lastError": "search_deferred",
         "lastDurationSeconds": 27.396
       },
       {
         "searchId": "samsung_odyssey_oled_g6_500hz_auc",
-        "lastAttemptAgeSeconds": 101,
-        "lastSuccessAgeSeconds": 4544252,
+        "lastAttemptAgeSeconds": 500,
+        "lastSuccessAgeSeconds": 4544651,
         "lastResultsAgeSeconds": null,
         "lastReceived": 0,
         "lastError": "search_deferred",
@@ -422,63 +441,63 @@
       },
       {
         "searchId": "samsung_odyssey_oled_g6_500hz_buy",
-        "lastAttemptAgeSeconds": 75,
-        "lastSuccessAgeSeconds": 75,
-        "lastResultsAgeSeconds": 75,
+        "lastAttemptAgeSeconds": 474,
+        "lastSuccessAgeSeconds": 474,
+        "lastResultsAgeSeconds": 474,
         "lastReceived": 18,
         "lastError": null,
         "lastDurationSeconds": 19.661
       },
       {
         "searchId": "samsung_s24_ultra_auc",
-        "lastAttemptAgeSeconds": 381,
-        "lastSuccessAgeSeconds": 2174,
-        "lastResultsAgeSeconds": 381,
+        "lastAttemptAgeSeconds": 780,
+        "lastSuccessAgeSeconds": 2572,
+        "lastResultsAgeSeconds": 780,
         "lastReceived": 30,
         "lastError": "search_deferred",
         "lastDurationSeconds": 19.798
       },
       {
         "searchId": "samsung_s24_ultra_buy",
-        "lastAttemptAgeSeconds": 1270,
-        "lastSuccessAgeSeconds": 1270,
-        "lastResultsAgeSeconds": 1270,
+        "lastAttemptAgeSeconds": 1668,
+        "lastSuccessAgeSeconds": 1668,
+        "lastResultsAgeSeconds": 1668,
         "lastReceived": 205,
         "lastError": null,
         "lastDurationSeconds": 27.549
       },
       {
         "searchId": "sony_ult_wear_auc",
-        "lastAttemptAgeSeconds": 1555,
-        "lastSuccessAgeSeconds": 4544108,
-        "lastResultsAgeSeconds": 1555,
+        "lastAttemptAgeSeconds": 131,
+        "lastSuccessAgeSeconds": 4544507,
+        "lastResultsAgeSeconds": 131,
         "lastReceived": 3,
         "lastError": "search_deferred",
-        "lastDurationSeconds": 13.265
+        "lastDurationSeconds": 20.203
       },
       {
         "searchId": "sony_ult_wear_buy",
-        "lastAttemptAgeSeconds": 890,
-        "lastSuccessAgeSeconds": 890,
-        "lastResultsAgeSeconds": 890,
+        "lastAttemptAgeSeconds": 1289,
+        "lastSuccessAgeSeconds": 1289,
+        "lastResultsAgeSeconds": 1289,
         "lastReceived": 298,
         "lastError": null,
         "lastDurationSeconds": 33.432
       },
       {
         "searchId": "sony_wh_1000xm6_auc",
-        "lastAttemptAgeSeconds": 32,
-        "lastSuccessAgeSeconds": 32,
-        "lastResultsAgeSeconds": 32,
+        "lastAttemptAgeSeconds": 430,
+        "lastSuccessAgeSeconds": 430,
+        "lastResultsAgeSeconds": 430,
         "lastReceived": 5,
         "lastError": null,
         "lastDurationSeconds": 32.552
       },
       {
         "searchId": "sony_wh_1000xm6_buy",
-        "lastAttemptAgeSeconds": 1142,
-        "lastSuccessAgeSeconds": 15780,
-        "lastResultsAgeSeconds": 1142,
+        "lastAttemptAgeSeconds": 1541,
+        "lastSuccessAgeSeconds": 16178,
+        "lastResultsAgeSeconds": 1541,
         "lastReceived": 276,
         "lastError": "search_deferred",
         "lastDurationSeconds": 27.571
@@ -491,58 +510,58 @@
   "activeSearches": 48,
   "configFingerprint": "cee9fc00159f9cb93fcf5d2609a7ff34a603d137109b7af91fafb6c78b61cfc3",
   "schedule": {
-    "searchesPerMinute": 1.98,
+    "searchesPerMinute": 2.16,
     "passMinutes": 6.5,
     "priorityMaxWeight": 8.0,
     "intervalsMinutes": {
-      "redmagic_12_buy": 44.9,
-      "redmagic_12_auc": 44.9,
-      "pixel_9_pro_xl": 10.4,
-      "ray_ban_meta_gen_2": 8.5,
-      "samsung_galaxy_s25_edge": 23.8,
-      "iphone_17_pro_max": 6.6,
-      "samsung_odyssey_oled_g6_500hz_buy": 46.8,
-      "samsung_odyssey_oled_g6_500hz_auc": 46.8,
-      "sony_ult_wear_buy": 52.6,
-      "sony_ult_wear_auc": 52.6,
-      "samsung_s24_ultra_buy": 50.7,
-      "samsung_s24_ultra_auc": 50.7,
-      "sony_wh_1000xm6_buy": 48.7,
-      "sony_wh_1000xm6_auc": 48.7,
-      "redmagic_11_pro_buy": 44.9,
-      "redmagic_11_pro_auc": 44.9,
-      "redmagic_11s_pro_buy": 12.3,
-      "redmagic_11s_pro_auc": 12.3,
-      "nubia_z80_ultra_buy": 33.4,
-      "nubia_z80_ultra_auc": 33.4,
-      "nubia_z80_ultra_leading_buy": 41.1,
-      "nubia_z80_ultra_leading_auc": 41.1,
-      "nubia_z70_ultra_buy": 37.2,
-      "nubia_z70_ultra_auc": 37.2,
-      "nubia_z70s_ultra_buy": 39.2,
-      "nubia_z70s_ultra_auc": 39.2,
-      "pixel_5_buy": 29.6,
-      "pixel_5_auc": 29.6,
-      "logitech_superstrike_buy": 35.3,
-      "logitech_superstrike_auc": 35.3,
-      "logitech_superlight_2_std_buy": 25.7,
-      "logitech_superlight_2_std_auc": 25.7,
-      "logitech_superlight_2_dex_buy": 27.7,
-      "logitech_superlight_2_dex_auc": 27.7,
-      "ps5_pro_buy": 43.0,
-      "ps5_pro_auc": 43.0,
-      "lg_ultragear_oled_480hz_buy": 31.5,
-      "lg_ultragear_oled_480hz_auc": 31.5,
-      "4080_pc_buy": 20.0,
-      "4080_pc_auc": 20.0,
-      "4050_oled_buy": 16.2,
-      "4050_oled_auc": 16.2,
-      "4060_oled_buy": 18.1,
-      "4060_oled_auc": 18.1,
-      "5070_ti_pc_buy": 21.9,
-      "5070_ti_pc_auc": 21.9,
-      "asus_vivobook_14x_oled_buy": 14.2,
-      "asus_vivobook_14x_oled_auc": 14.2
+      "redmagic_12_buy": 41.3,
+      "redmagic_12_auc": 41.3,
+      "pixel_9_pro_xl": 9.6,
+      "ray_ban_meta_gen_2": 7.8,
+      "samsung_galaxy_s25_edge": 21.9,
+      "iphone_17_pro_max": 6.5,
+      "samsung_odyssey_oled_g6_500hz_buy": 43.0,
+      "samsung_odyssey_oled_g6_500hz_auc": 43.0,
+      "sony_ult_wear_buy": 48.3,
+      "sony_ult_wear_auc": 48.3,
+      "samsung_s24_ultra_buy": 46.6,
+      "samsung_s24_ultra_auc": 46.6,
+      "sony_wh_1000xm6_buy": 44.8,
+      "sony_wh_1000xm6_auc": 44.8,
+      "redmagic_11_pro_buy": 41.3,
+      "redmagic_11_pro_auc": 41.3,
+      "redmagic_11s_pro_buy": 11.3,
+      "redmagic_11s_pro_auc": 11.3,
+      "nubia_z80_ultra_buy": 30.7,
+      "nubia_z80_ultra_auc": 30.7,
+      "nubia_z80_ultra_leading_buy": 37.7,
+      "nubia_z80_ultra_leading_auc": 37.7,
+      "nubia_z70_ultra_buy": 34.2,
+      "nubia_z70_ultra_auc": 34.2,
+      "nubia_z70s_ultra_buy": 36.0,
+      "nubia_z70s_ultra_auc": 36.0,
+      "pixel_5_buy": 27.2,
+      "pixel_5_auc": 27.2,
+      "logitech_superstrike_buy": 32.5,
+      "logitech_superstrike_auc": 32.5,
+      "logitech_superlight_2_std_buy": 23.7,
+      "logitech_superlight_2_std_auc": 23.7,
+      "logitech_superlight_2_dex_buy": 25.4,
+      "logitech_superlight_2_dex_auc": 25.4,
+      "ps5_pro_buy": 39.5,
+      "ps5_pro_auc": 39.5,
+      "lg_ultragear_oled_480hz_buy": 28.9,
+      "lg_ultragear_oled_480hz_auc": 28.9,
+      "4080_pc_buy": 18.4,
+      "4080_pc_auc": 18.4,
+      "4050_oled_buy": 14.8,
+      "4050_oled_auc": 14.8,
+      "4060_oled_buy": 16.6,
+      "4060_oled_auc": 16.6,
+      "5070_ti_pc_buy": 20.1,
+      "5070_ti_pc_auc": 20.1,
+      "asus_vivobook_14x_oled_buy": 13.1,
+      "asus_vivobook_14x_oled_auc": 13.1
     }
   },
   "apiKeys": [
@@ -577,14 +596,14 @@
     {
       "label": "Ключ 3",
       "clientId": "…359a",
-      "used24h": 810,
+      "used24h": 930,
       "limit": 5000,
-      "percent": 16,
+      "percent": 19,
       "paused": false,
       "usageSource": "ebay_analytics",
-      "usageUpdatedAt": "2027-01-01T11:02:32+00:00",
+      "usageUpdatedAt": "2027-01-01T11:21:53+00:00",
       "usageError": null,
-      "remaining": 4190,
+      "remaining": 4070,
       "quotaResetAt": "2027-01-02T08:00:00+00:00",
       "windowSeconds": 86400
     }
@@ -599,7 +618,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 2,
       "excluded": 0,
@@ -1545,7 +1564,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 627.0,
       "count": 52,
       "excluded": 0,
@@ -1740,25 +1759,25 @@
           "excluded": 0,
           "items": [
             {
+              "itemId": "317591023278",
+              "title": "Google Pixel 9 Pro XL Dual-SIM 256GB Schwarz Obsidian Black",
+              "price": 856.19,
+              "observedAt": "2027-01-01T11:23:15+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "389223212307",
+              "title": "Google Pixel 9 Pro XL 128GB Hazel",
+              "price": 736.19,
+              "observedAt": "2027-01-01T11:23:15+00:00",
+              "condition": "used"
+            },
+            {
               "itemId": "127651642643",
               "title": "Google Pixel 9 Pro XL 256GB Hazel",
               "price": 675.19,
               "observedAt": "2027-01-01T11:07:59+00:00",
               "condition": "used"
-            },
-            {
-              "itemId": "227226124154",
-              "title": "Google Pixel 9 Pro XL 128GB + Pixel Watch 3 45mm",
-              "price": 656.19,
-              "observedAt": "2027-01-01T10:54:04+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "127671779730",
-              "title": "Handy Smartphone GOOGLE Pixel 9 Pro XL 5G 6,8\" 16+128GB Obsidian Black Schwarz",
-              "price": 646.19,
-              "observedAt": "2027-01-01T10:54:04+00:00",
-              "condition": "new"
             }
           ],
           "itemsTruncated": true,
@@ -1869,24 +1888,24 @@
           "excluded": 3,
           "items": [
             {
+              "itemId": "317591023278",
+              "title": "Google Pixel 9 Pro XL Dual-SIM 256GB Schwarz Obsidian Black",
+              "price": 856.19,
+              "observedAt": "2027-01-01T11:23:15+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "389223212307",
+              "title": "Google Pixel 9 Pro XL 128GB Hazel",
+              "price": 736.19,
+              "observedAt": "2027-01-01T11:23:15+00:00",
+              "condition": "used"
+            },
+            {
               "itemId": "127651642643",
               "title": "Google Pixel 9 Pro XL 256GB Hazel",
               "price": 675.19,
               "observedAt": "2027-01-01T11:07:59+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "127671779730",
-              "title": "Handy Smartphone GOOGLE Pixel 9 Pro XL 5G 6,8\" 16+128GB Obsidian Black Schwarz",
-              "price": 646.19,
-              "observedAt": "2027-01-01T10:54:04+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "227226124154",
-              "title": "Google Pixel 9 Pro XL 128GB + Pixel Watch 3 45mm",
-              "price": 656.19,
-              "observedAt": "2027-01-01T10:54:04+00:00",
               "condition": "used"
             }
           ],
@@ -2000,6 +2019,13 @@
           "conditionExcludedOther": 18,
           "items": [
             {
+              "itemId": "389223212307",
+              "title": "Google Pixel 9 Pro XL 128GB Hazel",
+              "price": 736.19,
+              "observedAt": "2027-01-01T11:23:15+00:00",
+              "condition": "used"
+            },
+            {
               "itemId": "127651642643",
               "title": "Google Pixel 9 Pro XL 256GB Hazel",
               "price": 675.19,
@@ -2011,13 +2037,6 @@
               "title": "Google Pixel 9 Pro XL 128GB + Pixel Watch 3 45mm",
               "price": 656.19,
               "observedAt": "2027-01-01T10:54:04+00:00",
-              "condition": "used"
-            },
-            {
-              "itemId": "178144798833",
-              "title": "Google Pixel 9 Pro XL 128GB Hazel ohne Simlock",
-              "price": 506.19,
-              "observedAt": "2027-01-01T10:40:33+00:00",
               "condition": "used"
             }
           ],
@@ -2262,6 +2281,13 @@
           "conditionExcludedOther": 34,
           "items": [
             {
+              "itemId": "317591023278",
+              "title": "Google Pixel 9 Pro XL Dual-SIM 256GB Schwarz Obsidian Black",
+              "price": 856.19,
+              "observedAt": "2027-01-01T11:23:15+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "127671779730",
               "title": "Handy Smartphone GOOGLE Pixel 9 Pro XL 5G 6,8\" 16+128GB Obsidian Black Schwarz",
               "price": 646.19,
@@ -2272,13 +2298,6 @@
               "itemId": "137482442044",
               "title": "Google Pixel 9 Pro XL 512GB Obsidian 5G Dual-SIM Handy Smartphone NEU + OVP",
               "price": 899.0,
-              "observedAt": "2027-01-01T10:28:36+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "800267017350",
-              "title": "Google Pixel 9 Pro XL 128GB schwarz 5G Android Smartphone 6,8 Zoll 50 Megapixel",
-              "price": 649.0,
               "observedAt": "2027-01-01T10:28:36+00:00",
               "condition": "new"
             }
@@ -2393,6 +2412,13 @@
           "conditionExcludedOther": 71,
           "items": [
             {
+              "itemId": "317591023278",
+              "title": "Google Pixel 9 Pro XL Dual-SIM 256GB Schwarz Obsidian Black",
+              "price": 856.19,
+              "observedAt": "2027-01-01T11:23:15+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "127671779730",
               "title": "Handy Smartphone GOOGLE Pixel 9 Pro XL 5G 6,8\" 16+128GB Obsidian Black Schwarz",
               "price": 646.19,
@@ -2403,13 +2429,6 @@
               "itemId": "137482442044",
               "title": "Google Pixel 9 Pro XL 512GB Obsidian 5G Dual-SIM Handy Smartphone NEU + OVP",
               "price": 899.0,
-              "observedAt": "2027-01-01T10:28:36+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "800267017350",
-              "title": "Google Pixel 9 Pro XL 128GB schwarz 5G Android Smartphone 6,8 Zoll 50 Megapixel",
-              "price": 649.0,
               "observedAt": "2027-01-01T10:28:36+00:00",
               "condition": "new"
             }
@@ -2526,7 +2545,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 356.18,
       "count": 25,
       "excluded": 0,
@@ -3507,7 +3526,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 667.595,
       "count": 90,
       "excluded": 22,
@@ -4488,7 +4507,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 1093.2150000000001,
       "count": 100,
       "excluded": 2,
@@ -5470,7 +5489,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 851.8,
       "count": 17,
       "excluded": 0,
@@ -6408,7 +6427,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 119.36500000000001,
       "count": 56,
       "excluded": 0,
@@ -7390,7 +7409,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 542.79,
       "count": 93,
       "excluded": 7,
@@ -8372,7 +8391,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 334.71,
       "count": 111,
       "excluded": 0,
@@ -9354,7 +9373,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 1107.49,
       "count": 7,
       "excluded": 0,
@@ -10336,7 +10355,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 1,
       "excluded": 0,
@@ -10534,7 +10553,7 @@
               "itemId": "307363548740",
               "title": "ZTE nubia RedMagic 11S Pro 12/256G Snapdragon 8 Elite Gen 5 Gaming-Smartphone ",
               "price": 805.76,
-              "observedAt": "2027-01-01T11:05:15+00:00",
+              "observedAt": "2027-01-01T11:24:30+00:00",
               "condition": "used"
             }
           ],
@@ -10649,7 +10668,7 @@
               "itemId": "307363548740",
               "title": "ZTE nubia RedMagic 11S Pro 12/256G Snapdragon 8 Elite Gen 5 Gaming-Smartphone ",
               "price": 805.76,
-              "observedAt": "2027-01-01T11:05:15+00:00",
+              "observedAt": "2027-01-01T11:24:30+00:00",
               "condition": "used"
             },
             {
@@ -10773,7 +10792,7 @@
               "itemId": "307363548740",
               "title": "ZTE nubia RedMagic 11S Pro 12/256G Snapdragon 8 Elite Gen 5 Gaming-Smartphone ",
               "price": 805.76,
-              "observedAt": "2027-01-01T11:05:15+00:00",
+              "observedAt": "2027-01-01T11:24:30+00:00",
               "condition": "used"
             }
           ],
@@ -10890,7 +10909,7 @@
               "itemId": "307363548740",
               "title": "ZTE nubia RedMagic 11S Pro 12/256G Snapdragon 8 Elite Gen 5 Gaming-Smartphone ",
               "price": 805.76,
-              "observedAt": "2027-01-01T11:05:15+00:00",
+              "observedAt": "2027-01-01T11:24:30+00:00",
               "condition": "used"
             }
           ],
@@ -11233,7 +11252,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 1,
       "excluded": 0,
@@ -12158,7 +12177,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 0,
       "excluded": 0,
@@ -13008,7 +13027,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 549.0,
       "count": 5,
       "excluded": 0,
@@ -13976,7 +13995,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 2,
       "excluded": 0,
@@ -14916,7 +14935,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 2,
       "excluded": 0,
@@ -15849,7 +15868,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 180.43,
       "count": 112,
       "excluded": 1,
@@ -16831,7 +16850,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 99.0,
       "count": 126,
       "excluded": 20,
@@ -17155,6 +17174,13 @@
           "excluded": 8,
           "items": [
             {
+              "itemId": "307355425982",
+              "title": "Logitech G PRO X SUPERLIGHT 2 - Wireless Gaming Maus - Weiß -",
+              "price": 202.91,
+              "observedAt": "2027-01-01T11:27:41+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "307355578261",
               "title": "Logitech G PRO X SUPERLIGHT 2 - Wireless Gaming Maus -",
               "price": 176.89,
@@ -17165,13 +17191,6 @@
               "itemId": "227681830152",
               "title": "Logitech G Pro X Superlight 2 Lightspeed Gaming Maus Weiß Kabellos",
               "price": 99.0,
-              "observedAt": "2027-01-01T10:26:58+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "257921577573",
-              "title": "Logitech G Pro X Superlight 2 Lightspeed Gaming Maus Cyan kabellos",
-              "price": 89.99,
               "observedAt": "2027-01-01T10:26:58+00:00",
               "condition": "new"
             }
@@ -17548,6 +17567,13 @@
           "conditionExcludedOther": 45,
           "items": [
             {
+              "itemId": "307355425982",
+              "title": "Logitech G PRO X SUPERLIGHT 2 - Wireless Gaming Maus - Weiß -",
+              "price": 202.91,
+              "observedAt": "2027-01-01T11:27:41+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "307355578261",
               "title": "Logitech G PRO X SUPERLIGHT 2 - Wireless Gaming Maus -",
               "price": 176.89,
@@ -17558,13 +17584,6 @@
               "itemId": "227681830152",
               "title": "Logitech G Pro X Superlight 2 Lightspeed Gaming Maus Weiß Kabellos",
               "price": 99.0,
-              "observedAt": "2027-01-01T10:26:58+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "257921577573",
-              "title": "Logitech G Pro X Superlight 2 Lightspeed Gaming Maus Cyan kabellos",
-              "price": 89.99,
               "observedAt": "2027-01-01T10:26:58+00:00",
               "condition": "new"
             }
@@ -17679,6 +17698,13 @@
           "conditionExcludedOther": 81,
           "items": [
             {
+              "itemId": "307355425982",
+              "title": "Logitech G PRO X SUPERLIGHT 2 - Wireless Gaming Maus - Weiß -",
+              "price": 202.91,
+              "observedAt": "2027-01-01T11:27:41+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "307355964720",
               "title": "Logitech G PRO X SUPERLIGHT 2 - Wireless Gaming Maus",
               "price": 257.57,
@@ -17690,13 +17716,6 @@
               "title": "Logitech G PRO X SUPERLIGHT 2 - Wireless Gaming Maus -",
               "price": 176.89,
               "observedAt": "2027-01-01T10:57:16+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "227681830152",
-              "title": "Logitech G Pro X Superlight 2 Lightspeed Gaming Maus Weiß Kabellos",
-              "price": 99.0,
-              "observedAt": "2027-01-01T10:26:58+00:00",
               "condition": "new"
             }
           ],
@@ -17813,7 +17832,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 148.95,
       "count": 53,
       "excluded": 2,
@@ -18008,24 +18027,24 @@
           "excluded": 2,
           "items": [
             {
+              "itemId": "880225174543",
+              "title": "Logitech PRO X Superlight 2 Dex, Schwarz #1907035",
+              "price": 128.99,
+              "observedAt": "2027-01-01T11:22:25+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "880225174549",
+              "title": "Logitech PRO X Superlight 2 Dex, Weiß #1906836",
+              "price": 166.99,
+              "observedAt": "2027-01-01T11:22:25+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "407462066693",
               "title": "Logitech 910-007365 PRO X SUPERLIGHT 2 DEX Weiß Maus",
               "price": 184.95,
               "observedAt": "2027-01-01T10:51:24+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "920301641275",
-              "title": "Logitech 910-007374 PRO X SUPERLIGHT 2 DEX Magenta Maus -",
-              "price": 236.95,
-              "observedAt": "2027-01-01T10:51:24+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "287003433690",
-              "title": "Logitech G PRO X SUPERLIGHT 2 DEX kabellose Gaming-Maus Schwarz",
-              "price": 159.31,
-              "observedAt": "2027-01-01T10:21:22+00:00",
               "condition": "new"
             }
           ],
@@ -18137,24 +18156,24 @@
           "excluded": 2,
           "items": [
             {
+              "itemId": "880225174543",
+              "title": "Logitech PRO X Superlight 2 Dex, Schwarz #1907035",
+              "price": 128.99,
+              "observedAt": "2027-01-01T11:22:25+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "880225174549",
+              "title": "Logitech PRO X Superlight 2 Dex, Weiß #1906836",
+              "price": 166.99,
+              "observedAt": "2027-01-01T11:22:25+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "407462066693",
               "title": "Logitech 910-007365 PRO X SUPERLIGHT 2 DEX Weiß Maus",
               "price": 184.95,
               "observedAt": "2027-01-01T10:51:24+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "920301641275",
-              "title": "Logitech 910-007374 PRO X SUPERLIGHT 2 DEX Magenta Maus -",
-              "price": 236.95,
-              "observedAt": "2027-01-01T10:51:24+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "287003433690",
-              "title": "Logitech G PRO X SUPERLIGHT 2 DEX kabellose Gaming-Maus Schwarz",
-              "price": 159.31,
-              "observedAt": "2027-01-01T10:21:22+00:00",
               "condition": "new"
             }
           ],
@@ -18530,24 +18549,24 @@
           "conditionExcludedOther": 6,
           "items": [
             {
+              "itemId": "880225174543",
+              "title": "Logitech PRO X Superlight 2 Dex, Schwarz #1907035",
+              "price": 128.99,
+              "observedAt": "2027-01-01T11:22:25+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "880225174549",
+              "title": "Logitech PRO X Superlight 2 Dex, Weiß #1906836",
+              "price": 166.99,
+              "observedAt": "2027-01-01T11:22:25+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "407462066693",
               "title": "Logitech 910-007365 PRO X SUPERLIGHT 2 DEX Weiß Maus",
               "price": 184.95,
               "observedAt": "2027-01-01T10:51:24+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "920301641275",
-              "title": "Logitech 910-007374 PRO X SUPERLIGHT 2 DEX Magenta Maus -",
-              "price": 236.95,
-              "observedAt": "2027-01-01T10:51:24+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "287003433690",
-              "title": "Logitech G PRO X SUPERLIGHT 2 DEX kabellose Gaming-Maus Schwarz",
-              "price": 159.31,
-              "observedAt": "2027-01-01T10:21:22+00:00",
               "condition": "new"
             }
           ],
@@ -18661,24 +18680,24 @@
           "conditionExcludedOther": 8,
           "items": [
             {
+              "itemId": "880225174543",
+              "title": "Logitech PRO X Superlight 2 Dex, Schwarz #1907035",
+              "price": 128.99,
+              "observedAt": "2027-01-01T11:22:25+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "880225174549",
+              "title": "Logitech PRO X Superlight 2 Dex, Weiß #1906836",
+              "price": 166.99,
+              "observedAt": "2027-01-01T11:22:25+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "407462066693",
               "title": "Logitech 910-007365 PRO X SUPERLIGHT 2 DEX Weiß Maus",
               "price": 184.95,
               "observedAt": "2027-01-01T10:51:24+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "920301641275",
-              "title": "Logitech 910-007374 PRO X SUPERLIGHT 2 DEX Magenta Maus -",
-              "price": 236.95,
-              "observedAt": "2027-01-01T10:51:24+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "287003433690",
-              "title": "Logitech G PRO X SUPERLIGHT 2 DEX kabellose Gaming-Maus Schwarz",
-              "price": 159.31,
-              "observedAt": "2027-01-01T10:21:22+00:00",
               "condition": "new"
             }
           ],
@@ -18795,7 +18814,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 1209.49,
       "count": 184,
       "excluded": 5,
@@ -19114,8 +19133,8 @@
           "minimum": 5
         },
         "all30": {
-          "median": 1306.79,
-          "count": 800,
+          "median": 1306.59,
+          "count": 799,
           "excluded": 29,
           "items": [
             {
@@ -19234,8 +19253,8 @@
             },
             {
               "day": "2027-01-01",
-              "median": 1306.79,
-              "count": 800,
+              "median": 1306.59,
+              "count": 799,
               "excluded": 29
             }
           ],
@@ -19378,7 +19397,7 @@
           "count": 450,
           "excluded": 11,
           "conditionExcludedUnknown": 7,
-          "conditionExcludedOther": 361,
+          "conditionExcludedOther": 360,
           "items": [
             {
               "itemId": "198893574306",
@@ -19636,8 +19655,8 @@
           "minimum": 5
         },
         "new30": {
-          "median": 1400.0,
-          "count": 351,
+          "median": 1399.95,
+          "count": 350,
           "excluded": 10,
           "conditionExcludedUnknown": 7,
           "conditionExcludedOther": 461,
@@ -19758,8 +19777,8 @@
             },
             {
               "day": "2027-01-01",
-              "median": 1400.0,
-              "count": 351,
+              "median": 1399.95,
+              "count": 350,
               "excluded": 10
             }
           ],
@@ -19777,9 +19796,9 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
-      "median": 817.0,
-      "count": 23,
+      "generatedAt": "2027-01-01T11:27:46+00:00",
+      "median": 818.0,
+      "count": 25,
       "excluded": 0,
       "points": [
         {
@@ -19958,8 +19977,8 @@
         },
         {
           "day": "2027-01-01",
-          "median": 817.0,
-          "count": 23,
+          "median": 818.0,
+          "count": 25,
           "excluded": 0
         }
       ],
@@ -19967,29 +19986,29 @@
       "minimum": 5,
       "conditionViews": {
         "all7": {
-          "median": 817.0,
-          "count": 23,
+          "median": 818.0,
+          "count": 25,
           "excluded": 0,
           "items": [
+            {
+              "itemId": "206586484006",
+              "title": "LG OLED-Gaming-Monitor ULTRAGEAR-27GX790A-B 27\" QHD 480HZ",
+              "price": 1145.28,
+              "observedAt": "2027-01-01T11:27:27+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "287613110957",
+              "title": "LG OLED-Gaming-Monitor ULTRAGEAR-27GX790A-B 27\" QHD 480HZ",
+              "price": 1187.3,
+              "observedAt": "2027-01-01T11:27:27+00:00",
+              "condition": "new"
+            },
             {
               "itemId": "940014760141",
               "title": "LG 27GX790A-B Computerbildschirm 68,6 cm (27\") 2560 x 1440 Pixel 2K OLED Schwarz",
               "price": 696.79,
               "observedAt": "2027-01-01T10:56:50+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "307316013365",
-              "title": "LG UltraGear 27GX790A-B OLED-Monitor Gaming 68,6 cm 27 Zoll 2560 x 1440 QHD @",
-              "price": 696.81,
-              "observedAt": "2027-01-01T10:56:50+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "147714958923",
-              "title": "LG 27GX790A-B UltraGear Gaming-Monitor Schwarz",
-              "price": 781.85,
-              "observedAt": "2027-01-01T10:25:12+00:00",
               "condition": "new"
             }
           ],
@@ -20087,8 +20106,8 @@
             },
             {
               "day": "2027-01-01",
-              "median": 817.0,
-              "count": 23,
+              "median": 818.0,
+              "count": 25,
               "excluded": 0
             }
           ],
@@ -20096,29 +20115,29 @@
           "minimum": 5
         },
         "all30": {
-          "median": 749.8,
-          "count": 31,
+          "median": 781.85,
+          "count": 33,
           "excluded": 0,
           "items": [
+            {
+              "itemId": "206586484006",
+              "title": "LG OLED-Gaming-Monitor ULTRAGEAR-27GX790A-B 27\" QHD 480HZ",
+              "price": 1145.28,
+              "observedAt": "2027-01-01T11:27:27+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "287613110957",
+              "title": "LG OLED-Gaming-Monitor ULTRAGEAR-27GX790A-B 27\" QHD 480HZ",
+              "price": 1187.3,
+              "observedAt": "2027-01-01T11:27:27+00:00",
+              "condition": "new"
+            },
             {
               "itemId": "940014760141",
               "title": "LG 27GX790A-B Computerbildschirm 68,6 cm (27\") 2560 x 1440 Pixel 2K OLED Schwarz",
               "price": 696.79,
               "observedAt": "2027-01-01T10:56:50+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "307316013365",
-              "title": "LG UltraGear 27GX790A-B OLED-Monitor Gaming 68,6 cm 27 Zoll 2560 x 1440 QHD @",
-              "price": 696.81,
-              "observedAt": "2027-01-01T10:56:50+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "920216382767",
-              "title": "Monitor OLED 27\"/27GX790A-B LG LG",
-              "price": 1003.99,
-              "observedAt": "2027-01-01T10:25:12+00:00",
               "condition": "new"
             }
           ],
@@ -20216,8 +20235,8 @@
             },
             {
               "day": "2027-01-01",
-              "median": 749.8,
-              "count": 31,
+              "median": 781.85,
+              "count": 33,
               "excluded": 0
             }
           ],
@@ -20229,7 +20248,7 @@
           "count": 6,
           "excluded": 0,
           "conditionExcludedUnknown": 0,
-          "conditionExcludedOther": 17,
+          "conditionExcludedOther": 19,
           "items": [
             {
               "itemId": "405736889294",
@@ -20360,7 +20379,7 @@
           "count": 7,
           "excluded": 0,
           "conditionExcludedUnknown": 0,
-          "conditionExcludedOther": 24,
+          "conditionExcludedOther": 26,
           "items": [
             {
               "itemId": "405736889294",
@@ -20487,31 +20506,31 @@
           "minimum": 5
         },
         "new7": {
-          "median": 865.0,
-          "count": 17,
+          "median": 949.0,
+          "count": 19,
           "excluded": 0,
           "conditionExcludedUnknown": 0,
           "conditionExcludedOther": 6,
           "items": [
             {
+              "itemId": "206586484006",
+              "title": "LG OLED-Gaming-Monitor ULTRAGEAR-27GX790A-B 27\" QHD 480HZ",
+              "price": 1145.28,
+              "observedAt": "2027-01-01T11:27:27+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "287613110957",
+              "title": "LG OLED-Gaming-Monitor ULTRAGEAR-27GX790A-B 27\" QHD 480HZ",
+              "price": 1187.3,
+              "observedAt": "2027-01-01T11:27:27+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "940014760141",
               "title": "LG 27GX790A-B Computerbildschirm 68,6 cm (27\") 2560 x 1440 Pixel 2K OLED Schwarz",
               "price": 696.79,
               "observedAt": "2027-01-01T10:56:50+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "307316013365",
-              "title": "LG UltraGear 27GX790A-B OLED-Monitor Gaming 68,6 cm 27 Zoll 2560 x 1440 QHD @",
-              "price": 696.81,
-              "observedAt": "2027-01-01T10:56:50+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "147714958923",
-              "title": "LG 27GX790A-B UltraGear Gaming-Monitor Schwarz",
-              "price": 781.85,
-              "observedAt": "2027-01-01T10:25:12+00:00",
               "condition": "new"
             }
           ],
@@ -20609,8 +20628,8 @@
             },
             {
               "day": "2027-01-01",
-              "median": 865.0,
-              "count": 17,
+              "median": 949.0,
+              "count": 19,
               "excluded": 0
             }
           ],
@@ -20618,31 +20637,31 @@
           "minimum": 5
         },
         "new30": {
-          "median": 749.4,
-          "count": 24,
+          "median": 765.825,
+          "count": 26,
           "excluded": 0,
           "conditionExcludedUnknown": 0,
           "conditionExcludedOther": 7,
           "items": [
             {
+              "itemId": "206586484006",
+              "title": "LG OLED-Gaming-Monitor ULTRAGEAR-27GX790A-B 27\" QHD 480HZ",
+              "price": 1145.28,
+              "observedAt": "2027-01-01T11:27:27+00:00",
+              "condition": "new"
+            },
+            {
+              "itemId": "287613110957",
+              "title": "LG OLED-Gaming-Monitor ULTRAGEAR-27GX790A-B 27\" QHD 480HZ",
+              "price": 1187.3,
+              "observedAt": "2027-01-01T11:27:27+00:00",
+              "condition": "new"
+            },
+            {
               "itemId": "940014760141",
               "title": "LG 27GX790A-B Computerbildschirm 68,6 cm (27\") 2560 x 1440 Pixel 2K OLED Schwarz",
               "price": 696.79,
               "observedAt": "2027-01-01T10:56:50+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "307316013365",
-              "title": "LG UltraGear 27GX790A-B OLED-Monitor Gaming 68,6 cm 27 Zoll 2560 x 1440 QHD @",
-              "price": 696.81,
-              "observedAt": "2027-01-01T10:56:50+00:00",
-              "condition": "new"
-            },
-            {
-              "itemId": "920216382767",
-              "title": "Monitor OLED 27\"/27GX790A-B LG LG",
-              "price": 1003.99,
-              "observedAt": "2027-01-01T10:25:12+00:00",
               "condition": "new"
             }
           ],
@@ -20740,8 +20759,8 @@
             },
             {
               "day": "2027-01-01",
-              "median": 749.4,
-              "count": 24,
+              "median": 765.825,
+              "count": 26,
               "excluded": 0
             }
           ],
@@ -20759,7 +20778,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 4,
       "excluded": 0,
@@ -21727,7 +21746,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 4,
       "excluded": 0,
@@ -22674,7 +22693,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 3,
       "excluded": 0,
@@ -23620,7 +23639,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": 2434.45,
       "count": 18,
       "excluded": 0,
@@ -24588,7 +24607,7 @@
       "settingsRevision": "3682bb8d-f8a0-49ce-b13f-306a37e6f2fa",
       "logicVersion": 1794138000,
       "historyVersion": 54,
-      "generatedAt": "2027-01-01T11:21:08+00:00",
+      "generatedAt": "2027-01-01T11:27:46+00:00",
       "median": null,
       "count": 1,
       "excluded": 0,
